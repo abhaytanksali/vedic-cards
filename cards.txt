@@ -1,181 +1,181 @@
 # Line format: milestone|kind|title|question|answer|source. Title and answer make the learning card; question and answer the check card.
 #Orientation|compass
 @The map
-Map|Map|Two kinds of scripture|What are the two great classes of Hindu scripture?|Hindu scripture falls into Śruti, "what is heard", and Smṛti, "what is remembered".|
-Map|Term|Śruti|What is Śruti?|The Vedas, held to be revealed and without any human author. They are the final authority.|
-Map|Term|Smṛti|What is Smṛti?|Texts remembered and handed down by sages: the epics, the Purāṇas, the Dharmaśāstras and more. They rest on Śruti.|
-Map|Idea|Śruti outranks Smṛti|When a Smṛti text disagrees with the Veda, which wins?|The Veda always wins. Smṛti is accepted only as far as it agrees with Śruti.|
-Map|Term|The prasthāna-traya|What is the prasthāna-traya?|The three foundations of Vedānta: the Upaniṣads, the Bhagavad Gītā and the Brahma Sūtra.|
-Map|Idea|Why all three matter|Why does every Vedānta teacher write on the prasthāna-traya?|A school is taken seriously only if it explains all three. Śaṅkara, Rāmānuja and Madhva each did.|
-Map|Dvaita|Madhva's canon|Which texts does Madhva count as scripture?|Madhva counts the four Vedas, the Mahābhārata, the Pañcarātra, the original Rāmāyaṇa, and the Purāṇas that agree with them.|Brahma Sūtra Bhāṣya 1.1.3
-@The Vedas
-Vedas|Map|The four Vedas|How many Vedas are there?|There are four: the Ṛgveda, Yajurveda, Sāmaveda and Atharvaveda.|
-Vedas|Map|The Ṛgveda|What is the Ṛgveda?|The oldest Veda: about 1,028 hymns of praise to the gods, in 10 books called maṇḍalas.|
-Vedas|Map|The Yajurveda|What is the Yajurveda?|Prose formulas and verses for performing the sacrifice. It has two branches, Śukla (white) and Kṛṣṇa (black).|
-Vedas|Idea|White and Black Yajurveda|How do the Śukla and Kṛṣṇa Yajurveda differ?|In the Śukla, the formulas are kept apart from their explanation. In the Kṛṣṇa, the two are mixed together.|
-Vedas|Map|The Sāmaveda|What is the Sāmaveda?|Verses, mostly taken from the Ṛgveda, set to melody for singing at the soma rites. Indian music traces itself to it.|
-Vedas|Map|The Atharvaveda|What is the Atharvaveda?|Hymns for daily life: healing, protection, marriage, kingship, and some philosophy. The Muṇḍaka and Māṇḍūkya Upaniṣads belong to it.|
-Vedas|Story|Vyāsa the arranger|Who arranged the Veda into four?|Vyāsa, called Veda Vyāsa, "the arranger", divided the one Veda into four and taught each part to a disciple.|
-Vedas|Story|Vyāsa's four disciples|Which disciple received which Veda from Vyāsa?|Paila received the Ṛg, Vaiśampāyana the Yajur, Jaimini the Sāma, and Sumantu the Atharva.|
-Layers|Map|Four layers of a Veda|Name the four layers of each Veda.|Every Veda has four layers: Saṃhitā, Brāhmaṇa, Āraṇyaka and Upaniṣad.|
-Layers|Term|Saṃhitā|What is a Saṃhitā?|The core collection of a Veda: its hymns or formulas, the mantra portion.|
-Layers|Term|Brāhmaṇa|What is a Brāhmaṇa?|Prose that explains the rituals, how and why each act is done, often with stories.|
-Layers|Term|Āraṇyaka|What is an Āraṇyaka?|A "forest book": meditation on the meaning behind the ritual, for those who withdrew to the forest.|
-Layers|Term|Upaniṣad|What is an Upaniṣad?|The philosophical close of a Veda, on Brahman and the self. It is also called Vedānta, "the end of the Veda".|
-Layers|Idea|Ritual and knowledge|What are karma-kāṇḍa and jñāna-kāṇḍa?|The ritual part of the Veda (Saṃhitā, Brāhmaṇa) and the knowledge part (Upaniṣads). Mīmāṃsā studies the first, Vedānta the second.|
-Layers|Term|Śākhā|What is a śākhā?|A branch of a Veda, kept by one line of teachers. Each Veda once had many; only a few survive.|
-Layers|Idea|Kept by memory|How were the Vedas kept unchanged for thousands of years?|They were kept by memory, teacher to student, with recitation forms such as padapāṭha and ghanapāṭha that lock every syllable and accent.|
-Layers|Dvaita|Madhva on Vedic words|What does Madhva hold about the words of the Veda?|For Madhva the Veda's words are eternal and authorless, and every word, in its highest sense, names Viṣṇu.|
-@Vedāṅgas
-Vedāṅgas|Term|The Vedāṅgas|What are the Vedāṅgas?|The six "limbs of the Veda": the skills needed to recite it, understand it and use it in ritual.|
-Vedāṅgas|Map|The six Vedāṅgas|Name the six Vedāṅgas.|Śikṣā, Chandas, Vyākaraṇa, Nirukta, Kalpa and Jyotiṣa.|
-Vedāṅgas|Term|Śikṣā|What is Śikṣā?|Phonetics: how each sound and accent of the Veda is pronounced.|
-Vedāṅgas|Term|Chandas|What is Chandas?|Metre: the count and pattern of syllables in a verse.|
-Vedāṅgas|Term|Vyākaraṇa|What is Vyākaraṇa?|Grammar. Its great text is Pāṇini's Aṣṭādhyāyī.|
-Vedāṅgas|Term|Nirukta|What is Nirukta?|Etymology: explaining hard Vedic words. The classic text is Yāska's Nirukta.|
-Vedāṅgas|Term|Kalpa|What is Kalpa?|Ritual manuals: the Śrauta, Gṛhya, Dharma and Śulba Sūtras.|
-Vedāṅgas|Term|Jyotiṣa|What is Jyotiṣa as a Vedāṅga?|Astronomy and timekeeping, to fix the right day and hour for each rite.|
-Upavedas|Term|The Upavedas|What are the Upavedas?|Four applied sciences linked to the Vedas.|
-Upavedas|Map|The four Upavedas|Name the four Upavedas.|Āyurveda (medicine), Dhanurveda (archery and war), Gāndharvaveda (music and dance) and Sthāpatyaveda (architecture). Some lists give Arthaśāstra instead.|
-@Darśanas
-Schools|Term|Darśana|What is a darśana?|A "way of seeing": a school of philosophy, each with its own root text of sūtras.|
-Schools|Idea|Āstika and nāstika|What makes a school āstika or nāstika?|Āstika schools accept the Veda's authority. Nāstika ones, such as the Buddhist, Jaina and Cārvāka, do not.|
-Schools|Map|The six darśanas|Name the six āstika darśanas.|Nyāya, Vaiśeṣika, Sāṃkhya, Yoga, Mīmāṃsā and Vedānta.|
-Schools|Map|Three pairs|How are the six darśanas paired?|Nyāya with Vaiśeṣika, Sāṃkhya with Yoga, and Mīmāṃsā with Vedānta.|
-Schools|Term|Nyāya|What is Nyāya about, and who founded it?|Logic and how we come to know. Its sūtras are by Gautama, also called Akṣapāda.|
-Schools|Term|Vaiśeṣika|What is Vaiśeṣika about, and who founded it?|The categories of what exists, and atoms. Its sūtras are by Kaṇāda.|
-Schools|Term|Sāṃkhya|What is Sāṃkhya about, and who founded it?|Two realities, spirit (puruṣa) and matter (prakṛti). Its founder is the sage Kapila.|
-Schools|Term|Yoga|What is Yoga about, and what is its text?|Training the mind to stillness. Its text is Patañjali's Yoga Sūtra.|
-Schools|Term|Mīmāṃsā|What is Mīmāṃsā about, and who founded it?|How to read the Veda's ritual commands. Its sūtras are by Jaimini.|
-Schools|Term|Vedānta|What is Vedānta about, and what is its text?|Brahman as taught in the Upaniṣads. Its text is Bādarāyaṇa's Brahma Sūtra.|
-Vedānta|Map|Three schools of Vedānta|Name the three main schools of Vedānta and their founders.|Advaita (Śaṅkara), Viśiṣṭādvaita (Rāmānuja) and Dvaita (Madhva).|
-Vedānta|Idea|Advaita|What does Advaita teach, in one line?|Brahman alone is real; the self is Brahman, and the world of many is an appearance.|
-Vedānta|Idea|Viśiṣṭādvaita|What does Viśiṣṭādvaita teach, in one line?|Souls and world are real, and form the body of God, who is one with them as a whole with its parts.|
-Vedānta|Dvaita|Dvaita|What does Dvaita teach, in one line?|God, souls and the world are real and forever distinct. Viṣṇu alone is independent. Madhva calls it Tattvavāda.|
-@Smṛti
-Itihāsa|Term|Itihāsa|What is Itihāsa?|"So it happened": the two epics, the Rāmāyaṇa and the Mahābhārata.|
-Itihāsa|Map|The Rāmāyaṇa|Who composed the Rāmāyaṇa, and how long is it?|Vālmīki, called the first poet, composed it: about 24,000 verses in 7 books called kāṇḍas.|
-Itihāsa|Map|The Mahābhārata|Who composed the Mahābhārata, and how long is it?|Vyāsa composed it: about 100,000 verses in 18 books called parvas. The Gītā sits in its Bhīṣma Parva.|
-Purāṇa|Term|Purāṇa|What is a Purāṇa?|"Ancient lore": creation, lineages, avatāras and stories of the gods. There are 18 major Purāṇas.|
-Purāṇa|Map|Five marks of a Purāṇa|What are the five marks of a Purāṇa?|Creation, re-creation after dissolution, lineages, the ages of the Manus, and the history of dynasties.|
-Purāṇa|Map|The Bhāgavata|What is the Bhāgavata Purāṇa?|The best-loved Vaiṣṇava Purāṇa, in 12 books called skandhas. Kṛṣṇa's life fills the tenth.|
-Dharma|Term|Dharmaśāstra|What is a Dharmaśāstra?|A treatise on law and right conduct. The best known are those of Manu and Yājñavalkya.|
-Dharma|Term|The Āgamas|What are the Āgamas?|Texts of temple worship and ritual: Pāñcarātra and Vaikhānasa for Viṣṇu, the Śaiva Āgamas, and the Śākta Tantras.|
+Map|Map|Two kinds of scripture|What are the two great classes of scripture?|Scripture is of two kinds: श्रुति, "what is heard", and स्मृति, "what is remembered". श्रुति is the root, and स्मृति grows from it.|
+Map|Term|श्रुति|What is श्रुति?|श्रुति, "what is heard", is the वेद. It is अपौरुषेय, "not made by any person": no human or god composed it. The ऋषि did not write it, they saw it. It is the final authority.|
+Map|Term|स्मृति|What is स्मृति?|स्मृति, "what is remembered": texts handed down by the sages, such as the इतिहास, the पुराण and the धर्मशास्त्र. Each rests on श्रुति and explains it.|
+Map|Idea|श्रुति outranks स्मृति|When a स्मृति text disagrees with the वेद, which wins?|The वेद always wins. A स्मृति text is accepted only as far as it agrees with श्रुति, because it draws its authority from the वेद.|
+Map|Term|प्रस्थानत्रय|What is the प्रस्थानत्रय?|प्रस्थानत्रय, "the three starting points" of वेदान्त: the उपनिषद्, the भगवद्गीता and the ब्रह्मसूत्र.|
+Map|Idea|Why all three matter|Why does every वेदान्त teacher write on the प्रस्थानत्रय?|A school stands only if it explains all three in one voice. शङ्कर, रामानुज and मध्व each wrote on all three.|
+Map|द्वैत|मध्व's canon|Which texts does मध्व count as true scripture?|मध्व counts as सच्छास्त्र, "true scripture": the four वेद, the महाभारत, the पञ्चरात्र, the मूलरामायण, and the पुराण that agree with them.|Brahma Sūtra Bhāṣya 1.1.3
+@वेद
+वेद|Map|The four वेद|How many वेद are there?|There are four: the ऋग्वेद, यजुर्वेद, सामवेद and अथर्ववेद. In the beginning the वेद was one; it was divided into four for us.|
+वेद|Map|ऋग्वेद|What is the ऋग्वेद?|The first वेद: about 1,028 hymns (सूक्त) of praise, in ten books called मण्डल. ऋक् means "a verse of praise".|
+वेद|Map|यजुर्वेद|What is the यजुर्वेद?|The वेद of यजुस्, the formulas for performing यज्ञ. It has two branches, the शुक्ल (white) and the कृष्ण (black).|
+वेद|Idea|शुक्ल and कृष्ण यजुर्वेद|How do the शुक्ल and कृष्ण यजुर्वेद differ?|In the शुक्ल यजुर्वेद, the formulas are kept apart from their explanation. In the कृष्ण यजुर्वेद, the two are woven together.|
+वेद|Map|सामवेद|What is the सामवेद?|The वेद of साम, "melody": verses, mostly from the ऋग्वेद, set to music for singing at the सोम rites. Indian music traces itself to it.|
+वेद|Map|अथर्ववेद|What is the अथर्ववेद?|The वेद of daily life: healing, protection, marriage, kingship, and deep teaching. The मुण्डक and माण्डूक्य उपनिषद् belong to it.|
+वेद|Story|वेदव्यास the arranger|Who arranged the वेद into four?|व्यास, "the arranger", divided the one वेद into four. In the मध्व tradition he is no ordinary sage but an अवतार of विष्णु himself.|
+वेद|Story|व्यास's four disciples|Which disciple received which वेद from व्यास?|पैल received the ऋग्वेद, वैशम्पायन the यजुर्वेद, जैमिनि the सामवेद, and सुमन्तु the अथर्ववेद.|
+Layers|Map|Four layers of a वेद|Name the four layers of each वेद.|Every वेद has four layers: संहिता, ब्राह्मण, आरण्यक and उपनिषद्. They move from hymn, to rite, to meaning, to knowledge.|
+Layers|Term|संहिता|What is a संहिता?|संहिता, "put together": the core collection of a वेद, its hymns and formulas. This is the मन्त्र portion.|
+Layers|Term|ब्राह्मण|What is a ब्राह्मण text?|Prose that explains the rites: how and why each act is done, often with stories. It belongs to the वेद itself, not a later commentary.|
+Layers|Term|आरण्यक|What is an आरण्यक?|आरण्यक, "of the forest": meditation on the meaning behind the rites, for those who withdrew to the forest.|
+Layers|Term|उपनिषद्|What is an उपनिषद्?|उपनिषद्, "sitting close" to the teacher: the knowledge portion of the वेद, on ब्रह्मन् and the self. It is also called वेदान्त, "the end of the वेद".|
+Layers|Idea|कर्मकाण्ड and ज्ञानकाण्ड|What are the कर्मकाण्ड and ज्ञानकाण्ड?|The कर्मकाण्ड is the part on rites (संहिता, ब्राह्मण); the ज्ञानकाण्ड is the part on knowledge (उपनिषद्). For मध्व both speak of विष्णु.|
+Layers|Term|शाखा|What is a शाखा?|शाखा, "branch": a वेद as kept by one line of teachers. Each वेद once had many; only a few survive today.|
+Layers|Idea|Kept by memory|How has the वेद been kept unchanged for thousands of years?|By memory, teacher to student. Recitation forms such as पदपाठ and घनपाठ lock every syllable and accent in place.|
+Layers|द्वैत|मध्व on the words of the वेद|What does मध्व teach about the words of the वेद?|The वेद is eternal, even in the order of its words. Every word, in its highest sense, names विष्णु; so the whole वेद speaks of him.|
+@वेदाङ्ग
+वेदाङ्ग|Term|वेदाङ्ग|What are the वेदाङ्ग?|वेदाङ्ग, "limbs of the वेद": six sciences needed to recite the वेद rightly, understand it, and use it in rites.|
+वेदाङ्ग|Map|The six वेदाङ्ग|Name the six वेदाङ्ग.|शिक्षा, छन्दस्, व्याकरण, निरुक्त, कल्प and ज्योतिष.|
+वेदाङ्ग|Term|शिक्षा|What is शिक्षा?|शिक्षा, "instruction": phonetics, how each sound and accent of the वेद is spoken. A wrong accent can change the meaning.|
+वेदाङ्ग|Term|छन्दस्|What is छन्दस्?|छन्दस्, "metre": the count and pattern of syllables in a verse. गायत्री, for example, has three lines of eight syllables.|
+वेदाङ्ग|Term|व्याकरण|What is व्याकरण?|व्याकरण, "taking apart": grammar. Its great text is पाणिनि's अष्टाध्यायी.|
+वेदाङ्ग|Term|निरुक्त|What is निरुक्त?|निरुक्त, "explained": the meaning and roots of hard Vedic words. The classic text is यास्क's निरुक्त.|
+वेदाङ्ग|Term|कल्प|What is कल्प?|कल्प, "procedure": the manuals of the rites, the श्रौत, गृह्य, धर्म and शुल्ब सूत्र.|
+वेदाङ्ग|Term|ज्योतिष|What is ज्योतिष as a वेदाङ्ग?|ज्योतिष, "the science of lights": astronomy and time reckoning, to fix the right day and hour for each rite.|
+उपवेद|Term|उपवेद|What are the उपवेद?|उपवेद, "near the वेद": four applied sciences attached to the वेद.|
+उपवेद|Map|The four उपवेद|Name the four उपवेद.|आयुर्वेद (medicine), धनुर्वेद (archery and war), गान्धर्ववेद (music and dance) and स्थापत्यवेद (architecture). Some lists give अर्थशास्त्र instead.|
+@दर्शन
+Schools|Term|दर्शन|What is a दर्शन?|दर्शन, "a way of seeing": a school of philosophy, each with its own root text of सूत्र.|
+Schools|Idea|आस्तिक and नास्तिक|What makes a school आस्तिक or नास्तिक?|आस्तिक schools accept the authority of the वेद. नास्तिक schools, the बौद्ध, जैन and चार्वाक, reject it.|
+Schools|Map|The six दर्शन|Name the six आस्तिक दर्शन.|न्याय, वैशेषिक, सांख्य, योग, मीमांसा and वेदान्त.|
+Schools|Map|Three pairs|How are the six दर्शन paired?|न्याय with वैशेषिक, सांख्य with योग, and मीमांसा with वेदान्त.|
+Schools|Term|न्याय|What is न्याय about, and who founded it?|न्याय, "method": logic and how we come to know. Its सूत्र are by गौतम, also called अक्षपाद.|
+Schools|Term|वैशेषिक|What is वैशेषिक about, and who founded it?|वैशेषिक, from विशेष, "distinction": the categories of what exists, and atoms. Its सूत्र are by कणाद.|
+Schools|Term|सांख्य|What is सांख्य about, and who founded it?|सांख्य, "counting": the elements of the world, spirit (पुरुष) and matter (प्रकृति). It traces itself to the sage कपिल.|
+Schools|Term|योग|What is योग about, and what is its text?|योग, "yoking": training the mind to stillness. Its text is पतञ्जलि's योगसूत्र.|
+Schools|Term|मीमांसा|What is मीमांसा about, and who founded it?|मीमांसा, "inquiry": how to read the commands of the वेद for the rites. Its सूत्र are by जैमिनि.|
+Schools|Term|वेदान्त|What is वेदान्त about, and what is its text?|वेदान्त, "the end of the वेद": ब्रह्मन् as taught in the उपनिषद्. Its text is बादरायण's ब्रह्मसूत्र; for मध्व, बादरायण is व्यास himself.|
+वेदान्त|Map|Three schools of वेदान्त|Name the three main schools of वेदान्त and their teachers.|अद्वैत (शङ्कर), विशिष्टाद्वैत (रामानुज) and द्वैत (मध्व).|
+वेदान्त|Idea|अद्वैत|What does अद्वैत teach, in one line?|अद्वैत, "not two", says ब्रह्मन् alone is real, the self is ब्रह्मन्, and the world of many is an appearance.|
+वेदान्त|Idea|विशिष्टाद्वैत|What does विशिष्टाद्वैत teach, in one line?|विशिष्टाद्वैत, "oneness of the qualified", says souls and world are real and form the body of God, one with him as parts with a whole.|
+वेदान्त|द्वैत|द्वैत|What does द्वैत teach, in one line?|God, souls and the world are real and forever distinct. विष्णु alone is independent; all else depends on him. मध्व calls it तत्त्ववाद, "the teaching of what is real".|
+@स्मृति
+इतिहास|Term|इतिहास|What is इतिहास?|इतिहास, "so indeed it was": the two epics, the रामायण and the महाभारत. They tell what truly happened.|
+इतिहास|Map|रामायण|Who composed the रामायण, and how long is it?|वाल्मीकि, the आदिकवि or "first poet": about 24,000 verses in seven books called काण्ड.|
+इतिहास|Map|महाभारत|Who composed the महाभारत, and how long is it?|व्यास: about 100,000 verses in 18 books called पर्व. The गीता sits in its भीष्मपर्व. मध्व calls it the fifth वेद.|
+पुराण|Term|पुराण|What is a पुराण?|पुराण, "ancient": creation, lineages, अवतार and the deeds of the Lord. There are 18 great पुराण, the महापुराण.|
+पुराण|Map|Five marks of a पुराण|What are the five marks (पञ्चलक्षण) of a पुराण?|सर्ग (creation), प्रतिसर्ग (creation after dissolution), वंश (lineages), मन्वन्तर (the ages of the मनु) and वंशानुचरित (the deeds of dynasties).|
+पुराण|Map|भागवत|What is the भागवत पुराण?|The crown of the पुराण for वैष्णव, in 12 books called स्कन्ध. कृष्ण's life fills the tenth. मध्व wrote on it.|
+धर्म|Term|धर्मशास्त्र|What is a धर्मशास्त्र?|धर्मशास्त्र, "the science of धर्म": law and right conduct. The best known are those of मनु and याज्ञवल्क्य.|
+धर्म|Term|आगम|What are the आगम?|आगम, "what has come down": texts of temple worship and ritual. For विष्णु, the पञ्चरात्र and वैखानस; also the शैव आगम and शाक्त तन्त्र.|
 @Core ideas
-Ideas|Term|Dharma|What is dharma?|What upholds: duty, right order, and the right way to live for one's place in life.|
-Ideas|Term|Ṛta|What is ṛta?|The cosmic order of the Vedic hymns, keeping seasons, sacrifice and right living in line. Dharma grows out of this older idea.|
-Ideas|Term|Karma|What is karma?|Action and its result. Every act leaves a fruit that returns to the one who did it.|
-Ideas|Term|Saṃsāra|What is saṃsāra?|The round of birth, death and rebirth that karma keeps turning.|
-Ideas|Term|Mokṣa|What is mokṣa?|Release from saṃsāra, the highest goal of life.|
-Ideas|Term|Four aims of life|What are the four puruṣārthas?|The four aims of life: dharma (right living), artha (wealth), kāma (pleasure) and mokṣa (release).|
-Ideas|Term|Ātman|What is the ātman?|The self: the conscious one in each being, distinct from body and mind.|
-Ideas|Term|Brahman|What is Brahman?|The supreme reality of the Upaniṣads. Madhva identifies Brahman with Viṣṇu, full of every good quality.|
-Ideas|Term|Īśvara|What is Īśvara?|The Lord: God as the ruler and cause of the world.|
-Ideas|Term|Prakṛti|What is prakṛti?|Primal matter, from which body, mind and world unfold. For Madhva it is real and under the Lord's control.|
-Ideas|Term|The three guṇas|What are the three guṇas?|Sattva, rajas and tamas: the three strands that make up prakṛti and colour every being.|
-Ideas|Idea|What each guṇa brings|What does each guṇa bring?|Sattva brings clarity and goodness, rajas passion and restless activity, tamas dullness and inertia.|
-Ideas|Dvaita|Māyā, two readings|How do Advaita and Madhva read māyā?|For Advaita, the power that makes Brahman appear as the world. For Madhva, the Lord's own will; the world is real.|
-Ideas|Term|Yajña|What is yajña?|Sacrifice or offering. The Gītā widens it to any act offered to God.|
-Ideas|Term|Bhakti|What is bhakti?|Loving devotion to God. In Dvaita, devotion grounded in knowledge of his greatness is the main way to mokṣa.|
-Ideas|Term|Jñāna|What is jñāna?|Knowledge, above all of God and of the self.|
-Ideas|Term|Avatāra|What is an avatāra?|A descent of God into the world in a form. Viṣṇu's ten avatāras are the best known.|
-Ideas|Dvaita|Whole avatāras|Are Viṣṇu's avatāras partial in Madhva's view?|Every avatāra of Viṣṇu is the whole Lord, with the same perfect qualities, never a part.|
-Ideas|Map|The four yugas|Name the four yugas in order.|Kṛta (or Satya), Tretā, Dvāpara and Kali. Each is shorter and less righteous than the one before. This is the Kali yuga.|
-Ideas|Term|Om|What is Om?|The sacred syllable spoken at the start of recitation. The Upaniṣads call it the sound of Brahman.|
-Ideas|Term|Mantra|What is a mantra?|A sacred formula or verse, above all from the Veda, used in recitation and worship.|
-Ideas|Term|Paramparā|What is paramparā?|The unbroken line of teachers through which scripture and its meaning are handed down.|
-Ideas|Term|Pramāṇa|What is a pramāṇa?|A means of valid knowledge. Madhva accepts three: perception, inference and scripture.|
-Ideas|Dvaita|Grace decides|In Dvaita, what finally grants mokṣa?|The Lord's grace, won through knowledge and devotion. Effort matters, but grace decides.|
-Ideas|Term|Tapas|What is tapas?|The heat of discipline: austerity that purifies and gives strength.|
-Ideas|Term|Śraddhā|What is śraddhā?|Faith or trust, which makes study and practice bear fruit.|
-Ideas|Term|Ahiṃsā|What is ahiṃsā?|Not harming any being. It is a core virtue in Yoga, in the Dharmaśāstras and in Jainism.|
-Essence|Essence|The whole map|The Hindu scriptures in one line?|Śruti at the root, Smṛti built on it, sciences to read it, darśanas to think it through, all aimed at mokṣa.|
+Ideas|Term|धर्म|What is धर्म?|धर्म, "that which upholds": duty, right order, and the right way to live for one's place in life.|
+Ideas|Term|ऋत|What is ऋत?|ऋत, "the true order": the cosmic order of the वेद that keeps seasons, यज्ञ and right living in line. धर्म grows from it.|
+Ideas|Term|कर्म|What is कर्म?|कर्म, "action": every act and its result. Each act leaves a fruit that returns to the one who did it.|
+Ideas|Term|संसार|What is संसार?|संसार, "flowing on": the round of birth, death and rebirth that कर्म keeps turning.|
+Ideas|Term|मोक्ष|What is मोक्ष?|मोक्ष, "release": freedom from संसार, the highest aim of life. For मध्व the freed soul keeps its own self and enjoys its own bliss near the Lord.|
+Ideas|Term|पुरुषार्थ|What are the four पुरुषार्थ?|पुरुषार्थ, "aims of a person": धर्म (right living), अर्थ (wealth), काम (pleasure) and मोक्ष (release).|
+Ideas|Term|आत्मन्|What is the आत्मन्?|आत्मन्, "the self": the conscious one in each being, distinct from body and mind. For मध्व each self is unique and eternal.|
+Ideas|Term|ब्रह्मन्|What is ब्रह्मन्?|ब्रह्मन्, from बृह्, "great, full": the supreme reality of the उपनिषद्. मध्व reads it as full of every good quality: it is विष्णु.|
+Ideas|Term|ईश्वर|What is ईश्वर?|ईश्वर, "the ruler": the Lord, who creates, keeps and dissolves the world. For मध्व, विष्णु.|
+Ideas|Term|प्रकृति|What is प्रकृति?|प्रकृति, "the first making": primal matter, from which body, mind and world unfold. For मध्व it is real and wholly under the Lord's control.|
+Ideas|Term|The three गुण|What are the three गुण?|गुण, "strands": सत्त्व, रजस् and तमस्, the three strands that make up प्रकृति and colour every being.|
+Ideas|Idea|What each गुण brings|What does each गुण bring?|सत्त्व brings clarity and goodness, रजस् passion and restless activity, तमस् dullness and inertia.|
+Ideas|द्वैत|माया, two readings|How do अद्वैत and मध्व read माया?|For अद्वैत, माया makes ब्रह्मन् appear as the world. For मध्व, माया is the Lord's own will and power, and the world it makes is real.|
+Ideas|Term|यज्ञ|What is यज्ञ?|यज्ञ, "worship, offering": sacrifice in the fire. The गीता widens it to any act offered to God.|
+Ideas|Term|भक्ति|What is भक्ति?|भक्ति: for मध्व, firm love for the Lord that rests on knowing his greatness, above all other love. It is the main way to मोक्ष.|
+Ideas|Term|ज्ञान|What is ज्ञान?|ज्ञान, "knowing": above all, knowing God, and knowing the self as dependent on him.|
+Ideas|Term|अवतार|What is an अवतार?|अवतार, "descent": the Lord coming into the world in a form. विष्णु's ten अवतार are the best known.|
+Ideas|द्वैत|Whole अवतार|Are विष्णु's अवतार partial?|No. Every अवतार of विष्णु is the whole Lord, with the same perfect qualities and a body of pure bliss, never a part.|
+Ideas|Map|The four युग|Name the four युग in order.|कृत (or सत्य), त्रेता, द्वापर and कलि. Each is shorter and less righteous than the one before. We live in the कलियुग.|
+Ideas|Term|ॐ|What is ॐ?|ॐ, the प्रणव: the sacred syllable spoken at the start of recitation. The उपनिषद् call it the sound of ब्रह्मन्; for मध्व it names विष्णु.|
+Ideas|Term|मन्त्र|What is a मन्त्र?|मन्त्र, "what protects the one who reflects on it": a sacred formula or verse, above all from the वेद, used in recitation and worship.|
+Ideas|Term|परम्परा|What is परम्परा?|परम्परा, "one after another": the unbroken line of teachers through which scripture and its meaning are handed down.|
+Ideas|Term|प्रमाण|What is a प्रमाण?|प्रमाण, "measure": a means of true knowledge. मध्व accepts three: प्रत्यक्ष (perception), अनुमान (inference) and आगम (scripture).|
+Ideas|द्वैत|Grace decides|In द्वैत, what finally grants मोक्ष?|The Lord's grace (प्रसाद), won through knowledge and devotion. Effort matters, but grace decides.|
+Ideas|Term|तपस्|What is तपस्?|तपस्, "heat": the glow of discipline, austerity that purifies and gives strength.|
+Ideas|Term|श्रद्धा|What is श्रद्धा?|श्रद्धा, "placing the heart": faith and trust in the teacher and scripture, which makes study and practice bear fruit.|
+Ideas|Term|अहिंसा|What is अहिंसा?|अहिंसा, "not harming": doing no harm to any being in thought, word or deed. It heads the virtues in योग and the धर्मशास्त्र.|
+Essence|Essence|The whole map|The scriptures in one line?|श्रुति at the root, स्मृति built on it, the वेदाङ्ग to read it, the दर्शन to think it through, all leading to the Lord and मोक्ष.|
 Essence|Deeper|Go deeper|Go deeper|Gavin Flood's An Introduction to Hinduism gives the whole map. It is print only; see your roadmap doc.|
-#Gītā|flower-lotus
-@Bhagavad Gītā
-Map|Map|The Bhagavad Gītā|What is the Bhagavad Gītā?|A dialogue of about 700 verses between Kṛṣṇa and Arjuna, in 18 chapters.|
-Map|Map|Inside the Mahābhārata|Where does the Gītā sit?|In the Bhīṣma Parva, the sixth book of the Mahābhārata.|
-Map|Map|Sañjaya narrates|Who narrates the Gītā, and to whom?|Sañjaya, given divine sight by Vyāsa, tells it to the blind king Dhṛtarāṣṭra.|
-Map|Idea|Three sets of six|How are the 18 chapters often grouped?|Three sets of six: action (1 to 6), devotion (7 to 12) and knowledge (13 to 18). It is a common grouping, not the only one.|
-Setting|Setting|Kurukṣetra|Where and when is the Gītā spoken?|On the field of Kurukṣetra, between the two armies, just before the war begins.|
-Setting|Setting|Arjuna lays down his bow|Why does Arjuna refuse to fight?|He sees his teachers and kin in the enemy ranks, is overcome with grief, and drops his bow.|
-Ch 1-6|Line|The opening words|धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः\nWhose words open the Gītā?|These are Dhṛtarāṣṭra's words, asking Sañjaya what his sons and the Pāṇḍavas did on the field of dharma, Kurukṣetra.|Gītā 1.1
-Ch 1-6|Walkthrough|Arjuna's despair|What is chapter 1 called?|Arjuna Viṣāda Yoga, "Arjuna's despair". The armies are counted, the conches blow, and Arjuna sees his kin.|
-Ch 1-6|Walkthrough|Arjuna's fears|What does Arjuna fear will follow the war?|Killing kin will bring sin, destroy families and their dharma, and end the rites for the ancestors.|Gītā 1.36 to 44
-Ch 1-6|Walkthrough|Arjuna sinks down|How does chapter 1 end?|Arjuna sinks down in the chariot, casting aside bow and arrows, his mind overwhelmed by sorrow.|Gītā 1.47
-Ch 1-6|Walkthrough|Arjuna becomes a disciple|What is the turning point of chapter 2?|Arjuna asks Kṛṣṇa to teach him as his disciple, and the teaching begins.|Gītā 2.7
+#गीता|flower-lotus
+@भगवद्गीता
+Map|Map|भगवद्गीता|What is the भगवद्गीता?|भगवद्गीता, "the song of the Lord": about 700 verses in which कृष्ण teaches अर्जुन, in 18 chapters.|
+Map|Map|Inside the महाभारत|Where does the गीता sit?|In the भीष्मपर्व, the sixth book of the महाभारत. मध्व counts the गीता as the essence of the whole महाभारत.|
+Map|Map|सञ्जय narrates|Who narrates the गीता, and to whom?|सञ्जय, given divine sight by व्यास, tells it to the blind king धृतराष्ट्र.|
+Map|Idea|Three sets of six|How are the 18 chapters often grouped?|Three sets of six: कर्म, action (1 to 6); भक्ति, devotion (7 to 12); and ज्ञान, knowledge (13 to 18).|
+Setting|Setting|कुरुक्षेत्र|Where and when is the गीता spoken?|On the field of कुरुक्षेत्र, between the two armies, just before the war begins.|
+Setting|Setting|अर्जुन lays down his bow|Why does अर्जुन refuse to fight?|He sees his teachers and kin in the enemy ranks, is overcome with grief, and drops his bow, गाण्डीव.|
+Ch 1-6|Line|The opening words|धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः\nWhose words open the गीता?|धृतराष्ट्र asks सञ्जय what his sons and the पाण्डव did on कुरुक्षेत्र, the field of धर्म.|Gītā 1.1
+Ch 1-6|Walkthrough|अर्जुनविषादयोग|What is chapter 1 called?|अर्जुनविषादयोग, "अर्जुन's despair". The armies are counted, the conches blow, and अर्जुन sees his kin.|
+Ch 1-6|Walkthrough|अर्जुन's fears|What does अर्जुन fear will follow the war?|Killing kin will bring sin, destroy families and their धर्म, and end the rites for the ancestors.|Gītā 1.36 to 44
+Ch 1-6|Walkthrough|अर्जुन sinks down|How does chapter 1 end?|अर्जुन sinks down in the chariot, casting aside bow and arrows, his mind overwhelmed by sorrow.|Gītā 1.47
+Ch 1-6|Walkthrough|अर्जुन becomes a शिष्य|What is the turning point of chapter 2?|अर्जुन asks कृष्ण to teach him: "I am your शिष्य, your disciple; teach me." Here the गीता's teaching begins.|Gītā 2.7
 Ch 1-6|Idea|The self never dies|Why should the wise not grieve for the dead?|The self is never born and never dies. It passes from body to body as the body passes through childhood, youth and age.|Gītā 2.12 to 13
-Ch 1-6|Line|Work, not its fruit|कर्मण्येवाधिकारस्ते मा फलेषु कदाचन\nWhat does it say?|Your right is to the action alone, never to its fruits. Madhva reads it as work offered to Hari, who gives every fruit.|Gītā 2.47
-Ch 1-6|Idea|Yoga is evenness|What does yoga mean in chapter 2?|Evenness of mind in success and failure, and skill in action.|Gītā 2.48, 2.50
-Ch 1-6|Term|Sthitaprajña|Who is the sthitaprajña?|The person of steady wisdom: free of craving, unmoved by pleasure and pain, senses drawn in like a tortoise's limbs.|Gītā 2.55 to 58
-Ch 1-6|Idea|The ladder of ruin|How does dwelling on objects lead to ruin?|It breeds attachment, then desire, anger, delusion, loss of memory, loss of reason, and ruin.|Gītā 2.62 to 63
-Ch 1-6|Walkthrough|No one can stop acting|What does Arjuna ask at the start of chapter 3?|Arjuna asks why he should act at all if knowledge is higher. Kṛṣṇa answers that no one can stay without acting even for a moment.|Gītā 3.1 to 5
-Ch 1-6|Idea|Work as sacrifice|Which work does not bind?|Work done as sacrifice does not bind; all other work binds.|Gītā 3.9
-Ch 1-6|Idea|Lead by example|Why should a leader keep acting?|Others follow what the great do. Janaka reached perfection through action.|Gītā 3.20 to 21
-Ch 1-6|Line|One's own dharma|श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्\nWhat does it say?|Better one's own dharma done imperfectly than another's done well.|Gītā 3.35
-Ch 1-6|Idea|Desire, the enemy|What drives people to wrong, says Kṛṣṇa?|Desire, born of rajas and turning into anger, is the enemy here.|Gītā 3.37
-Ch 1-6|Walkthrough|An ancient yoga|To whom did Kṛṣṇa first teach this yoga?|Kṛṣṇa first taught this yoga to Vivasvān, the sun, who passed it to Manu. Over time it was lost, so he teaches it again to Arjuna.|Gītā 4.1 to 3
-Ch 1-6|Line|Whenever dharma declines|यदा यदा हि धर्मस्य ग्लानिर्भवति भारत\nWhat does it promise?|Whenever dharma declines and wrong rises, the Lord comes forth, age after age, to protect the good and restore dharma.|Gītā 4.7 to 8
-Ch 1-6|Idea|Action in inaction|What does the wise one see in action?|The wise see inaction in action, and action in inaction.|Gītā 4.18
-Ch 1-6|Idea|How to learn|How should one learn the truth?|Learn by bowing, by asking, and by serving those who know and have seen the truth.|Gītā 4.34
-Ch 1-6|Idea|The boat of knowledge|What can the boat of knowledge do?|Knowledge carries even the worst wrongdoer across all sin. It burns up karma as fire burns wood.|Gītā 4.36 to 37
-Ch 1-6|Walkthrough|Work done in yoga|Renouncing work or doing it: which is better, says chapter 5?|Both renouncing work and doing it lead to freedom, but work done in yoga is better.|Gītā 5.2
-Ch 1-6|Idea|The lotus leaf|How does one act without being stained?|Offer the act to Brahman and give up attachment, and sin does not touch you, as water does not wet a lotus leaf.|Gītā 5.10
-Ch 1-6|Idea|The equal eye|What do the wise see in a priest, a cow, an elephant and a dog?|The wise see the same in a learned priest, a cow, an elephant and a dog. They look on all beings with an equal eye.|Gītā 5.18
-Ch 1-6|Idea|The way to peace|Knowing what brings peace, at the end of chapter 5?|Peace comes from knowing Kṛṣṇa as the enjoyer of every sacrifice, the lord of all worlds and the friend of all beings.|Gītā 5.29
+Ch 1-6|Line|Work, not its fruit|कर्मण्येवाधिकारस्ते मा फलेषु कदाचन\nWhat does it say?|Your right is to the action alone, never to its fruits. मध्व reads it as work offered to हरि, who gives every fruit.|Gītā 2.47
+Ch 1-6|Idea|योग is evenness|What does योग mean in chapter 2?|समत्व, evenness of mind in success and failure, and कौशल, skill in action.|Gītā 2.48, 2.50
+Ch 1-6|Term|स्थितप्रज्ञ|Who is the स्थितप्रज्ञ?|स्थितप्रज्ञ, "steady in wisdom": free of craving, unmoved by pleasure and pain, senses drawn in like a tortoise's limbs.|Gītā 2.55 to 58
+Ch 1-6|Idea|The ladder of ruin|How does dwelling on objects lead to ruin?|It breeds attachment (सङ्ग), then desire (काम), anger (क्रोध), delusion, loss of memory, loss of reason, and ruin.|Gītā 2.62 to 63
+Ch 1-6|Walkthrough|No one can stop acting|What does अर्जुन ask at the start of chapter 3?|If knowledge is higher, why act at all? कृष्ण answers that no one can stay without acting even for a moment.|Gītā 3.1 to 5
+Ch 1-6|Idea|Work as यज्ञ|Which work does not bind?|Work done as यज्ञ, an offering to विष्णु, does not bind; all other work binds.|Gītā 3.9
+Ch 1-6|Idea|Lead by example|Why should a leader keep acting?|Others follow what the great do. King जनक reached perfection through action.|Gītā 3.20 to 21
+Ch 1-6|Line|One's own धर्म|श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्\nWhat does it say?|Better one's own धर्म (स्वधर्म) done imperfectly than another's done well.|Gītā 3.35
+Ch 1-6|Idea|काम, the enemy|What drives people to wrong, says कृष्ण?|काम, desire, born of रजस् and turning into anger, is the enemy here.|Gītā 3.37
+Ch 1-6|Walkthrough|An ancient योग|To whom did कृष्ण first teach this योग?|To विवस्वान्, the sun, who passed it to मनु. Over time it was lost, so कृष्ण teaches it again to अर्जुन.|Gītā 4.1 to 3
+Ch 1-6|Line|Whenever धर्म declines|यदा यदा हि धर्मस्य ग्लानिर्भवति भारत\nWhat does it promise?|Whenever धर्म declines and अधर्म rises, the Lord comes forth, age after age, to protect the good and restore धर्म.|Gītā 4.7 to 8
+Ch 1-6|Idea|Action in inaction|What does the wise one see in action?|The wise see अकर्म, inaction, in कर्म, action, and action in inaction.|Gītā 4.18
+Ch 1-6|Idea|How to learn|How should one learn the truth?|By प्रणिपात, bowing; by परिप्रश्न, asking; and by सेवा, serving those who know and have seen the truth.|Gītā 4.34
+Ch 1-6|Idea|The boat of ज्ञान|What can the boat of knowledge do?|ज्ञान carries even the worst wrongdoer across all sin. It burns up कर्म as fire burns wood.|Gītā 4.36 to 37
+Ch 1-6|Walkthrough|Work done in योग|Renouncing work or doing it: which is better, says chapter 5?|Both संन्यास, renouncing work, and कर्मयोग lead to freedom, but कर्मयोग is better.|Gītā 5.2
+Ch 1-6|Idea|The lotus leaf|How does one act without being stained?|Offer the act to the Lord and give up attachment, and sin does not touch you, as water does not wet a lotus leaf.|Gītā 5.10
+Ch 1-6|Idea|The equal eye|What do the wise see in a priest, a cow, an elephant and a dog?|The wise see the same Lord dwelling in a learned priest, a cow, an elephant and a dog. They look on all with an equal eye.|Gītā 5.18
+Ch 1-6|Idea|The way to शान्ति|What brings peace, at the end of chapter 5?|शान्ति, peace, comes from knowing कृष्ण as the enjoyer of every यज्ञ, the lord of all worlds and the friend of all beings.|Gītā 5.29
 Ch 1-6|Idea|Your mind, friend or foe|Who is your friend and who your enemy, says chapter 6?|Your own mind is your friend or your enemy. Lift yourself by yourself; a mastered mind is a friend.|Gītā 6.5 to 6
-Ch 1-6|Walkthrough|How to meditate|How does chapter 6 teach to meditate?|Sit in a clean place, on a firm seat, body and head still, gaze steady, mind fixed on the Lord.|Gītā 6.11 to 14
-Ch 1-6|Idea|Moderation|Who is yoga not for?|Yoga is not for one who eats or sleeps too much or too little. Moderation removes sorrow.|Gītā 6.16 to 17
-Ch 1-6|Idea|A lamp in still air|What is a steady mind compared to?|A steady mind is like a lamp in a windless place, whose flame does not flicker.|Gītā 6.19
-Ch 1-6|Idea|Practice and detachment|How is the restless mind held?|The restless mind is held by practice (abhyāsa) and detachment (vairāgya).|Gītā 6.35
-Ch 1-6|Idea|The highest yogi|Which yogi does Kṛṣṇa call the highest?|The highest yogi worships Kṛṣṇa with faith, the inner self absorbed in him.|Gītā 6.47
-Ch 7-12|Walkthrough|Kṛṣṇa's two natures|What are Kṛṣṇa's two natures, in chapter 7?|Kṛṣṇa's lower nature has eight parts: earth, water, fire, air, space, mind, intellect and ego. His higher nature is the souls.|Gītā 7.4 to 5
-Ch 7-12|Idea|Pearls on a thread|How is the world held in Kṛṣṇa?|All this is strung on Kṛṣṇa like pearls on a thread.|Gītā 7.7
-Ch 7-12|Idea|Four who worship|Who are the four kinds of people who worship Kṛṣṇa?|Four kinds worship Kṛṣṇa: the distressed, the seeker of knowledge, the seeker of wealth, and the wise. The wise one is dearest.|Gītā 7.16 to 17
-Ch 7-12|Idea|Vāsudeva is all|Who is the rare great soul of 7.19?|After many births, the wise one takes refuge knowing "Vāsudeva is all". Such a great soul is rare.|Gītā 7.19
-Ch 7-12|Idea|The last thought|What decides where one goes at death, says chapter 8?|What one remembers at the end decides where one goes. So remember Kṛṣṇa at all times, and fight.|Gītā 8.5 to 7
-Ch 7-12|Idea|A day of Brahmā|How long is a day of Brahmā?|A day of Brahmā lasts a thousand rounds of the four yugas. Worlds appear at its dawn and dissolve at its night.|Gītā 8.17 to 18
-Ch 7-12|Idea|Two paths at death|What are the two paths at death?|At death there is the path of light, from which there is no return, and the path of smoke, which returns to birth.|Gītā 8.24 to 26
-Ch 7-12|Walkthrough|The royal secret|What is chapter 9 called?|Chapter 9 is Rāja Vidyā Rāja Guhya Yoga, "the royal knowledge and the royal secret".|
-Ch 7-12|Idea|Like wind in space|How are beings in Kṛṣṇa, yet not in him?|All beings rest in Kṛṣṇa as the wind moves in space, yet he is not bound or limited by them.|Gītā 9.4 to 6
-Ch 7-12|Idea|He carries his devotee|What does Kṛṣṇa promise those who worship him alone?|To those who worship him alone, Kṛṣṇa brings what they lack and keeps what they have.|Gītā 9.22
-Ch 7-12|Line|A leaf, a flower|पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति\nWhat does it say?|A leaf, a flower, a fruit or water, offered with love, Kṛṣṇa accepts.|Gītā 9.26
-Ch 7-12|Idea|My devotee never perishes|What does Kṛṣṇa declare about his devotee?|"My devotee never perishes." Even one who did wrong becomes righteous by turning to Kṛṣṇa.|Gītā 9.30 to 31
-Ch 7-12|Walkthrough|Kṛṣṇa's glories|What is chapter 10 about?|Chapter 10, Vibhūti Yoga, shows Kṛṣṇa's glories, where his power shines most in the world.|
-Ch 7-12|Idea|Glories named|Give some of Kṛṣṇa's glories from chapter 10.|Among the Ādityas he is Viṣṇu, among lights the sun, among rivers the Gaṅgā, among letters "a".|Gītā 10.21, 10.31, 10.33
-Ch 7-12|Idea|One fragment|How does chapter 10 end?|With one fragment of himself, Kṛṣṇa upholds the whole universe.|Gītā 10.42
-Ch 7-12|Walkthrough|The cosmic form|What does Arjuna see in chapter 11?|Arjuna sees Kṛṣṇa's cosmic form, the universe in his body, through a divine eye Kṛṣṇa gives him.|Gītā 11.8
-Ch 7-12|Idea|A thousand suns|How bright is the cosmic form?|The cosmic form shines as if a thousand suns rose in the sky at once.|Gītā 11.12
-Ch 7-12|Idea|I am Time|What does Kṛṣṇa call himself in 11.32?|Kṛṣṇa calls himself Time, the destroyer of worlds. The warriors are already slain; Arjuna is only the instrument.|Gītā 11.32 to 33
-Ch 7-12|Idea|Seen by devotion alone|How can the cosmic form be seen?|The cosmic form is seen not by Vedas, penance, gifts or sacrifice, but only by single-minded devotion.|Gītā 11.53 to 54
-Ch 7-12|Walkthrough|Form over formless|Form or formless, who is best, asks chapter 12?|Those who worship Kṛṣṇa with faith, minds fixed on him, are best. The way of the unmanifest is harder.|Gītā 12.2 to 5
-Ch 7-12|Idea|Steps for the mind|What steps does Kṛṣṇa offer if you cannot fix your mind on him?|Fix your mind on Kṛṣṇa. If you cannot, practise. If not, work for him. If not even that, give up the fruit of action.|Gītā 12.8 to 11
-Ch 7-12|Idea|The dear devotee|What marks the devotee dear to Kṛṣṇa?|The devotee dear to Kṛṣṇa hates no one, is friendly and kind, free of "mine", and the same in pleasure and pain.|Gītā 12.13 to 14
-Ch 13-18|Walkthrough|Field and knower|What are the field and its knower, in chapter 13?|The body is the field; the one who knows it is the knower. Kṛṣṇa is the knower in every field.|Gītā 13, opening verses
-Ch 13-18|Idea|What true knowledge is|What does chapter 13 call true knowledge?|True knowledge is humility, not harming, patience, honesty, service to the teacher, purity, steadiness and self-control, among others.|Gītā 13, early verses
-Ch 13-18|Dvaita|The inner witness|In Madhva's reading, who is the witness in the body?|In Madhva's reading, the witness in the body is the Supreme Lord, distinct from the soul he watches over and guides.|Gītā 13
-Ch 13-18|Walkthrough|How the guṇas bind|How do the three guṇas bind, says chapter 14?|Sattva by joy and knowledge, rajas by craving and action, tamas by heedlessness and sleep.|Gītā 14.5 to 8
-Ch 13-18|Idea|Signs of each guṇa|How do you know which guṇa is rising?|Light in all the senses shows sattva; greed and restlessness, rajas; darkness and inertia, tamas.|Gītā 14.11 to 13
-Ch 13-18|Idea|Beyond the guṇas|How does one go beyond the three guṇas?|One goes beyond the three guṇas by serving Kṛṣṇa with unswerving devotion.|Gītā 14.26
-Ch 13-18|Walkthrough|The upside-down tree|What is the tree of chapter 15?|The world of saṃsāra is an aśvattha tree with roots above and branches below. Cut it with the axe of detachment.|Gītā 15.1 to 3
-Ch 13-18|Dvaita|An eternal part|What does "the soul is my eternal part" mean to Madhva?|For Madhva, the soul is the Lord's part in a dependent sense, like a reflection, never a piece cut from him.|Gītā 15.7
-Ch 13-18|Dvaita|The three puruṣas|Who are the three puruṣas of chapter 15?|The perishable (all beings), the imperishable (Lakṣmī, for Madhva) and the Supreme Person beyond both, Kṛṣṇa.|Gītā 15.16 to 18
-Ch 13-18|Walkthrough|Divine qualities|Name some divine qualities from chapter 16.|Fearlessness, purity, giving, self-control, truth, freedom from anger, kindness and humility.|Gītā 16.1 to 3
-Ch 13-18|Idea|Three gates to ruin|What are the three gates to ruin?|Desire, anger and greed are the three gates to ruin.|Gītā 16.21
-Ch 13-18|Idea|Let scripture guide|What should guide what you do and avoid?|Let scripture (śāstra), not impulse, guide what you do and avoid.|Gītā 16.24
-Ch 13-18|Walkthrough|Threefold faith|What does chapter 17 say about faith?|Faith takes the shape of one's nature, and is of three kinds by the guṇas.|Gītā 17.2 to 3
-Ch 13-18|Idea|Threefold food|How is food of three kinds?|Sāttvic food is fresh and nourishing; rājasic is bitter, sour, salty and burning; tāmasic is stale and spoiled.|Gītā 17.8 to 10
-Ch 13-18|Idea|Om Tat Sat|What is Om Tat Sat?|Om Tat Sat is a threefold name of Brahman. Acts of sacrifice, giving and austerity begin with it.|Gītā 17.23 to 24
-Ch 13-18|Walkthrough|Sannyāsa and tyāga|How do sannyāsa and tyāga differ, in chapter 18?|Sannyāsa gives up acts done from desire; tyāga gives up the fruit of every act.|Gītā 18.2
-Ch 13-18|Idea|Five causes of action|What are the five causes of every act?|Every act has five causes: the body, the doer, the instruments, the efforts, and the divine (daiva).|Gītā 18.14
-Ch 13-18|Idea|The Lord in every heart|Where does the Lord dwell, says 18.61?|The Lord dwells in the heart of every being, moving all by his power.|Gītā 18.61
-Ch 13-18|Line|Take refuge in me|सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज\nWhat does it say?|Give up all dharmas and take refuge in me alone; I will free you from every sin. Do not grieve.|Gītā 18.66
-Ch 13-18|Dvaita|Giving up all dharmas|How do Dvaita readers take "give up all dharmas"?|Dvaita readers take it as giving up reliance on one's own acts, not the acts themselves. Duties go on, done for the Lord.|Gītā 18.66
-Ch 13-18|Walkthrough|How the Gītā ends|How does the Gītā end?|Arjuna says his delusion is gone. Sañjaya says where Kṛṣṇa and Arjuna are, there are fortune and victory.|Gītā 18.73, 18.78
-Essence|Essence|The Gītā in one line|The Gītā in one line?|The self is eternal; do your duty without craving its fruit, offer it to the Lord, and take refuge in him.|
+Ch 1-6|Walkthrough|How to meditate|How does chapter 6 teach ध्यान, meditation?|Sit in a clean place, on a firm seat, body and head still, gaze steady, mind fixed on the Lord.|Gītā 6.11 to 14
+Ch 1-6|Idea|Moderation|Who is योग not for?|योग is not for one who eats or sleeps too much or too little. Moderation removes sorrow.|Gītā 6.16 to 17
+Ch 1-6|Idea|A lamp in still air|What is a steady mind compared to?|A steady mind is like a lamp (दीप) in a windless place, whose flame does not flicker.|Gītā 6.19
+Ch 1-6|Idea|अभ्यास and वैराग्य|How is the restless mind held?|By अभ्यास, steady practice, and वैराग्य, detachment.|Gītā 6.35
+Ch 1-6|Idea|The highest योगी|Which योगी does कृष्ण call the highest?|The one who worships कृष्ण with श्रद्धा, the inner self absorbed in him.|Gītā 6.47
+Ch 7-12|Walkthrough|कृष्ण's two प्रकृति|What are the two प्रकृति of chapter 7?|The lower has eight parts: earth, water, fire, air, space, mind, intellect and ego. The higher is the souls. Both belong to कृष्ण.|Gītā 7.4 to 5
+Ch 7-12|Idea|Pearls on a thread|How is the world held in कृष्ण?|All this is strung on कृष्ण like pearls on a thread.|Gītā 7.7
+Ch 7-12|Idea|Four who worship|Who are the four kinds of people who worship कृष्ण?|The distressed (आर्त), the seeker of knowledge, the seeker of wealth, and the wise (ज्ञानी). The wise one is dearest.|Gītā 7.16 to 17
+Ch 7-12|Idea|वासुदेवः सर्वम्|Who is the rare great soul of 7.19?|After many births the wise one takes refuge, knowing वासुदेवः सर्वम्, "वासुदेव is all". Such a महात्मा is rare.|Gītā 7.19
+Ch 7-12|Idea|The last thought|What decides where one goes at death, says chapter 8?|What one remembers at the end decides where one goes. So remember कृष्ण at all times, and fight.|Gītā 8.5 to 7
+Ch 7-12|Idea|A day of ब्रह्मा|How long is a day of ब्रह्मा?|A thousand rounds of the four युग. Worlds appear at its dawn and dissolve at its night.|Gītā 8.17 to 18
+Ch 7-12|Idea|Two paths at death|What are the two paths at death?|The path of light (शुक्लगति), from which there is no return, and the path of smoke (कृष्णगति), which returns to birth.|Gītā 8.24 to 26
+Ch 7-12|Walkthrough|राजविद्या राजगुह्य|What is chapter 9 called?|राजविद्याराजगुह्ययोग, "the royal knowledge and the royal secret".|
+Ch 7-12|Idea|Like wind in space|How are beings in कृष्ण, yet not in him?|All beings rest in कृष्ण as the wind moves in space, yet he is not bound or touched by them.|Gītā 9.4 to 6
+Ch 7-12|Idea|योगक्षेम|What does कृष्ण promise those who worship him alone?|योगक्षेमं वहाम्यहम्: he brings them what they lack and keeps what they have.|Gītā 9.22
+Ch 7-12|Line|A leaf, a flower|पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति\nWhat does it say?|A leaf, a flower, a fruit or water, offered with भक्ति, कृष्ण accepts.|Gītā 9.26
+Ch 7-12|Idea|न मे भक्तः प्रणश्यति|What does कृष्ण declare about his devotee?|न मे भक्तः प्रणश्यति, "my devotee never perishes". Even one who did wrong becomes righteous by turning to कृष्ण.|Gītā 9.30 to 31
+Ch 7-12|Walkthrough|विभूतियोग|What is chapter 10 about?|विभूतियोग shows कृष्ण's विभूति, his glories, where his power shines most in the world.|
+Ch 7-12|Idea|Glories named|Give some of कृष्ण's glories from chapter 10.|Among the आदित्य he is विष्णु, among lights the sun, among rivers the गङ्गा, among letters अ.|Gītā 10.21, 10.31, 10.33
+Ch 7-12|Idea|One fragment|How does chapter 10 end?|With one fragment of his power, कृष्ण upholds the whole universe.|Gītā 10.42
+Ch 7-12|Walkthrough|विश्वरूप|What does अर्जुन see in chapter 11?|कृष्ण's विश्वरूप, the cosmic form, the universe in his body, seen through a divine eye कृष्ण gives him.|Gītā 11.8
+Ch 7-12|Idea|A thousand suns|How bright is the विश्वरूप?|It shines as if a thousand suns rose in the sky at once.|Gītā 11.12
+Ch 7-12|Idea|कालोऽस्मि, I am Time|What does कृष्ण call himself in 11.32?|काल, Time, the destroyer of worlds. The warriors are already slain; अर्जुन is only the instrument (निमित्तमात्र).|Gītā 11.32 to 33
+Ch 7-12|Idea|Seen by भक्ति alone|How can the विश्वरूप be seen?|Not by the वेद, तपस्, gifts or यज्ञ, but only by single-minded भक्ति.|Gītā 11.53 to 54
+Ch 7-12|Walkthrough|Form over formless|Form or formless, who is best, asks chapter 12?|Those who worship कृष्ण with श्रद्धा, minds fixed on him, are best. The way of the unmanifest (अव्यक्त) is harder.|Gītā 12.2 to 5
+Ch 7-12|Idea|Steps for the mind|What steps does कृष्ण offer if you cannot fix your mind on him?|Fix your mind on कृष्ण. If you cannot, practise (अभ्यास). If not, work for him. If not even that, give up the fruit of action.|Gītā 12.8 to 11
+Ch 7-12|Idea|The dear devotee|What marks the devotee dear to कृष्ण?|He hates no one, is friendly and kind, free of "mine", and the same in pleasure and pain.|Gītā 12.13 to 14
+Ch 13-18|Walkthrough|क्षेत्र and क्षेत्रज्ञ|What are the field and its knower, in chapter 13?|The body is the क्षेत्र, the field; the one who knows it is the क्षेत्रज्ञ. कृष्ण is the knower in every field.|Gītā 13, opening verses
+Ch 13-18|Idea|What true ज्ञान is|What does chapter 13 call true knowledge?|Humility, अहिंसा, patience, honesty, service to the teacher, purity, steadiness and self-control, among others.|Gītā 13, early verses
+Ch 13-18|द्वैत|The inner witness|Who is the witness in the body?|The witness in the body is the Supreme Lord, distinct from the soul he watches over and guides.|Gītā 13
+Ch 13-18|Walkthrough|How the गुण bind|How do the three गुण bind, says chapter 14?|सत्त्व by joy and knowledge, रजस् by craving and action, तमस् by heedlessness and sleep.|Gītā 14.5 to 8
+Ch 13-18|Idea|Signs of each गुण|How do you know which गुण is rising?|Light in all the senses shows सत्त्व; greed and restlessness, रजस्; darkness and inertia, तमस्.|Gītā 14.11 to 13
+Ch 13-18|Idea|Beyond the गुण|How does one go beyond the three गुण?|By serving कृष्ण with unswerving भक्ति.|Gītā 14.26
+Ch 13-18|Walkthrough|The upside-down tree|What is the tree of chapter 15?|संसार is an अश्वत्थ tree with roots above and branches below. Cut it with the axe of detachment.|Gītā 15.1 to 3
+Ch 13-18|द्वैत|An eternal अंश|What does "the soul is my eternal part" mean?|The soul is the Lord's अंश only in a dependent sense, like a reflection (प्रतिबिम्ब), never a piece cut from him.|Gītā 15.7
+Ch 13-18|द्वैत|The three पुरुष|Who are the three पुरुष of chapter 15?|The क्षर, perishable (all beings); the अक्षर, imperishable, who is लक्ष्मी; and the पुरुषोत्तम beyond both, कृष्ण.|Gītā 15.16 to 18
+Ch 13-18|Walkthrough|दैवी सम्पत्|Name some divine qualities from chapter 16.|अभय (fearlessness), purity, giving, self-control, truth, freedom from anger, kindness and humility.|Gītā 16.1 to 3
+Ch 13-18|Idea|Three gates to ruin|What are the three gates to ruin?|काम, क्रोध and लोभ: desire, anger and greed.|Gītā 16.21
+Ch 13-18|Idea|Let शास्त्र guide|What should guide what you do and avoid?|Let शास्त्र, scripture, not impulse, guide what you do and avoid.|Gītā 16.24
+Ch 13-18|Walkthrough|Threefold श्रद्धा|What does chapter 17 say about faith?|श्रद्धा takes the shape of one's nature, and is of three kinds by the गुण.|Gītā 17.2 to 3
+Ch 13-18|Idea|Threefold food|How is food of three kinds?|सात्त्विक food is fresh and nourishing; राजस is bitter, sour, salty and burning; तामस is stale and spoiled.|Gītā 17.8 to 10
+Ch 13-18|Idea|ॐ तत् सत्|What is ॐ तत् सत्?|A threefold name of the Lord. Acts of यज्ञ, दान (giving) and तपस् begin with it.|Gītā 17.23 to 24
+Ch 13-18|Walkthrough|संन्यास and त्याग|How do संन्यास and त्याग differ, in chapter 18?|संन्यास gives up acts done from desire; त्याग gives up the fruit of every act.|Gītā 18.2
+Ch 13-18|Idea|Five causes of action|What are the five causes of every act?|The body, the doer, the instruments, the efforts, and दैव, the divine. The Lord is the fifth and chief cause.|Gītā 18.14
+Ch 13-18|Idea|The Lord in every heart|Where does the Lord dwell, says 18.61?|ईश्वरः सर्वभूतानां हृद्देशे: the Lord dwells in the heart of every being, moving all by his power.|Gītā 18.61
+Ch 13-18|Line|Take refuge in me|सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज\nWhat does it say?|Give up all धर्म and take refuge in me alone; I will free you from every sin. Do not grieve.|Gītā 18.66
+Ch 13-18|द्वैत|Giving up all धर्म|What does "give up all धर्म" mean?|Giving up reliance on one's own acts, and their fruits, not the acts themselves. Duties go on, done for the Lord.|Gītā 18.66
+Ch 13-18|Walkthrough|How the गीता ends|How does the गीता end?|अर्जुन says his delusion is gone. सञ्जय says where कृष्ण and अर्जुन are, there are fortune and victory.|Gītā 18.73, 18.78
+Essence|Essence|The गीता in one line|The गीता in one line?|The self is eternal; do your duty without craving its fruit, offer it to the Lord, and take refuge in him.|
 Essence|Deeper|Go deeper|Go deeper|Eknath Easwaran's Gītā on Kindle, or Edwin Arnold's free Kindle file.|
-@Sahasranāma
-Hymn|Map|The thousand names|What is the Viṣṇu Sahasranāma?|A hymn of the thousand names of Viṣṇu, taught by Bhīṣma to Yudhiṣṭhira.|
-Hymn|Map|Where it is found|Where in the Mahābhārata is it found?|It is in the Anuśāsana Parva, the thirteenth book of the Mahābhārata.|
-Hymn|Line|The first name|विश्वं विष्णुर्वषट्कारो\nWhat is the first name?|The first name is Viśvam, "the all" or "the all-pervading". Viṣṇu follows as the second.|
+@सहस्रनाम
+Hymn|Map|The thousand names|What is the विष्णुसहस्रनाम?|A hymn of the thousand names (नाम) of विष्णु, taught by भीष्म to युधिष्ठिर.|
+Hymn|Map|Where it is found|Where in the महाभारत is it found?|In the अनुशासनपर्व, the thirteenth book of the महाभारत.|
+Hymn|Line|The first name|विश्वं विष्णुर्वषट्कारो\nWhat is the first name?|The first name is विश्वम्, "the all" or "full in every way". विष्णु, "the all-pervading", follows as the second.|
 Hymn|Deeper|Go deeper|Go deeper|The Sanskrit text is at Heritage IIT Kanpur; your roadmap has it for daily recitation.|
