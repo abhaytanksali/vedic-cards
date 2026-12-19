@@ -25,7 +25,7 @@ Layers|Idea|What are karma-kāṇḍa and jñāna-kāṇḍa?|The ritual part of
 Layers|Term|What is a śākhā?|A branch of a Veda, kept by one line of teachers. Each Veda once had many; only a few survive.|
 Layers|Idea|How were the Vedas kept unchanged for thousands of years?|By memory, teacher to student, with recitation forms such as padapāṭha and ghanapāṭha that lock every syllable and accent.|
 Layers|Dvaita|What does Madhva hold about the words of the Veda?|They are eternal and authorless, and every word, in its highest sense, names Viṣṇu.|
-@Limbs and sciences
+@Vedāṅgas
 Vedāṅgas|Term|What are the Vedāṅgas?|The six "limbs of the Veda": the skills needed to recite it, understand it and use it in ritual.|
 Vedāṅgas|Map|Name the six Vedāṅgas.|Śikṣā, Chandas, Vyākaraṇa, Nirukta, Kalpa and Jyotiṣa.|
 Vedāṅgas|Term|What is Śikṣā?|Phonetics: how each sound and accent of the Veda is pronounced.|
@@ -36,7 +36,7 @@ Vedāṅgas|Term|What is Kalpa?|Ritual manuals: the Śrauta, Gṛhya, Dharma and
 Vedāṅgas|Term|What is Jyotiṣa as a Vedāṅga?|Astronomy and timekeeping, to fix the right day and hour for each rite.|
 Upavedas|Term|What are the Upavedas?|Four applied sciences linked to the Vedas.|
 Upavedas|Map|Name the four Upavedas.|Āyurveda (medicine), Dhanurveda (archery and war), Gāndharvaveda (music and dance) and Sthāpatyaveda (architecture). Some lists give Arthaśāstra instead.|
-@The darśanas
+@Darśanas
 Schools|Term|What is a darśana?|A "way of seeing": a school of philosophy, each with its own root text of sūtras.|
 Schools|Idea|What makes a school āstika or nāstika?|Āstika schools accept the Veda's authority. Nāstika ones, such as the Buddhist, Jaina and Cārvāka, do not.|
 Schools|Map|Name the six āstika darśanas.|Nyāya, Vaiśeṣika, Sāṃkhya, Yoga, Mīmāṃsā and Vedānta.|
@@ -51,7 +51,7 @@ Vedānta|Map|Name the three main schools of Vedānta and their founders.|Advaita
 Vedānta|Idea|What does Advaita teach, in one line?|Brahman alone is real; the self is Brahman, and the world of many is an appearance.|
 Vedānta|Idea|What does Viśiṣṭādvaita teach, in one line?|Souls and world are real, and form the body of God, who is one with them as a whole with its parts.|
 Vedānta|Dvaita|What does Dvaita teach, in one line?|God, souls and the world are real and forever distinct. Viṣṇu alone is independent. Madhva calls it Tattvavāda.|
-@Smṛti and Purāṇa
+@Smṛti
 Itihāsa|Term|What is Itihāsa?|"So it happened": the two epics, the Rāmāyaṇa and the Mahābhārata.|
 Itihāsa|Map|Who composed the Rāmāyaṇa, and how long is it?|Vālmīki, called the first poet. About 24,000 verses in 7 books called kāṇḍas.|
 Itihāsa|Map|Who composed the Mahābhārata, and how long is it?|Vyāsa. About 100,000 verses in 18 books called parvas. The Gītā sits in its Bhīṣma Parva.|
@@ -177,7 +177,7 @@ Madhva|Dvaita|How does Madhva read 2.12?|As proof that the Lord and the many sou
 Madhva|Dvaita|What is duty for, in Madhva's reading?|Done without desire, as worship, it purifies the mind for knowledge and devotion, which bring grace.|
 Essence|Essence|The Gītā in one line?|The self is eternal; do your duty without craving its fruit, offer it to the Lord, and take refuge in him.|
 Essence|Deeper|Go deeper|Eknath Easwaran's Gītā on Kindle, or Edwin Arnold's free Kindle file. Madhva's Gītā works are in Sanskrit at Heritage IIT Kanpur.|
-@Viṣṇu Sahasranāma
+@Sahasranāma
 Hymn|Map|What is the Viṣṇu Sahasranāma?|A hymn of the thousand names of Viṣṇu, taught by Bhīṣma to Yudhiṣṭhira.|
 Hymn|Map|Where in the Mahābhārata is it found?|In the Anuśāsana Parva, the thirteenth book.|
 Hymn|Line|विश्वं विष्णुर्वषट्कारो\nWhat is the first name?|Viśvam, "the all" or "the all-pervading". Viṣṇu follows as the second name.|
