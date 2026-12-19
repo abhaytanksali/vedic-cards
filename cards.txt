@@ -1,188 +1,181 @@
+# Line format: milestone|kind|title|question|answer|source. Title and answer make the learning card; question and answer the check card.
 #Orientation|compass
 @The map
-Map|Map|What are the two great classes of Hindu scripture?|Śruti, "what is heard", and Smṛti, "what is remembered".|
-Map|Term|What is Śruti?|The Vedas, held to be revealed and without any human author. They are the final authority.|
-Map|Term|What is Smṛti?|Texts remembered and handed down by sages: the epics, the Purāṇas, the Dharmaśāstras and more. They rest on Śruti.|
-Map|Idea|When a Smṛti text disagrees with the Veda, which wins?|The Veda. Smṛti is accepted only as far as it agrees with Śruti.|
-Map|Term|What is the prasthāna-traya?|The three foundations of Vedānta: the Upaniṣads, the Bhagavad Gītā and the Brahma Sūtra.|
-Map|Idea|Why does every Vedānta teacher write on the prasthāna-traya?|A school is taken seriously only if it explains all three. Śaṅkara, Rāmānuja and Madhva each did.|
-Map|Dvaita|Which texts does Madhva count as scripture?|The four Vedas, the Mahābhārata, the Pañcarātra, the original Rāmāyaṇa, and the Purāṇas that agree with them.|Brahma Sūtra Bhāṣya 1.1.3
+Map|Map|Two kinds of scripture|What are the two great classes of Hindu scripture?|Hindu scripture falls into Śruti, "what is heard", and Smṛti, "what is remembered".|
+Map|Term|Śruti|What is Śruti?|The Vedas, held to be revealed and without any human author. They are the final authority.|
+Map|Term|Smṛti|What is Smṛti?|Texts remembered and handed down by sages: the epics, the Purāṇas, the Dharmaśāstras and more. They rest on Śruti.|
+Map|Idea|Śruti outranks Smṛti|When a Smṛti text disagrees with the Veda, which wins?|The Veda always wins. Smṛti is accepted only as far as it agrees with Śruti.|
+Map|Term|The prasthāna-traya|What is the prasthāna-traya?|The three foundations of Vedānta: the Upaniṣads, the Bhagavad Gītā and the Brahma Sūtra.|
+Map|Idea|Why all three matter|Why does every Vedānta teacher write on the prasthāna-traya?|A school is taken seriously only if it explains all three. Śaṅkara, Rāmānuja and Madhva each did.|
+Map|Dvaita|Madhva's canon|Which texts does Madhva count as scripture?|Madhva counts the four Vedas, the Mahābhārata, the Pañcarātra, the original Rāmāyaṇa, and the Purāṇas that agree with them.|Brahma Sūtra Bhāṣya 1.1.3
 @The Vedas
-Vedas|Map|How many Vedas are there?|Four: the Ṛgveda, Yajurveda, Sāmaveda and Atharvaveda.|
-Vedas|Map|What is the Ṛgveda?|The oldest Veda: about 1,028 hymns of praise to the gods, in 10 books called maṇḍalas.|
-Vedas|Map|What is the Yajurveda?|Prose formulas and verses for performing the sacrifice. It has two branches, Śukla (white) and Kṛṣṇa (black).|
-Vedas|Idea|How do the Śukla and Kṛṣṇa Yajurveda differ?|In the Śukla, the formulas are kept apart from their explanation. In the Kṛṣṇa, the two are mixed together.|
-Vedas|Map|What is the Sāmaveda?|Verses, mostly taken from the Ṛgveda, set to melody for singing at the soma rites. Indian music traces itself to it.|
-Vedas|Map|What is the Atharvaveda?|Hymns for daily life: healing, protection, marriage, kingship, and some philosophy. The Muṇḍaka and Māṇḍūkya Upaniṣads belong to it.|
-Vedas|Story|Who arranged the Veda into four?|Vyāsa, called Veda Vyāsa, "the arranger". Tradition says he divided the one Veda and taught each part to a disciple.|
-Vedas|Story|Which disciple received which Veda from Vyāsa?|Paila the Ṛg, Vaiśampāyana the Yajur, Jaimini the Sāma, and Sumantu the Atharva.|
-Layers|Map|Name the four layers of each Veda.|Saṃhitā, Brāhmaṇa, Āraṇyaka and Upaniṣad.|
-Layers|Term|What is a Saṃhitā?|The core collection of a Veda: its hymns or formulas, the mantra portion.|
-Layers|Term|What is a Brāhmaṇa?|Prose that explains the rituals, how and why each act is done, often with stories.|
-Layers|Term|What is an Āraṇyaka?|A "forest book": meditation on the meaning behind the ritual, for those who withdrew to the forest.|
-Layers|Term|What is an Upaniṣad?|The philosophical close of a Veda, on Brahman and the self. It is also called Vedānta, "the end of the Veda".|
-Layers|Idea|What are karma-kāṇḍa and jñāna-kāṇḍa?|The ritual part of the Veda (Saṃhitā, Brāhmaṇa) and the knowledge part (Upaniṣads). Mīmāṃsā studies the first, Vedānta the second.|
-Layers|Term|What is a śākhā?|A branch of a Veda, kept by one line of teachers. Each Veda once had many; only a few survive.|
-Layers|Idea|How were the Vedas kept unchanged for thousands of years?|By memory, teacher to student, with recitation forms such as padapāṭha and ghanapāṭha that lock every syllable and accent.|
-Layers|Dvaita|What does Madhva hold about the words of the Veda?|They are eternal and authorless, and every word, in its highest sense, names Viṣṇu.|
+Vedas|Map|The four Vedas|How many Vedas are there?|There are four: the Ṛgveda, Yajurveda, Sāmaveda and Atharvaveda.|
+Vedas|Map|The Ṛgveda|What is the Ṛgveda?|The oldest Veda: about 1,028 hymns of praise to the gods, in 10 books called maṇḍalas.|
+Vedas|Map|The Yajurveda|What is the Yajurveda?|Prose formulas and verses for performing the sacrifice. It has two branches, Śukla (white) and Kṛṣṇa (black).|
+Vedas|Idea|White and Black Yajurveda|How do the Śukla and Kṛṣṇa Yajurveda differ?|In the Śukla, the formulas are kept apart from their explanation. In the Kṛṣṇa, the two are mixed together.|
+Vedas|Map|The Sāmaveda|What is the Sāmaveda?|Verses, mostly taken from the Ṛgveda, set to melody for singing at the soma rites. Indian music traces itself to it.|
+Vedas|Map|The Atharvaveda|What is the Atharvaveda?|Hymns for daily life: healing, protection, marriage, kingship, and some philosophy. The Muṇḍaka and Māṇḍūkya Upaniṣads belong to it.|
+Vedas|Story|Vyāsa the arranger|Who arranged the Veda into four?|Vyāsa, called Veda Vyāsa, "the arranger", divided the one Veda into four and taught each part to a disciple.|
+Vedas|Story|Vyāsa's four disciples|Which disciple received which Veda from Vyāsa?|Paila received the Ṛg, Vaiśampāyana the Yajur, Jaimini the Sāma, and Sumantu the Atharva.|
+Layers|Map|Four layers of a Veda|Name the four layers of each Veda.|Every Veda has four layers: Saṃhitā, Brāhmaṇa, Āraṇyaka and Upaniṣad.|
+Layers|Term|Saṃhitā|What is a Saṃhitā?|The core collection of a Veda: its hymns or formulas, the mantra portion.|
+Layers|Term|Brāhmaṇa|What is a Brāhmaṇa?|Prose that explains the rituals, how and why each act is done, often with stories.|
+Layers|Term|Āraṇyaka|What is an Āraṇyaka?|A "forest book": meditation on the meaning behind the ritual, for those who withdrew to the forest.|
+Layers|Term|Upaniṣad|What is an Upaniṣad?|The philosophical close of a Veda, on Brahman and the self. It is also called Vedānta, "the end of the Veda".|
+Layers|Idea|Ritual and knowledge|What are karma-kāṇḍa and jñāna-kāṇḍa?|The ritual part of the Veda (Saṃhitā, Brāhmaṇa) and the knowledge part (Upaniṣads). Mīmāṃsā studies the first, Vedānta the second.|
+Layers|Term|Śākhā|What is a śākhā?|A branch of a Veda, kept by one line of teachers. Each Veda once had many; only a few survive.|
+Layers|Idea|Kept by memory|How were the Vedas kept unchanged for thousands of years?|They were kept by memory, teacher to student, with recitation forms such as padapāṭha and ghanapāṭha that lock every syllable and accent.|
+Layers|Dvaita|Madhva on Vedic words|What does Madhva hold about the words of the Veda?|For Madhva the Veda's words are eternal and authorless, and every word, in its highest sense, names Viṣṇu.|
 @Vedāṅgas
-Vedāṅgas|Term|What are the Vedāṅgas?|The six "limbs of the Veda": the skills needed to recite it, understand it and use it in ritual.|
-Vedāṅgas|Map|Name the six Vedāṅgas.|Śikṣā, Chandas, Vyākaraṇa, Nirukta, Kalpa and Jyotiṣa.|
-Vedāṅgas|Term|What is Śikṣā?|Phonetics: how each sound and accent of the Veda is pronounced.|
-Vedāṅgas|Term|What is Chandas?|Metre: the count and pattern of syllables in a verse.|
-Vedāṅgas|Term|What is Vyākaraṇa?|Grammar. Its great text is Pāṇini's Aṣṭādhyāyī.|
-Vedāṅgas|Term|What is Nirukta?|Etymology: explaining hard Vedic words. The classic text is Yāska's Nirukta.|
-Vedāṅgas|Term|What is Kalpa?|Ritual manuals: the Śrauta, Gṛhya, Dharma and Śulba Sūtras.|
-Vedāṅgas|Term|What is Jyotiṣa as a Vedāṅga?|Astronomy and timekeeping, to fix the right day and hour for each rite.|
-Upavedas|Term|What are the Upavedas?|Four applied sciences linked to the Vedas.|
-Upavedas|Map|Name the four Upavedas.|Āyurveda (medicine), Dhanurveda (archery and war), Gāndharvaveda (music and dance) and Sthāpatyaveda (architecture). Some lists give Arthaśāstra instead.|
+Vedāṅgas|Term|The Vedāṅgas|What are the Vedāṅgas?|The six "limbs of the Veda": the skills needed to recite it, understand it and use it in ritual.|
+Vedāṅgas|Map|The six Vedāṅgas|Name the six Vedāṅgas.|Śikṣā, Chandas, Vyākaraṇa, Nirukta, Kalpa and Jyotiṣa.|
+Vedāṅgas|Term|Śikṣā|What is Śikṣā?|Phonetics: how each sound and accent of the Veda is pronounced.|
+Vedāṅgas|Term|Chandas|What is Chandas?|Metre: the count and pattern of syllables in a verse.|
+Vedāṅgas|Term|Vyākaraṇa|What is Vyākaraṇa?|Grammar. Its great text is Pāṇini's Aṣṭādhyāyī.|
+Vedāṅgas|Term|Nirukta|What is Nirukta?|Etymology: explaining hard Vedic words. The classic text is Yāska's Nirukta.|
+Vedāṅgas|Term|Kalpa|What is Kalpa?|Ritual manuals: the Śrauta, Gṛhya, Dharma and Śulba Sūtras.|
+Vedāṅgas|Term|Jyotiṣa|What is Jyotiṣa as a Vedāṅga?|Astronomy and timekeeping, to fix the right day and hour for each rite.|
+Upavedas|Term|The Upavedas|What are the Upavedas?|Four applied sciences linked to the Vedas.|
+Upavedas|Map|The four Upavedas|Name the four Upavedas.|Āyurveda (medicine), Dhanurveda (archery and war), Gāndharvaveda (music and dance) and Sthāpatyaveda (architecture). Some lists give Arthaśāstra instead.|
 @Darśanas
-Schools|Term|What is a darśana?|A "way of seeing": a school of philosophy, each with its own root text of sūtras.|
-Schools|Idea|What makes a school āstika or nāstika?|Āstika schools accept the Veda's authority. Nāstika ones, such as the Buddhist, Jaina and Cārvāka, do not.|
-Schools|Map|Name the six āstika darśanas.|Nyāya, Vaiśeṣika, Sāṃkhya, Yoga, Mīmāṃsā and Vedānta.|
-Schools|Map|How are the six darśanas paired?|Nyāya with Vaiśeṣika, Sāṃkhya with Yoga, and Mīmāṃsā with Vedānta.|
-Schools|Term|What is Nyāya about, and who founded it?|Logic and how we come to know. Its sūtras are by Gautama, also called Akṣapāda.|
-Schools|Term|What is Vaiśeṣika about, and who founded it?|The categories of what exists, and atoms. Its sūtras are by Kaṇāda.|
-Schools|Term|What is Sāṃkhya about, and who founded it?|Two realities, spirit (puruṣa) and matter (prakṛti). Its founder is the sage Kapila.|
-Schools|Term|What is Yoga about, and what is its text?|Training the mind to stillness. Its text is Patañjali's Yoga Sūtra.|
-Schools|Term|What is Mīmāṃsā about, and who founded it?|How to read the Veda's ritual commands. Its sūtras are by Jaimini.|
-Schools|Term|What is Vedānta about, and what is its text?|Brahman as taught in the Upaniṣads. Its text is Bādarāyaṇa's Brahma Sūtra.|
-Vedānta|Map|Name the three main schools of Vedānta and their founders.|Advaita (Śaṅkara), Viśiṣṭādvaita (Rāmānuja) and Dvaita (Madhva).|
-Vedānta|Idea|What does Advaita teach, in one line?|Brahman alone is real; the self is Brahman, and the world of many is an appearance.|
-Vedānta|Idea|What does Viśiṣṭādvaita teach, in one line?|Souls and world are real, and form the body of God, who is one with them as a whole with its parts.|
-Vedānta|Dvaita|What does Dvaita teach, in one line?|God, souls and the world are real and forever distinct. Viṣṇu alone is independent. Madhva calls it Tattvavāda.|
+Schools|Term|Darśana|What is a darśana?|A "way of seeing": a school of philosophy, each with its own root text of sūtras.|
+Schools|Idea|Āstika and nāstika|What makes a school āstika or nāstika?|Āstika schools accept the Veda's authority. Nāstika ones, such as the Buddhist, Jaina and Cārvāka, do not.|
+Schools|Map|The six darśanas|Name the six āstika darśanas.|Nyāya, Vaiśeṣika, Sāṃkhya, Yoga, Mīmāṃsā and Vedānta.|
+Schools|Map|Three pairs|How are the six darśanas paired?|Nyāya with Vaiśeṣika, Sāṃkhya with Yoga, and Mīmāṃsā with Vedānta.|
+Schools|Term|Nyāya|What is Nyāya about, and who founded it?|Logic and how we come to know. Its sūtras are by Gautama, also called Akṣapāda.|
+Schools|Term|Vaiśeṣika|What is Vaiśeṣika about, and who founded it?|The categories of what exists, and atoms. Its sūtras are by Kaṇāda.|
+Schools|Term|Sāṃkhya|What is Sāṃkhya about, and who founded it?|Two realities, spirit (puruṣa) and matter (prakṛti). Its founder is the sage Kapila.|
+Schools|Term|Yoga|What is Yoga about, and what is its text?|Training the mind to stillness. Its text is Patañjali's Yoga Sūtra.|
+Schools|Term|Mīmāṃsā|What is Mīmāṃsā about, and who founded it?|How to read the Veda's ritual commands. Its sūtras are by Jaimini.|
+Schools|Term|Vedānta|What is Vedānta about, and what is its text?|Brahman as taught in the Upaniṣads. Its text is Bādarāyaṇa's Brahma Sūtra.|
+Vedānta|Map|Three schools of Vedānta|Name the three main schools of Vedānta and their founders.|Advaita (Śaṅkara), Viśiṣṭādvaita (Rāmānuja) and Dvaita (Madhva).|
+Vedānta|Idea|Advaita|What does Advaita teach, in one line?|Brahman alone is real; the self is Brahman, and the world of many is an appearance.|
+Vedānta|Idea|Viśiṣṭādvaita|What does Viśiṣṭādvaita teach, in one line?|Souls and world are real, and form the body of God, who is one with them as a whole with its parts.|
+Vedānta|Dvaita|Dvaita|What does Dvaita teach, in one line?|God, souls and the world are real and forever distinct. Viṣṇu alone is independent. Madhva calls it Tattvavāda.|
 @Smṛti
-Itihāsa|Term|What is Itihāsa?|"So it happened": the two epics, the Rāmāyaṇa and the Mahābhārata.|
-Itihāsa|Map|Who composed the Rāmāyaṇa, and how long is it?|Vālmīki, called the first poet. About 24,000 verses in 7 books called kāṇḍas.|
-Itihāsa|Map|Who composed the Mahābhārata, and how long is it?|Vyāsa. About 100,000 verses in 18 books called parvas. The Gītā sits in its Bhīṣma Parva.|
-Purāṇa|Term|What is a Purāṇa?|"Ancient lore": creation, lineages, avatāras and stories of the gods. There are 18 major Purāṇas.|
-Purāṇa|Map|What are the five marks of a Purāṇa?|Creation, re-creation after dissolution, lineages, the ages of the Manus, and the history of dynasties.|
-Purāṇa|Map|What is the Bhāgavata Purāṇa?|The best-loved Vaiṣṇava Purāṇa, in 12 books called skandhas. Kṛṣṇa's life fills the tenth.|
-Dharma|Term|What is a Dharmaśāstra?|A treatise on law and right conduct. The best known are those of Manu and Yājñavalkya.|
-Dharma|Term|What are the Āgamas?|Texts of temple worship and ritual: Pāñcarātra and Vaikhānasa for Viṣṇu, the Śaiva Āgamas, and the Śākta Tantras.|
+Itihāsa|Term|Itihāsa|What is Itihāsa?|"So it happened": the two epics, the Rāmāyaṇa and the Mahābhārata.|
+Itihāsa|Map|The Rāmāyaṇa|Who composed the Rāmāyaṇa, and how long is it?|Vālmīki, called the first poet, composed it: about 24,000 verses in 7 books called kāṇḍas.|
+Itihāsa|Map|The Mahābhārata|Who composed the Mahābhārata, and how long is it?|Vyāsa composed it: about 100,000 verses in 18 books called parvas. The Gītā sits in its Bhīṣma Parva.|
+Purāṇa|Term|Purāṇa|What is a Purāṇa?|"Ancient lore": creation, lineages, avatāras and stories of the gods. There are 18 major Purāṇas.|
+Purāṇa|Map|Five marks of a Purāṇa|What are the five marks of a Purāṇa?|Creation, re-creation after dissolution, lineages, the ages of the Manus, and the history of dynasties.|
+Purāṇa|Map|The Bhāgavata|What is the Bhāgavata Purāṇa?|The best-loved Vaiṣṇava Purāṇa, in 12 books called skandhas. Kṛṣṇa's life fills the tenth.|
+Dharma|Term|Dharmaśāstra|What is a Dharmaśāstra?|A treatise on law and right conduct. The best known are those of Manu and Yājñavalkya.|
+Dharma|Term|The Āgamas|What are the Āgamas?|Texts of temple worship and ritual: Pāñcarātra and Vaikhānasa for Viṣṇu, the Śaiva Āgamas, and the Śākta Tantras.|
 @Core ideas
-Ideas|Term|What is dharma?|What upholds: duty, right order, and the right way to live for one's place in life.|
-Ideas|Term|What is ṛta?|The cosmic order of the Vedic hymns, keeping seasons, sacrifice and right living in line. Dharma grows out of this older idea.|
-Ideas|Term|What is karma?|Action and its result. Every act leaves a fruit that returns to the one who did it.|
-Ideas|Term|What is saṃsāra?|The round of birth, death and rebirth that karma keeps turning.|
-Ideas|Term|What is mokṣa?|Release from saṃsāra, the highest goal of life.|
-Ideas|Term|What are the four puruṣārthas?|The four aims of life: dharma (right living), artha (wealth), kāma (pleasure) and mokṣa (release).|
-Ideas|Term|What is the ātman?|The self: the conscious one in each being, distinct from body and mind.|
-Ideas|Term|What is Brahman?|The supreme reality of the Upaniṣads. Madhva identifies Brahman with Viṣṇu, full of every good quality.|
-Ideas|Term|What is Īśvara?|The Lord: God as the ruler and cause of the world.|
-Ideas|Term|What is prakṛti?|Primal matter, from which body, mind and world unfold. For Madhva it is real and under the Lord's control.|
-Ideas|Term|What are the three guṇas?|Sattva, rajas and tamas: the three strands that make up prakṛti and colour every being.|
-Ideas|Idea|What does each guṇa bring?|Sattva brings clarity and goodness, rajas passion and restless activity, tamas dullness and inertia.|
-Ideas|Dvaita|How do Advaita and Madhva read māyā?|For Advaita, the power that makes Brahman appear as the world. For Madhva, the Lord's own will; the world is real.|
-Ideas|Term|What is yajña?|Sacrifice or offering. The Gītā widens it to any act offered to God.|
-Ideas|Term|What is bhakti?|Loving devotion to God. In Dvaita, devotion grounded in knowledge of his greatness is the main way to mokṣa.|
-Ideas|Term|What is jñāna?|Knowledge, above all of God and of the self.|
-Ideas|Term|What is an avatāra?|A descent of God into the world in a form. Viṣṇu's ten avatāras are the best known.|
-Ideas|Dvaita|Are Viṣṇu's avatāras partial in Madhva's view?|No. Every avatāra is the whole Lord, with the same perfect qualities.|
-Ideas|Map|Name the four yugas in order.|Kṛta (or Satya), Tretā, Dvāpara and Kali. Each is shorter and less righteous than the one before. This is the Kali yuga.|
-Ideas|Term|What is Om?|The sacred syllable spoken at the start of recitation. The Upaniṣads call it the sound of Brahman.|
-Ideas|Term|What is a mantra?|A sacred formula or verse, above all from the Veda, used in recitation and worship.|
-Ideas|Term|What is paramparā?|The unbroken line of teachers through which scripture and its meaning are handed down.|
-Ideas|Term|What is a pramāṇa?|A means of valid knowledge. Madhva accepts three: perception, inference and scripture.|
-Ideas|Dvaita|In Dvaita, what finally grants mokṣa?|The Lord's grace, won through knowledge and devotion. Effort matters, but grace decides.|
-Ideas|Term|What is tapas?|The heat of discipline: austerity that purifies and gives strength.|
-Ideas|Term|What is śraddhā?|Faith or trust, which makes study and practice bear fruit.|
-Ideas|Term|What is ahiṃsā?|Not harming any being. It is a core virtue in Yoga, in the Dharmaśāstras and in Jainism.|
-Essence|Essence|The Hindu scriptures in one line?|Śruti at the root, Smṛti built on it, sciences to read it, darśanas to think it through, all aimed at mokṣa.|
-Essence|Deeper|Go deeper|Gavin Flood's An Introduction to Hinduism gives the whole map. It is print only; see your roadmap doc.|
+Ideas|Term|Dharma|What is dharma?|What upholds: duty, right order, and the right way to live for one's place in life.|
+Ideas|Term|Ṛta|What is ṛta?|The cosmic order of the Vedic hymns, keeping seasons, sacrifice and right living in line. Dharma grows out of this older idea.|
+Ideas|Term|Karma|What is karma?|Action and its result. Every act leaves a fruit that returns to the one who did it.|
+Ideas|Term|Saṃsāra|What is saṃsāra?|The round of birth, death and rebirth that karma keeps turning.|
+Ideas|Term|Mokṣa|What is mokṣa?|Release from saṃsāra, the highest goal of life.|
+Ideas|Term|Four aims of life|What are the four puruṣārthas?|The four aims of life: dharma (right living), artha (wealth), kāma (pleasure) and mokṣa (release).|
+Ideas|Term|Ātman|What is the ātman?|The self: the conscious one in each being, distinct from body and mind.|
+Ideas|Term|Brahman|What is Brahman?|The supreme reality of the Upaniṣads. Madhva identifies Brahman with Viṣṇu, full of every good quality.|
+Ideas|Term|Īśvara|What is Īśvara?|The Lord: God as the ruler and cause of the world.|
+Ideas|Term|Prakṛti|What is prakṛti?|Primal matter, from which body, mind and world unfold. For Madhva it is real and under the Lord's control.|
+Ideas|Term|The three guṇas|What are the three guṇas?|Sattva, rajas and tamas: the three strands that make up prakṛti and colour every being.|
+Ideas|Idea|What each guṇa brings|What does each guṇa bring?|Sattva brings clarity and goodness, rajas passion and restless activity, tamas dullness and inertia.|
+Ideas|Dvaita|Māyā, two readings|How do Advaita and Madhva read māyā?|For Advaita, the power that makes Brahman appear as the world. For Madhva, the Lord's own will; the world is real.|
+Ideas|Term|Yajña|What is yajña?|Sacrifice or offering. The Gītā widens it to any act offered to God.|
+Ideas|Term|Bhakti|What is bhakti?|Loving devotion to God. In Dvaita, devotion grounded in knowledge of his greatness is the main way to mokṣa.|
+Ideas|Term|Jñāna|What is jñāna?|Knowledge, above all of God and of the self.|
+Ideas|Term|Avatāra|What is an avatāra?|A descent of God into the world in a form. Viṣṇu's ten avatāras are the best known.|
+Ideas|Dvaita|Whole avatāras|Are Viṣṇu's avatāras partial in Madhva's view?|Every avatāra of Viṣṇu is the whole Lord, with the same perfect qualities, never a part.|
+Ideas|Map|The four yugas|Name the four yugas in order.|Kṛta (or Satya), Tretā, Dvāpara and Kali. Each is shorter and less righteous than the one before. This is the Kali yuga.|
+Ideas|Term|Om|What is Om?|The sacred syllable spoken at the start of recitation. The Upaniṣads call it the sound of Brahman.|
+Ideas|Term|Mantra|What is a mantra?|A sacred formula or verse, above all from the Veda, used in recitation and worship.|
+Ideas|Term|Paramparā|What is paramparā?|The unbroken line of teachers through which scripture and its meaning are handed down.|
+Ideas|Term|Pramāṇa|What is a pramāṇa?|A means of valid knowledge. Madhva accepts three: perception, inference and scripture.|
+Ideas|Dvaita|Grace decides|In Dvaita, what finally grants mokṣa?|The Lord's grace, won through knowledge and devotion. Effort matters, but grace decides.|
+Ideas|Term|Tapas|What is tapas?|The heat of discipline: austerity that purifies and gives strength.|
+Ideas|Term|Śraddhā|What is śraddhā?|Faith or trust, which makes study and practice bear fruit.|
+Ideas|Term|Ahiṃsā|What is ahiṃsā?|Not harming any being. It is a core virtue in Yoga, in the Dharmaśāstras and in Jainism.|
+Essence|Essence|The whole map|The Hindu scriptures in one line?|Śruti at the root, Smṛti built on it, sciences to read it, darśanas to think it through, all aimed at mokṣa.|
+Essence|Deeper|Go deeper|Go deeper|Gavin Flood's An Introduction to Hinduism gives the whole map. It is print only; see your roadmap doc.|
 #Gītā|flower-lotus
 @Bhagavad Gītā
-Map|Map|What is the Bhagavad Gītā?|A dialogue of about 700 verses between Kṛṣṇa and Arjuna, in 18 chapters.|
-Map|Map|Where does the Gītā sit?|In the Bhīṣma Parva, the sixth book of the Mahābhārata.|
-Map|Map|Who narrates the Gītā, and to whom?|Sañjaya, given divine sight by Vyāsa, tells it to the blind king Dhṛtarāṣṭra.|
-Map|Idea|How are the 18 chapters often grouped?|Three sets of six: action (1 to 6), devotion (7 to 12) and knowledge (13 to 18). It is a common grouping, not the only one.|
-Setting|Setting|Where and when is the Gītā spoken?|On the field of Kurukṣetra, between the two armies, just before the war begins.|
-Setting|Setting|Why does Arjuna refuse to fight?|He sees his teachers and kin in the enemy ranks, is overcome with grief, and drops his bow.|
-Ch 1-6|Line|धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः\nWhose words open the Gītā?|Dhṛtarāṣṭra's, asking Sañjaya what his sons and the Pāṇḍavas did on the field of dharma, Kurukṣetra.|Gītā 1.1
-Ch 1-6|Walkthrough|What is chapter 1 called?|Arjuna Viṣāda Yoga, "Arjuna's despair". The armies are counted, the conches blow, and Arjuna sees his kin.|
-Ch 1-6|Walkthrough|What does Arjuna fear will follow the war?|Killing kin will bring sin, destroy families and their dharma, and end the rites for the ancestors.|Gītā 1.36 to 44
-Ch 1-6|Walkthrough|How does chapter 1 end?|Arjuna sinks down in the chariot, casting aside bow and arrows, his mind overwhelmed by sorrow.|Gītā 1.47
-Ch 1-6|Walkthrough|What is the turning point of chapter 2?|Arjuna asks Kṛṣṇa to teach him as his disciple. The teaching begins.|Gītā 2.7
-Ch 1-6|Idea|Why should the wise not grieve for the dead?|The self is never born and never dies. It passes from body to body as the body passes through childhood, youth and age.|Gītā 2.12 to 13
-Ch 1-6|Line|कर्मण्येवाधिकारस्ते मा फलेषु कदाचन\nWhat does it say?|Your right is to the action alone, never to its fruits. Madhva reads it as work offered to Hari, who gives every fruit.|Gītā 2.47
-Ch 1-6|Idea|What does yoga mean in chapter 2?|Evenness of mind in success and failure, and skill in action.|Gītā 2.48, 2.50
-Ch 1-6|Term|Who is the sthitaprajña?|The person of steady wisdom: free of craving, unmoved by pleasure and pain, senses drawn in like a tortoise's limbs.|Gītā 2.55 to 58
-Ch 1-6|Idea|How does dwelling on objects lead to ruin?|It breeds attachment, then desire, anger, delusion, loss of memory, loss of reason, and ruin.|Gītā 2.62 to 63
-Ch 1-6|Walkthrough|What does Arjuna ask at the start of chapter 3?|Why act at all, if knowledge is higher? Kṛṣṇa answers that no one can stay without acting even for a moment.|Gītā 3.1 to 5
-Ch 1-6|Idea|Which work does not bind?|Work done as sacrifice. All other work binds.|Gītā 3.9
-Ch 1-6|Idea|Why should a leader keep acting?|Others follow what the great do. Janaka reached perfection through action.|Gītā 3.20 to 21
-Ch 1-6|Line|श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्\nWhat does it say?|Better one's own dharma done imperfectly than another's done well.|Gītā 3.35
-Ch 1-6|Idea|What drives people to wrong, says Kṛṣṇa?|Desire, born of rajas, which turns into anger. It is the enemy here.|Gītā 3.37
-Ch 1-6|Walkthrough|To whom did Kṛṣṇa first teach this yoga?|To Vivasvān, the sun, who passed it to Manu. Over time it was lost, so he teaches it again to Arjuna.|Gītā 4.1 to 3
-Ch 1-6|Line|यदा यदा हि धर्मस्य ग्लानिर्भवति भारत\nWhat does it promise?|Whenever dharma declines and wrong rises, the Lord comes forth, age after age, to protect the good and restore dharma.|Gītā 4.7 to 8
-Ch 1-6|Idea|What does the wise one see in action?|Inaction in action, and action in inaction.|Gītā 4.18
-Ch 1-6|Idea|How should one learn the truth?|By bowing, by asking, and by serving those who know and have seen it.|Gītā 4.34
-Ch 1-6|Idea|What can the boat of knowledge do?|Carry even the worst wrongdoer across all sin. Knowledge burns up karma as fire burns wood.|Gītā 4.36 to 37
-Ch 1-6|Walkthrough|Renouncing work or doing it: which is better, says chapter 5?|Both lead to freedom, but work done in yoga is better than giving work up.|Gītā 5.2
-Ch 1-6|Idea|How does one act without being stained?|Offer the act to Brahman and give up attachment, and sin does not touch you, as water does not wet a lotus leaf.|Gītā 5.10
-Ch 1-6|Idea|What do the wise see in a priest, a cow, an elephant and a dog?|The same. They look on all beings with an equal eye.|Gītā 5.18
-Ch 1-6|Idea|Knowing what brings peace, at the end of chapter 5?|Knowing Kṛṣṇa as the enjoyer of every sacrifice, the lord of all worlds and the friend of all beings.|Gītā 5.29
-Ch 1-6|Idea|Who is your friend and who your enemy, says chapter 6?|Your own mind. Lift yourself by yourself; a mastered mind is a friend, an unruly one an enemy.|Gītā 6.5 to 6
-Ch 1-6|Walkthrough|How does chapter 6 teach to meditate?|In a clean place, on a firm seat, body and head still, gaze steady, mind fixed on the Lord.|Gītā 6.11 to 14
-Ch 1-6|Idea|Who is yoga not for?|One who eats too much or too little, or sleeps too much or too little. Moderation removes sorrow.|Gītā 6.16 to 17
-Ch 1-6|Idea|What is a steady mind compared to?|A lamp in a windless place, whose flame does not flicker.|Gītā 6.19
-Ch 1-6|Idea|How is the restless mind held?|By practice (abhyāsa) and detachment (vairāgya).|Gītā 6.35
-Ch 1-6|Idea|Which yogi does Kṛṣṇa call the highest?|The one who worships him with faith, the inner self absorbed in him.|Gītā 6.47
-Ch 7-12|Walkthrough|What are Kṛṣṇa's two natures, in chapter 7?|A lower one of eight parts (earth, water, fire, air, space, mind, intellect, ego) and a higher one, the souls.|Gītā 7.4 to 5
-Ch 7-12|Idea|How is the world held in Kṛṣṇa?|All this is strung on him like pearls on a thread.|Gītā 7.7
-Ch 7-12|Idea|Who are the four kinds of people who worship Kṛṣṇa?|The distressed, the seeker of knowledge, the seeker of wealth, and the wise. The wise one is dearest.|Gītā 7.16 to 17
-Ch 7-12|Idea|Who is the rare great soul of 7.19?|The wise one who, after many births, takes refuge knowing "Vāsudeva is all".|Gītā 7.19
-Ch 7-12|Idea|What decides where one goes at death, says chapter 8?|What one remembers at the end. So remember Kṛṣṇa at all times, and fight.|Gītā 8.5 to 7
-Ch 7-12|Idea|How long is a day of Brahmā?|A thousand rounds of the four yugas. Worlds appear at its dawn and dissolve at its night.|Gītā 8.17 to 18
-Ch 7-12|Idea|What are the two paths at death?|The path of light, from which there is no return, and the path of smoke, which returns to birth.|Gītā 8.24 to 26
-Ch 7-12|Walkthrough|What is chapter 9 called?|Rāja Vidyā Rāja Guhya Yoga, "the royal knowledge and the royal secret".|
-Ch 7-12|Idea|How are beings in Kṛṣṇa, yet not in him?|As the wind moves in space. All rest in him, yet he is not bound or limited by them.|Gītā 9.4 to 6
-Ch 7-12|Idea|What does Kṛṣṇa promise those who worship him alone?|He brings what they lack and keeps what they have.|Gītā 9.22
-Ch 7-12|Line|पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति\nWhat does it say?|A leaf, a flower, a fruit or water, offered with love, Kṛṣṇa accepts.|Gītā 9.26
-Ch 7-12|Idea|What does Kṛṣṇa declare about his devotee?|"My devotee never perishes." Even one who did wrong becomes righteous by turning to him.|Gītā 9.30 to 31
-Ch 7-12|Walkthrough|What is chapter 10 about?|Vibhūti Yoga: Kṛṣṇa's glories, where his power shines most in the world.|
-Ch 7-12|Idea|Give some of Kṛṣṇa's glories from chapter 10.|Among the Ādityas he is Viṣṇu, among lights the sun, among rivers the Gaṅgā, among letters "a".|Gītā 10.21, 10.31, 10.33
-Ch 7-12|Idea|How does chapter 10 end?|With one fragment of himself, Kṛṣṇa upholds the whole universe.|Gītā 10.42
-Ch 7-12|Walkthrough|What does Arjuna see in chapter 11?|Kṛṣṇa's cosmic form, the universe in his body, through a divine eye Kṛṣṇa gives him.|Gītā 11.8
-Ch 7-12|Idea|How bright is the cosmic form?|As if a thousand suns rose in the sky at once.|Gītā 11.12
-Ch 7-12|Idea|What does Kṛṣṇa call himself in 11.32?|Time, the destroyer of worlds. The warriors are already slain; Arjuna is to be only the instrument.|Gītā 11.32 to 33
-Ch 7-12|Idea|How can the cosmic form be seen?|Not by Vedas, penance, gifts or sacrifice, but only by single-minded devotion.|Gītā 11.53 to 54
-Ch 7-12|Walkthrough|Form or formless, who is best, asks chapter 12?|Those who worship Kṛṣṇa with faith, minds fixed on him. The way of the unmanifest is harder.|Gītā 12.2 to 5
-Ch 7-12|Idea|What steps does Kṛṣṇa offer if you cannot fix your mind on him?|Then practise. If not, work for him. If not even that, give up the fruit of action.|Gītā 12.8 to 11
-Ch 7-12|Idea|What marks the devotee dear to Kṛṣṇa?|He hates no one, is friendly and kind, free of "mine", and the same in pleasure and pain.|Gītā 12.13 to 14
-Ch 13-18|Walkthrough|What are the field and its knower, in chapter 13?|The body is the field; the one who knows it is the knower. Kṛṣṇa is the knower in every field.|Gītā 13, opening verses
-Ch 13-18|Idea|What does chapter 13 call true knowledge?|Humility, not harming, patience, honesty, service to the teacher, purity, steadiness and self-control, among others.|Gītā 13, early verses
-Ch 13-18|Dvaita|In Madhva's reading, who is the witness in the body?|The Supreme Lord, distinct from the soul he watches over and guides.|Gītā 13
-Ch 13-18|Walkthrough|How do the three guṇas bind, says chapter 14?|Sattva by joy and knowledge, rajas by craving and action, tamas by heedlessness and sleep.|Gītā 14.5 to 8
-Ch 13-18|Idea|How do you know which guṇa is rising?|Light in all the senses shows sattva; greed and restlessness, rajas; darkness and inertia, tamas.|Gītā 14.11 to 13
-Ch 13-18|Idea|How does one go beyond the three guṇas?|By serving Kṛṣṇa with unswerving devotion.|Gītā 14.26
-Ch 13-18|Walkthrough|What is the tree of chapter 15?|An aśvattha with roots above and branches below: the world of saṃsāra. Cut it with the axe of detachment.|Gītā 15.1 to 3
-Ch 13-18|Dvaita|What does "the soul is my eternal part" mean to Madhva?|A dependent part, like a reflection: always the Lord's, never a piece cut from him.|Gītā 15.7
-Ch 13-18|Dvaita|Who are the three puruṣas of chapter 15?|The perishable (all beings), the imperishable (Lakṣmī, for Madhva) and the Supreme Person beyond both, Kṛṣṇa.|Gītā 15.16 to 18
-Ch 13-18|Walkthrough|Name some divine qualities from chapter 16.|Fearlessness, purity, giving, self-control, truth, freedom from anger, kindness and humility.|Gītā 16.1 to 3
-Ch 13-18|Idea|What are the three gates to ruin?|Desire, anger and greed.|Gītā 16.21
-Ch 13-18|Idea|What should guide what you do and avoid?|Scripture (śāstra), not impulse.|Gītā 16.24
-Ch 13-18|Walkthrough|What does chapter 17 say about faith?|Faith takes the shape of one's nature, and is of three kinds by the guṇas.|Gītā 17.2 to 3
-Ch 13-18|Idea|How is food of three kinds?|Sāttvic food is fresh and nourishing; rājasic is bitter, sour, salty and burning; tāmasic is stale and spoiled.|Gītā 17.8 to 10
-Ch 13-18|Idea|What is Om Tat Sat?|A threefold name of Brahman. Acts of sacrifice, giving and austerity begin with it.|Gītā 17.23 to 24
-Ch 13-18|Walkthrough|How do sannyāsa and tyāga differ, in chapter 18?|Sannyāsa gives up acts done from desire; tyāga gives up the fruit of every act.|Gītā 18.2
-Ch 13-18|Idea|What are the five causes of every act?|The body, the doer, the instruments, the efforts, and the divine (daiva).|Gītā 18.14
-Ch 13-18|Idea|Where does the Lord dwell, says 18.61?|In the heart of every being, moving all by his power.|Gītā 18.61
-Ch 13-18|Line|सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज\nWhat does it say?|Give up all dharmas and take refuge in me alone; I will free you from every sin. Do not grieve.|Gītā 18.66
-Ch 13-18|Dvaita|How do Dvaita readers take "give up all dharmas"?|As giving up reliance on one's own acts, not the acts themselves. Duties go on, done for the Lord.|Gītā 18.66
-Ch 13-18|Walkthrough|How does the Gītā end?|Arjuna says his delusion is gone. Sañjaya says where Kṛṣṇa and Arjuna are, there are fortune and victory.|Gītā 18.73, 18.78
-Madhva|Dvaita|Which two works did Madhva write on the Gītā?|The Gītā Bhāṣya, a short commentary, and the Gītā Tātparya Nirṇaya, on its intended meaning.|
-Madhva|Dvaita|What does the Gītā teach, for Madhva?|That Viṣṇu is supreme and that souls are his eternal, dependent servants.|
-Madhva|Dvaita|How does Madhva read 2.12?|As proof that the Lord and the many souls are all eternal and stay distinct.|Gītā 2.12
-Madhva|Dvaita|What is duty for, in Madhva's reading?|Done without desire, as worship, it purifies the mind for knowledge and devotion, which bring grace.|
-Essence|Essence|The Gītā in one line?|The self is eternal; do your duty without craving its fruit, offer it to the Lord, and take refuge in him.|
-Essence|Deeper|Go deeper|Eknath Easwaran's Gītā on Kindle, or Edwin Arnold's free Kindle file. Madhva's Gītā works are in Sanskrit at Heritage IIT Kanpur.|
+Map|Map|The Bhagavad Gītā|What is the Bhagavad Gītā?|A dialogue of about 700 verses between Kṛṣṇa and Arjuna, in 18 chapters.|
+Map|Map|Inside the Mahābhārata|Where does the Gītā sit?|In the Bhīṣma Parva, the sixth book of the Mahābhārata.|
+Map|Map|Sañjaya narrates|Who narrates the Gītā, and to whom?|Sañjaya, given divine sight by Vyāsa, tells it to the blind king Dhṛtarāṣṭra.|
+Map|Idea|Three sets of six|How are the 18 chapters often grouped?|Three sets of six: action (1 to 6), devotion (7 to 12) and knowledge (13 to 18). It is a common grouping, not the only one.|
+Setting|Setting|Kurukṣetra|Where and when is the Gītā spoken?|On the field of Kurukṣetra, between the two armies, just before the war begins.|
+Setting|Setting|Arjuna lays down his bow|Why does Arjuna refuse to fight?|He sees his teachers and kin in the enemy ranks, is overcome with grief, and drops his bow.|
+Ch 1-6|Line|The opening words|धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः\nWhose words open the Gītā?|These are Dhṛtarāṣṭra's words, asking Sañjaya what his sons and the Pāṇḍavas did on the field of dharma, Kurukṣetra.|Gītā 1.1
+Ch 1-6|Walkthrough|Arjuna's despair|What is chapter 1 called?|Arjuna Viṣāda Yoga, "Arjuna's despair". The armies are counted, the conches blow, and Arjuna sees his kin.|
+Ch 1-6|Walkthrough|Arjuna's fears|What does Arjuna fear will follow the war?|Killing kin will bring sin, destroy families and their dharma, and end the rites for the ancestors.|Gītā 1.36 to 44
+Ch 1-6|Walkthrough|Arjuna sinks down|How does chapter 1 end?|Arjuna sinks down in the chariot, casting aside bow and arrows, his mind overwhelmed by sorrow.|Gītā 1.47
+Ch 1-6|Walkthrough|Arjuna becomes a disciple|What is the turning point of chapter 2?|Arjuna asks Kṛṣṇa to teach him as his disciple, and the teaching begins.|Gītā 2.7
+Ch 1-6|Idea|The self never dies|Why should the wise not grieve for the dead?|The self is never born and never dies. It passes from body to body as the body passes through childhood, youth and age.|Gītā 2.12 to 13
+Ch 1-6|Line|Work, not its fruit|कर्मण्येवाधिकारस्ते मा फलेषु कदाचन\nWhat does it say?|Your right is to the action alone, never to its fruits. Madhva reads it as work offered to Hari, who gives every fruit.|Gītā 2.47
+Ch 1-6|Idea|Yoga is evenness|What does yoga mean in chapter 2?|Evenness of mind in success and failure, and skill in action.|Gītā 2.48, 2.50
+Ch 1-6|Term|Sthitaprajña|Who is the sthitaprajña?|The person of steady wisdom: free of craving, unmoved by pleasure and pain, senses drawn in like a tortoise's limbs.|Gītā 2.55 to 58
+Ch 1-6|Idea|The ladder of ruin|How does dwelling on objects lead to ruin?|It breeds attachment, then desire, anger, delusion, loss of memory, loss of reason, and ruin.|Gītā 2.62 to 63
+Ch 1-6|Walkthrough|No one can stop acting|What does Arjuna ask at the start of chapter 3?|Arjuna asks why he should act at all if knowledge is higher. Kṛṣṇa answers that no one can stay without acting even for a moment.|Gītā 3.1 to 5
+Ch 1-6|Idea|Work as sacrifice|Which work does not bind?|Work done as sacrifice does not bind; all other work binds.|Gītā 3.9
+Ch 1-6|Idea|Lead by example|Why should a leader keep acting?|Others follow what the great do. Janaka reached perfection through action.|Gītā 3.20 to 21
+Ch 1-6|Line|One's own dharma|श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्\nWhat does it say?|Better one's own dharma done imperfectly than another's done well.|Gītā 3.35
+Ch 1-6|Idea|Desire, the enemy|What drives people to wrong, says Kṛṣṇa?|Desire, born of rajas and turning into anger, is the enemy here.|Gītā 3.37
+Ch 1-6|Walkthrough|An ancient yoga|To whom did Kṛṣṇa first teach this yoga?|Kṛṣṇa first taught this yoga to Vivasvān, the sun, who passed it to Manu. Over time it was lost, so he teaches it again to Arjuna.|Gītā 4.1 to 3
+Ch 1-6|Line|Whenever dharma declines|यदा यदा हि धर्मस्य ग्लानिर्भवति भारत\nWhat does it promise?|Whenever dharma declines and wrong rises, the Lord comes forth, age after age, to protect the good and restore dharma.|Gītā 4.7 to 8
+Ch 1-6|Idea|Action in inaction|What does the wise one see in action?|The wise see inaction in action, and action in inaction.|Gītā 4.18
+Ch 1-6|Idea|How to learn|How should one learn the truth?|Learn by bowing, by asking, and by serving those who know and have seen the truth.|Gītā 4.34
+Ch 1-6|Idea|The boat of knowledge|What can the boat of knowledge do?|Knowledge carries even the worst wrongdoer across all sin. It burns up karma as fire burns wood.|Gītā 4.36 to 37
+Ch 1-6|Walkthrough|Work done in yoga|Renouncing work or doing it: which is better, says chapter 5?|Both renouncing work and doing it lead to freedom, but work done in yoga is better.|Gītā 5.2
+Ch 1-6|Idea|The lotus leaf|How does one act without being stained?|Offer the act to Brahman and give up attachment, and sin does not touch you, as water does not wet a lotus leaf.|Gītā 5.10
+Ch 1-6|Idea|The equal eye|What do the wise see in a priest, a cow, an elephant and a dog?|The wise see the same in a learned priest, a cow, an elephant and a dog. They look on all beings with an equal eye.|Gītā 5.18
+Ch 1-6|Idea|The way to peace|Knowing what brings peace, at the end of chapter 5?|Peace comes from knowing Kṛṣṇa as the enjoyer of every sacrifice, the lord of all worlds and the friend of all beings.|Gītā 5.29
+Ch 1-6|Idea|Your mind, friend or foe|Who is your friend and who your enemy, says chapter 6?|Your own mind is your friend or your enemy. Lift yourself by yourself; a mastered mind is a friend.|Gītā 6.5 to 6
+Ch 1-6|Walkthrough|How to meditate|How does chapter 6 teach to meditate?|Sit in a clean place, on a firm seat, body and head still, gaze steady, mind fixed on the Lord.|Gītā 6.11 to 14
+Ch 1-6|Idea|Moderation|Who is yoga not for?|Yoga is not for one who eats or sleeps too much or too little. Moderation removes sorrow.|Gītā 6.16 to 17
+Ch 1-6|Idea|A lamp in still air|What is a steady mind compared to?|A steady mind is like a lamp in a windless place, whose flame does not flicker.|Gītā 6.19
+Ch 1-6|Idea|Practice and detachment|How is the restless mind held?|The restless mind is held by practice (abhyāsa) and detachment (vairāgya).|Gītā 6.35
+Ch 1-6|Idea|The highest yogi|Which yogi does Kṛṣṇa call the highest?|The highest yogi worships Kṛṣṇa with faith, the inner self absorbed in him.|Gītā 6.47
+Ch 7-12|Walkthrough|Kṛṣṇa's two natures|What are Kṛṣṇa's two natures, in chapter 7?|Kṛṣṇa's lower nature has eight parts: earth, water, fire, air, space, mind, intellect and ego. His higher nature is the souls.|Gītā 7.4 to 5
+Ch 7-12|Idea|Pearls on a thread|How is the world held in Kṛṣṇa?|All this is strung on Kṛṣṇa like pearls on a thread.|Gītā 7.7
+Ch 7-12|Idea|Four who worship|Who are the four kinds of people who worship Kṛṣṇa?|Four kinds worship Kṛṣṇa: the distressed, the seeker of knowledge, the seeker of wealth, and the wise. The wise one is dearest.|Gītā 7.16 to 17
+Ch 7-12|Idea|Vāsudeva is all|Who is the rare great soul of 7.19?|After many births, the wise one takes refuge knowing "Vāsudeva is all". Such a great soul is rare.|Gītā 7.19
+Ch 7-12|Idea|The last thought|What decides where one goes at death, says chapter 8?|What one remembers at the end decides where one goes. So remember Kṛṣṇa at all times, and fight.|Gītā 8.5 to 7
+Ch 7-12|Idea|A day of Brahmā|How long is a day of Brahmā?|A day of Brahmā lasts a thousand rounds of the four yugas. Worlds appear at its dawn and dissolve at its night.|Gītā 8.17 to 18
+Ch 7-12|Idea|Two paths at death|What are the two paths at death?|At death there is the path of light, from which there is no return, and the path of smoke, which returns to birth.|Gītā 8.24 to 26
+Ch 7-12|Walkthrough|The royal secret|What is chapter 9 called?|Chapter 9 is Rāja Vidyā Rāja Guhya Yoga, "the royal knowledge and the royal secret".|
+Ch 7-12|Idea|Like wind in space|How are beings in Kṛṣṇa, yet not in him?|All beings rest in Kṛṣṇa as the wind moves in space, yet he is not bound or limited by them.|Gītā 9.4 to 6
+Ch 7-12|Idea|He carries his devotee|What does Kṛṣṇa promise those who worship him alone?|To those who worship him alone, Kṛṣṇa brings what they lack and keeps what they have.|Gītā 9.22
+Ch 7-12|Line|A leaf, a flower|पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति\nWhat does it say?|A leaf, a flower, a fruit or water, offered with love, Kṛṣṇa accepts.|Gītā 9.26
+Ch 7-12|Idea|My devotee never perishes|What does Kṛṣṇa declare about his devotee?|"My devotee never perishes." Even one who did wrong becomes righteous by turning to Kṛṣṇa.|Gītā 9.30 to 31
+Ch 7-12|Walkthrough|Kṛṣṇa's glories|What is chapter 10 about?|Chapter 10, Vibhūti Yoga, shows Kṛṣṇa's glories, where his power shines most in the world.|
+Ch 7-12|Idea|Glories named|Give some of Kṛṣṇa's glories from chapter 10.|Among the Ādityas he is Viṣṇu, among lights the sun, among rivers the Gaṅgā, among letters "a".|Gītā 10.21, 10.31, 10.33
+Ch 7-12|Idea|One fragment|How does chapter 10 end?|With one fragment of himself, Kṛṣṇa upholds the whole universe.|Gītā 10.42
+Ch 7-12|Walkthrough|The cosmic form|What does Arjuna see in chapter 11?|Arjuna sees Kṛṣṇa's cosmic form, the universe in his body, through a divine eye Kṛṣṇa gives him.|Gītā 11.8
+Ch 7-12|Idea|A thousand suns|How bright is the cosmic form?|The cosmic form shines as if a thousand suns rose in the sky at once.|Gītā 11.12
+Ch 7-12|Idea|I am Time|What does Kṛṣṇa call himself in 11.32?|Kṛṣṇa calls himself Time, the destroyer of worlds. The warriors are already slain; Arjuna is only the instrument.|Gītā 11.32 to 33
+Ch 7-12|Idea|Seen by devotion alone|How can the cosmic form be seen?|The cosmic form is seen not by Vedas, penance, gifts or sacrifice, but only by single-minded devotion.|Gītā 11.53 to 54
+Ch 7-12|Walkthrough|Form over formless|Form or formless, who is best, asks chapter 12?|Those who worship Kṛṣṇa with faith, minds fixed on him, are best. The way of the unmanifest is harder.|Gītā 12.2 to 5
+Ch 7-12|Idea|Steps for the mind|What steps does Kṛṣṇa offer if you cannot fix your mind on him?|Fix your mind on Kṛṣṇa. If you cannot, practise. If not, work for him. If not even that, give up the fruit of action.|Gītā 12.8 to 11
+Ch 7-12|Idea|The dear devotee|What marks the devotee dear to Kṛṣṇa?|The devotee dear to Kṛṣṇa hates no one, is friendly and kind, free of "mine", and the same in pleasure and pain.|Gītā 12.13 to 14
+Ch 13-18|Walkthrough|Field and knower|What are the field and its knower, in chapter 13?|The body is the field; the one who knows it is the knower. Kṛṣṇa is the knower in every field.|Gītā 13, opening verses
+Ch 13-18|Idea|What true knowledge is|What does chapter 13 call true knowledge?|True knowledge is humility, not harming, patience, honesty, service to the teacher, purity, steadiness and self-control, among others.|Gītā 13, early verses
+Ch 13-18|Dvaita|The inner witness|In Madhva's reading, who is the witness in the body?|In Madhva's reading, the witness in the body is the Supreme Lord, distinct from the soul he watches over and guides.|Gītā 13
+Ch 13-18|Walkthrough|How the guṇas bind|How do the three guṇas bind, says chapter 14?|Sattva by joy and knowledge, rajas by craving and action, tamas by heedlessness and sleep.|Gītā 14.5 to 8
+Ch 13-18|Idea|Signs of each guṇa|How do you know which guṇa is rising?|Light in all the senses shows sattva; greed and restlessness, rajas; darkness and inertia, tamas.|Gītā 14.11 to 13
+Ch 13-18|Idea|Beyond the guṇas|How does one go beyond the three guṇas?|One goes beyond the three guṇas by serving Kṛṣṇa with unswerving devotion.|Gītā 14.26
+Ch 13-18|Walkthrough|The upside-down tree|What is the tree of chapter 15?|The world of saṃsāra is an aśvattha tree with roots above and branches below. Cut it with the axe of detachment.|Gītā 15.1 to 3
+Ch 13-18|Dvaita|An eternal part|What does "the soul is my eternal part" mean to Madhva?|For Madhva, the soul is the Lord's part in a dependent sense, like a reflection, never a piece cut from him.|Gītā 15.7
+Ch 13-18|Dvaita|The three puruṣas|Who are the three puruṣas of chapter 15?|The perishable (all beings), the imperishable (Lakṣmī, for Madhva) and the Supreme Person beyond both, Kṛṣṇa.|Gītā 15.16 to 18
+Ch 13-18|Walkthrough|Divine qualities|Name some divine qualities from chapter 16.|Fearlessness, purity, giving, self-control, truth, freedom from anger, kindness and humility.|Gītā 16.1 to 3
+Ch 13-18|Idea|Three gates to ruin|What are the three gates to ruin?|Desire, anger and greed are the three gates to ruin.|Gītā 16.21
+Ch 13-18|Idea|Let scripture guide|What should guide what you do and avoid?|Let scripture (śāstra), not impulse, guide what you do and avoid.|Gītā 16.24
+Ch 13-18|Walkthrough|Threefold faith|What does chapter 17 say about faith?|Faith takes the shape of one's nature, and is of three kinds by the guṇas.|Gītā 17.2 to 3
+Ch 13-18|Idea|Threefold food|How is food of three kinds?|Sāttvic food is fresh and nourishing; rājasic is bitter, sour, salty and burning; tāmasic is stale and spoiled.|Gītā 17.8 to 10
+Ch 13-18|Idea|Om Tat Sat|What is Om Tat Sat?|Om Tat Sat is a threefold name of Brahman. Acts of sacrifice, giving and austerity begin with it.|Gītā 17.23 to 24
+Ch 13-18|Walkthrough|Sannyāsa and tyāga|How do sannyāsa and tyāga differ, in chapter 18?|Sannyāsa gives up acts done from desire; tyāga gives up the fruit of every act.|Gītā 18.2
+Ch 13-18|Idea|Five causes of action|What are the five causes of every act?|Every act has five causes: the body, the doer, the instruments, the efforts, and the divine (daiva).|Gītā 18.14
+Ch 13-18|Idea|The Lord in every heart|Where does the Lord dwell, says 18.61?|The Lord dwells in the heart of every being, moving all by his power.|Gītā 18.61
+Ch 13-18|Line|Take refuge in me|सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज\nWhat does it say?|Give up all dharmas and take refuge in me alone; I will free you from every sin. Do not grieve.|Gītā 18.66
+Ch 13-18|Dvaita|Giving up all dharmas|How do Dvaita readers take "give up all dharmas"?|Dvaita readers take it as giving up reliance on one's own acts, not the acts themselves. Duties go on, done for the Lord.|Gītā 18.66
+Ch 13-18|Walkthrough|How the Gītā ends|How does the Gītā end?|Arjuna says his delusion is gone. Sañjaya says where Kṛṣṇa and Arjuna are, there are fortune and victory.|Gītā 18.73, 18.78
+Essence|Essence|The Gītā in one line|The Gītā in one line?|The self is eternal; do your duty without craving its fruit, offer it to the Lord, and take refuge in him.|
+Essence|Deeper|Go deeper|Go deeper|Eknath Easwaran's Gītā on Kindle, or Edwin Arnold's free Kindle file.|
 @Sahasranāma
-Hymn|Map|What is the Viṣṇu Sahasranāma?|A hymn of the thousand names of Viṣṇu, taught by Bhīṣma to Yudhiṣṭhira.|
-Hymn|Map|Where in the Mahābhārata is it found?|In the Anuśāsana Parva, the thirteenth book.|
-Hymn|Line|विश्वं विष्णुर्वषट्कारो\nWhat is the first name?|Viśvam, "the all" or "the all-pervading". Viṣṇu follows as the second name.|
-Hymn|Deeper|Go deeper|The Sanskrit text is at Heritage IIT Kanpur; your roadmap has it for daily recitation.|
-@Dvādaśa Stotra
-Hymn|Map|What is the Dvādaśa Stotra?|Twelve hymns by Madhva in praise of Viṣṇu, sung daily in Mādhva homes and maṭhas.|
-Hymn|Dvaita|What do the twelve hymns praise?|Hari's supremacy, his perfect qualities, and devotion to him.|
-Hymn|Deeper|Go deeper|The Sanskrit text is at Heritage IIT Kanpur; your roadmap lists it beside the Viṣṇu Sahasranāma.|
+Hymn|Map|The thousand names|What is the Viṣṇu Sahasranāma?|A hymn of the thousand names of Viṣṇu, taught by Bhīṣma to Yudhiṣṭhira.|
+Hymn|Map|Where it is found|Where in the Mahābhārata is it found?|It is in the Anuśāsana Parva, the thirteenth book of the Mahābhārata.|
+Hymn|Line|The first name|विश्वं विष्णुर्वषट्कारो\nWhat is the first name?|The first name is Viśvam, "the all" or "the all-pervading". Viṣṇu follows as the second.|
+Hymn|Deeper|Go deeper|Go deeper|The Sanskrit text is at Heritage IIT Kanpur; your roadmap has it for daily recitation.|
