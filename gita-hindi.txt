@@ -1,51 +1,51 @@
-# Bhagavad Gita in simple Hindi, verse by verse, written from the Sanskrit by Claude. Line format: chapter.verse|Hindi translation, and chapter.verse + k|key words as "word = meaning; ..."
-1.1|धृतराष्ट्र ने कहा: हे संजय, धर्म के क्षेत्र कुरुक्षेत्र में लड़ने की इच्छा से इकट्ठा हुए मेरे बेटों और पांडु के बेटों ने क्या किया?
-1.2|संजय ने कहा: पांडवों की सेना को मोर्चे पर सजी हुई देखकर राजा दुर्योधन अपने आचार्य के पास गया और यह बात कही।
-1.3|हे आचार्य, पांडु के बेटों की इस बड़ी सेना को देखिए, जिसे आपके बुद्धिमान शिष्य, द्रुपद के बेटे ने सजाया है।
-1.4|यहाँ बड़े धनुष वाले वीर हैं, जो युद्ध में भीम और अर्जुन के बराबर हैं: युयुधान, विराट और महारथी द्रुपद।
-1.5|धृष्टकेतु, चेकितान, बलवान काशी के राजा, पुरुजित, कुन्तिभोज और मनुष्यों में श्रेष्ठ शैब्य।
-1.6|बहादुर युधामन्यु और ताकतवर उत्तमौजा, सुभद्रा का बेटा अभिमन्यु और द्रौपदी के पाँचों बेटे, ये सब महारथी हैं।
-1.7|हे ब्राह्मणों में श्रेष्ठ, अब हमारी तरफ़ के खास योद्धाओं को भी जान लीजिए। अपनी सेना के उन नायकों के नाम मैं आपको बताता हूँ।
-1.8|आप, भीष्म, कर्ण और युद्ध जीतने वाले कृप, अश्वत्थामा, विकर्ण और सोमदत्त का बेटा भी।
-1.9|और भी बहुत से वीर हैं, जो मेरे लिए जान देने को तैयार हैं। सबके पास तरह तरह के हथियार हैं, और सब युद्ध में कुशल हैं।
-1.10|भीष्म जिसकी रक्षा कर रहे हैं, हमारी वह सेना अपर्याप्त है, और भीम जिसकी रक्षा कर रहा है, उनकी वह सेना पर्याप्त है।
-1.11|इसलिए आप सब अपनी अपनी जगह पर, सब मोर्चों पर डटे रहकर, भीष्म की ही रक्षा करें।
-1.12|तब कुरु वंश के बुज़ुर्ग, प्रतापी दादा भीष्म ने दुर्योधन को खुश करने के लिए शेर की तरह ज़ोर से गरजकर शंख बजाया।
-1.13|फिर एक साथ शंख, नगाड़े, ढोल, मृदंग और नरसिंघे बज उठे, और उनका शोर बहुत भारी था।
-1.14|तब सफ़ेद घोड़ों वाले बड़े रथ पर बैठे माधव और पांडव अर्जुन ने अपने दिव्य शंख बजाए।
-1.15|हृषीकेश ने पाञ्चजन्य शंख बजाया, धनंजय ने देवदत्त, और भयानक काम करने वाले वृकोदर भीम ने पौण्ड्र नाम का बड़ा शंख बजाया।
-1.16|कुन्ती के बेटे राजा युधिष्ठिर ने अनन्तविजय शंख बजाया, और नकुल और सहदेव ने सुघोष और मणिपुष्पक।
-1.17|बड़े धनुष वाले काशी के राजा, महारथी शिखण्डी, धृष्टद्युम्न, विराट और कभी न हारने वाले सात्यकि,
-1.18|द्रुपद, द्रौपदी के बेटे और बड़ी भुजाओं वाले सुभद्रा के बेटे, हे राजा, सबने अलग अलग अपने शंख बजाए।
-1.19|उस भारी आवाज़ ने आकाश और धरती को गुँजाते हुए धृतराष्ट्र के बेटों के दिल चीर दिए।
-1.20|तब हथियार चलने ही वाले थे। धृतराष्ट्र के बेटों को मोर्चे पर खड़ा देखकर, वानर के झंडे वाले पांडव अर्जुन ने अपना धनुष उठाया।
-1.21|और हे राजा, उसने हृषीकेश से यह कहा। अर्जुन ने कहा: हे अच्युत, मेरा रथ दोनों सेनाओं के बीच में खड़ा कीजिए,
-1.22|ताकि मैं लड़ने की इच्छा से खड़े इन लोगों को देख सकूँ, और जान सकूँ कि इस लड़ाई में मुझे किन किन से लड़ना है।
-1.23|मैं उन्हें देखना चाहता हूँ जो यहाँ लड़ने आए हैं, जो युद्ध में धृतराष्ट्र के बुरी बुद्धि वाले बेटे का भला करना चाहते हैं।
-1.24|संजय ने कहा: हे भारत, गुडाकेश अर्जुन के ऐसा कहने पर हृषीकेश ने उस उत्तम रथ को दोनों सेनाओं के बीच खड़ा किया,
-1.25|भीष्म, द्रोण और सब राजाओं के सामने, और कहा: हे पार्थ, यहाँ इकट्ठा हुए इन कुरुओं को देखो।
-1.26|वहाँ पार्थ ने दोनों सेनाओं में खड़े चाचा ताऊ, दादा, गुरु, मामा, भाई, बेटे, पोते और दोस्त देखे,
-1.27|और ससुर और शुभचिंतक भी। उन सब रिश्तेदारों को वहाँ खड़ा देखकर कुन्ती का बेटा अर्जुन
-1.28|गहरी करुणा से भर गया और दुखी होकर बोला। अर्जुन ने कहा: हे कृष्ण, लड़ने की इच्छा से सामने खड़े अपने ही लोगों को देखकर
-1.29|मेरे अंग ढीले पड़ रहे हैं, मुँह सूख रहा है, शरीर काँप रहा है और रोंगटे खड़े हो रहे हैं।
-1.30|गाण्डीव धनुष हाथ से फिसल रहा है, त्वचा जल रही है। मैं खड़ा नहीं रह पा रहा, और मेरा मन चकरा रहा है।
-1.31|हे केशव, मुझे उलटे लक्षण दिख रहे हैं। युद्ध में अपने ही लोगों को मारकर मुझे कोई भलाई नहीं दिखती।
-1.32|हे कृष्ण, मुझे न जीत चाहिए, न राज्य, न सुख। हे गोविन्द, हमें राज्य से, भोगों से, या जीने से भी क्या लेना?
-1.33|जिनके लिए हम राज्य, भोग और सुख चाहते थे, वही लोग अपनी जान और धन की परवाह छोड़कर युद्ध में खड़े हैं:
-1.34|गुरु, चाचा ताऊ, बेटे, दादा, मामा, ससुर, पोते, साले और दूसरे रिश्तेदार।
-1.35|हे मधुसूदन, ये मुझे मारें तब भी मैं इन्हें मारना नहीं चाहता, तीनों लोकों के राज्य के लिए भी नहीं, फिर धरती के लिए तो क्या ही।
-1.36|हे जनार्दन, धृतराष्ट्र के बेटों को मारकर हमें क्या खुशी मिलेगी? इन हमलावरों को मारकर भी हमें पाप ही लगेगा।
-1.37|इसलिए अपने ही रिश्तेदार, धृतराष्ट्र के बेटों को मारना हमें ठीक नहीं। हे माधव, अपने ही लोगों को मारकर हम कैसे सुखी होंगे?
-1.38|लालच ने इनकी बुद्धि मार दी है, इसलिए ये कुल के नाश का दोष और दोस्त से धोखे का पाप नहीं देखते।
-1.39|पर हे जनार्दन, हम तो कुल के नाश का दोष साफ़ देख रहे हैं, फिर हम इस पाप से दूर रहना क्यों न जानें?
-1.40|कुल का नाश होने पर कुल के पुराने धर्म नष्ट हो जाते हैं। धर्म नष्ट होने पर पूरे कुल पर अधर्म छा जाता है।
-1.41|हे कृष्ण, अधर्म छा जाने पर कुल की स्त्रियाँ बिगड़ जाती हैं, और हे वार्ष्णेय, स्त्रियों के बिगड़ने पर वर्णों का मेल होता है।
-1.42|यह मेल कुल का नाश करने वालों को और कुल को भी नरक में ले जाता है। पिंड और जल न मिलने से उनके पितर भी गिर जाते हैं।
-1.43|कुल का नाश करने वालों के इन दोषों से, जो वर्णों का मेल कराते हैं, जाति के धर्म और कुल के सदा के धर्म मिट जाते हैं।
-1.44|हे जनार्दन, हमने सुना है कि जिन लोगों के कुल के धर्म मिट जाते हैं, वे बहुत समय तक नरक में रहते हैं।
-1.45|अरे, कितने दुख की बात है कि हम बड़ा पाप करने चले हैं, कि राज्य और सुख के लालच में अपने ही लोगों को मारने को तैयार हैं।
-1.46|अगर मैं न हथियार उठाऊँ, न बचाव करूँ, और हथियार लिए धृतराष्ट्र के बेटे मुझे युद्ध में मार दें, तो वह मेरे लिए ज़्यादा अच्छा होगा।
-1.47|संजय ने कहा: युद्ध के मैदान में ऐसा कहकर, दुख से भरे मन वाला अर्जुन धनुष और बाण छोड़कर रथ में पीछे बैठ गया।
+# Bhagavad Gita in simple Hindi, verse by verse, written from the Sanskrit by Claude. Line format: chapter.verse|Hindi translation in Roman script, and chapter.verse + k|key words in Devanagari as "word = meaning; ..."
+1.1|Dhritarashtra ne kaha: He Sanjay, dharm ke kshetra Kurukshetra mein ladne ki ichchha se ikattha hue mere beton aur Pandu ke beton ne kya kiya?
+1.2|Sanjay ne kaha: Pandavon ki sena ko morche par saji hui dekhkar raja Duryodhan apne acharya ke paas gaya aur yeh baat kahi.
+1.3|He acharya, Pandu ke beton ki is badi sena ko dekhiye, jise aapke buddhimaan shishya, Drupad ke bete ne sajaya hai.
+1.4|Yahan bade dhanush wale veer hain, jo yuddh mein Bheem aur Arjun ke barabar hain: Yuyudhan, Virat aur maharathi Drupad.
+1.5|Dhrishtaketu, Chekitan, balwaan Kashi ke raja, Purujit, Kuntibhoj aur manushyon mein shreshth Shaibya.
+1.6|Bahadur Yudhamanyu aur taakatwar Uttamauja, Subhadra ka beta Abhimanyu aur Draupadi ke paanchon bete, ye sab maharathi hain.
+1.7|He brahmanon mein shreshth, ab hamari taraf ke khaas yoddhaon ko bhi jaan lijiye. Apni sena ke un nayakon ke naam main aapko batata hoon.
+1.8|Aap, Bheeshm, Karn aur yuddh jeetne wale Kripa, Ashwatthama, Vikarn aur Somdatt ka beta bhi.
+1.9|Aur bhi bahut se veer hain, jo mere liye jaan dene ko taiyaar hain. Sabke paas tarah tarah ke hathiyar hain, aur sab yuddh mein kushal hain.
+1.10|Bheeshm jiski raksha kar rahe hain, hamari woh sena aparyapt hai, aur Bheem jiski raksha kar raha hai, unki woh sena paryapt hai.
+1.11|Isliye aap sab apni apni jagah par, sab morchon par date rahkar, Bheeshm ki hi raksha karein.
+1.12|Tab Kuru vansh ke buzurg, pratapi dada Bheeshm ne Duryodhan ko khush karne ke liye sher ki tarah zor se garajkar shankh bajaya.
+1.13|Phir ek saath shankh, nagade, dhol, mridang aur narsinghe baj uthe, aur unka shor bahut bhaari tha.
+1.14|Tab safed ghodon wale bade rath par baithe Madhav aur Pandav Arjun ne apne divya shankh bajaye.
+1.15|Hrishikesh ne Panchjanya shankh bajaya, Dhananjay ne Devdatt, aur bhayanak kaam karne wale Vrikodar Bheem ne Paundra naam ka bada shankh bajaya.
+1.16|Kunti ke bete raja Yudhishthir ne Anantvijay shankh bajaya, aur Nakul aur Sahdev ne Sughosh aur Manipushpak.
+1.17|Bade dhanush wale Kashi ke raja, maharathi Shikhandi, Dhrishtadyumn, Virat aur kabhi na haarne wale Satyaki,
+1.18|Drupad, Draupadi ke bete aur badi bhujaon wale Subhadra ke bete, he raja, sabne alag alag apne shankh bajaye.
+1.19|Us bhaari aawaz ne aakash aur dharti ko goonjate hue Dhritarashtra ke beton ke dil cheer diye.
+1.20|Tab hathiyar chalne hi wale the. Dhritarashtra ke beton ko morche par khada dekhkar, vanar ke jhande wale Pandav Arjun ne apna dhanush uthaya.
+1.21|Aur he raja, usne Hrishikesh se yeh kaha. Arjun ne kaha: He Achyut, mera rath dono senaon ke beech mein khada kijiye,
+1.22|Taaki main ladne ki ichchha se khade in logon ko dekh sakoon, aur jaan sakoon ki is ladai mein mujhe kin kin se ladna hai.
+1.23|Main unhein dekhna chahta hoon jo yahan ladne aaye hain, jo yuddh mein Dhritarashtra ke buri buddhi wale bete ka bhala karna chahte hain.
+1.24|Sanjay ne kaha: He Bharat, Gudakesh Arjun ke aisa kehne par Hrishikesh ne us uttam rath ko dono senaon ke beech khada kiya,
+1.25|Bheeshm, Dron aur sab rajaon ke saamne, aur kaha: He Parth, yahan ikattha hue in Kuruon ko dekho.
+1.26|Wahan Parth ne dono senaon mein khade chacha tau, dada, guru, mama, bhai, bete, pote aur dost dekhe,
+1.27|Aur sasur aur shubhchintak bhi. Un sab rishtedaron ko wahan khada dekhkar Kunti ka beta Arjun
+1.28|Gehri karuna se bhar gaya aur dukhi hokar bola. Arjun ne kaha: He Krishna, ladne ki ichchha se saamne khade apne hi logon ko dekhkar
+1.29|Mere ang dheele pad rahe hain, munh sookh raha hai, shareer kaanp raha hai aur rongte khade ho rahe hain.
+1.30|Gandiv dhanush haath se phisal raha hai, twacha jal rahi hai. Main khada nahin rah pa raha, aur mera man chakra raha hai.
+1.31|He Keshav, mujhe ulte lakshan dikh rahe hain. Yuddh mein apne hi logon ko maarkar mujhe koi bhalai nahin dikhti.
+1.32|He Krishna, mujhe na jeet chahiye, na rajya, na sukh. He Govind, hamein rajya se, bhogon se, ya jeene se bhi kya lena?
+1.33|Jinke liye hum rajya, bhog aur sukh chahte the, wahi log apni jaan aur dhan ki parwah chhodkar yuddh mein khade hain:
+1.34|Guru, chacha tau, bete, dada, mama, sasur, pote, saale aur doosre rishtedaar.
+1.35|He Madhusudan, ye mujhe maarein tab bhi main inhein maarna nahin chahta, teenon lokon ke rajya ke liye bhi nahin, phir dharti ke liye to kya hi.
+1.36|He Janardan, Dhritarashtra ke beton ko maarkar hamein kya khushi milegi? In hamlawaron ko maarkar bhi hamein paap hi lagega.
+1.37|Isliye apne hi rishtedaar, Dhritarashtra ke beton ko maarna hamein theek nahin. He Madhav, apne hi logon ko maarkar hum kaise sukhi honge?
+1.38|Lalach ne inki buddhi maar di hai, isliye ye kul ke naash ka dosh aur dost se dhokhe ka paap nahin dekhte.
+1.39|Par he Janardan, hum to kul ke naash ka dosh saaf dekh rahe hain, phir hum is paap se door rehna kyon na jaanein?
+1.40|Kul ka naash hone par kul ke purane dharm nasht ho jaate hain. Dharm nasht hone par poore kul par adharm chha jaata hai.
+1.41|He Krishna, adharm chha jaane par kul ki striyan bigad jaati hain, aur he Varshneya, striyon ke bigadne par varnon ka mel hota hai.
+1.42|Yeh mel kul ka naash karne walon ko aur kul ko bhi narak mein le jaata hai. Pind aur jal na milne se unke pitar bhi gir jaate hain.
+1.43|Kul ka naash karne walon ke in doshon se, jo varnon ka mel karate hain, jaati ke dharm aur kul ke sada ke dharm mit jaate hain.
+1.44|He Janardan, humne suna hai ki jin logon ke kul ke dharm mit jaate hain, ve bahut samay tak narak mein rehte hain.
+1.45|Are, kitne dukh ki baat hai ki hum bada paap karne chale hain, ki rajya aur sukh ke lalach mein apne hi logon ko maarne ko taiyaar hain.
+1.46|Agar main na hathiyar uthaoon, na bachav karoon, aur hathiyar liye Dhritarashtra ke bete mujhe yuddh mein maar dein, to woh mere liye zyada achchha hoga.
+1.47|Sanjay ne kaha: Yuddh ke maidan mein aisa kehkar, dukh se bhare man wala Arjun dhanush aur baan chhodkar rath mein peeche baith gaya.
 1.1k|धर्मक्षेत्रे = धर्म के क्षेत्र में; समवेताः = इकट्ठा हुए; युयुत्सवः = लड़ने की इच्छा वाले; मामकाः = मेरे लोग
 1.2k|अनीकम् = सेना; व्यूढम् = मोर्चे पर सजी हुई; उपसङ्गम्य = पास जाकर; अब्रवीत् = कहा
 1.3k|चमूम् = सेना; महतीम् = बड़ी; धीमता = बुद्धिमान ने; शिष्येण = शिष्य ने
