@@ -33,18 +33,18 @@
 1.32|Hey Krishna, mujhe na jeet chahiye, na rajya, na sukh. Hey Govind, hamein rajya se, bhogon se, ya jeene se bhi kya lena?
 1.33|Jinke liye hum rajya, bhog aur sukh chahte the, wahi log apni jaan aur dhan ki parwah chhodkar yuddh mein khade hain:
 1.34|Guru, chacha tau, bete, dada, mama, sasur, pote, saale aur doosre rishtedaar.
-1.35|Hey Madhusudan, ye mujhe maarein tab bhi main inhein maarna nahin chahta, teenon lokon ke rajya ke liye bhi nahin, phir dharti ke liye to kya hi.
+1.35|Hey Madhusudan, ye mujhe maarein tab bhi main inhein maarna nahin chahta, teenon lokon ke rajya ke liye bhi nahin, phir dharti ke liye toh kya hi.
 1.36|Hey Janardan, Dhritarashtra ke beton ko maarkar hamein kya khushi milegi? In hamlawaron ko maarkar bhi hamein paap hi lagega.
 1.37|Isliye apne hi rishtedaar, Dhritarashtra ke beton ko maarna hamein theek nahin. Hey Madhav, apne hi logon ko maarkar hum kaise sukhi honge?
 1.38|Lalach ne inki buddhi maar di hai, isliye ye kul ke naash ka dosh aur dost se dhokhe ka paap nahin dekhte.
-1.39|Par hey Janardan, hum to kul ke naash ka dosh saaf dekh rahe hain, phir hum is paap se door rehna kyon na jaanein?
+1.39|Par hey Janardan, hum toh kul ke naash ka dosh saaf dekh rahe hain, phir hum is paap se door rehna kyon na jaanein?
 1.40|Kul ka naash hone par kul ke purane dharm nasht ho jaate hain. Dharm nasht hone par poore kul par adharm chha jaata hai.
 1.41|Hey Krishna, adharm chha jaane par kul ki striyan bigad jaati hain, aur hey Varshneya, striyon ke bigadne par varnon ka mel hota hai.
 1.42|Yeh mel kul ka naash karne walon ko aur kul ko bhi narak mein le jaata hai. Pind aur jal na milne se unke pitar bhi gir jaate hain.
 1.43|Kul ka naash karne walon ke in doshon se, jo varnon ka mel karate hain, jaati ke dharm aur kul ke sada ke dharm mit jaate hain.
 1.44|Hey Janardan, humne suna hai ki jin logon ke kul ke dharm mit jaate hain, ve bahut samay tak narak mein rehte hain.
 1.45|Are, kitne dukh ki baat hai ki hum bada paap karne chale hain, ki rajya aur sukh ke lalach mein apne hi logon ko maarne ko taiyaar hain.
-1.46|Agar main na hathiyar uthaoon, na bachav karoon, aur hathiyar liye Dhritarashtra ke bete mujhe yuddh mein maar dein, to woh mere liye zyada achchha hoga.
+1.46|Agar main na hathiyar uthaoon, na bachav karoon, aur hathiyar liye Dhritarashtra ke bete mujhe yuddh mein maar dein, toh woh mere liye zyada achchha hoga.
 1.47|Sanjay ne kaha: Yuddh ke maidan mein aisa kehkar, dukh se bhare man wala Arjun dhanush aur baan chhodkar rath mein peeche baith gaya.
 1.1k|धर्मक्षेत्रे = धर्म के क्षेत्र में; समवेताः = इकट्ठा हुए; युयुत्सवः = लड़ने की इच्छा वाले; मामकाः = मेरे लोग
 1.2k|अनीकम् = सेना; व्यूढम् = मोर्चे पर सजी हुई; उपसङ्गम्य = पास जाकर; अब्रवीत् = कहा
@@ -101,7 +101,7 @@
 2.3k|क्लैब्यम् = नपुंसकता; क्षुद्रम् = छोटी; दौर्बल्यम् = कमज़ोरी; उत्तिष्ठ = उठो
 2.4|Arjun ne kaha: Hey Madhusudan, main yuddh mein Bheeshm aur Dron par baanon se kaise waar karoon? Hey Arisudan, ve dono pooja ke yogya hain.
 2.4k|इषुभिः = बाणों से; प्रतियोत्स्यामि = लड़ूँगा; पूजार्हौ = पूजा के योग्य
-2.5|In mahaan guruon ko maarne se achchha hai is duniya mein bheekh maangkar jeena. Guruon ko maarkar to hum yahin khoon se sane bhog bhogenge, chahe ve dhan ke lobhi hi kyon na hon.
+2.5|In mahaan guruon ko maarne se achchha hai is duniya mein bheekh maangkar jeena. Guruon ko maarkar toh hum yahin khoon se sane bhog bhogenge, chahe ve dhan ke lobhi hi kyon na hon.
 2.5k|महानुभावान् = महान; भैक्ष्यम् = भीख; रुधिर = खून; प्रदिग्धान् = सने हुए
 2.6|Hum yeh bhi nahin jaante ki hamare liye kya behtar hai, hum jeetein ya ve hamein jeetein. Jinhein maarkar hum jeena bhi nahin chahenge, ve hi Dhritarashtra ke bete saamne khade hain.
 2.6k|गरीयः = बेहतर; जयेम = हम जीतें; जिजीविषामः = जीना चाहें
@@ -157,7 +157,7 @@
 2.31k|स्वधर्मम् = अपना धर्म; अवेक्ष्य = देखकर; विकम्पितुम् = डगमगाना; धर्म्यात् = धर्म के
 2.32|Hey Parth, apne aap aaya hua, swarg ka khula darwaza, aisa yuddh bhagyashaali kshatriyon ko hi milta hai.
 2.32k|यदृच्छया = अपने आप; अपावृतम् = खुला; ईदृशम् = ऐसा
-2.33|Aur agar tum yeh dharm ka yuddh nahin karoge, to apna dharm aur yash khokar paap paoge.
+2.33|Aur agar tum yeh dharm ka yuddh nahin karoge, toh apna dharm aur yash khokar paap paoge.
 2.33k|संग्रामम् = युद्ध; कीर्तिम् = यश; हित्वा = खोकर; अवाप्स्यसि = पाओगे
 2.34|Log hamesha tumhari badnaami ki baatein karenge. Aur samman wale ke liye badnaami maut se bhi badhkar hai.
 2.34k|अकीर्तिम् = बदनामी; अव्ययाम् = हमेशा की; संभावितस्य = सम्मान वाले के लिए; मरणात् = मौत से
@@ -165,7 +165,7 @@
 2.35k|भयात् = डर से; उपरतम् = हटा हुआ; बहुमतः = बहुत माना गया; लाघवम् = छोटापन
 2.36|Tumhare dushman tumhari taakat ki ninda karte hue bahut si na kehne wali baatein kahenge. Isse badhkar dukh kya hoga?
 2.36k|अवाच्य = न कहने लायक; अहिताः = दुश्मन; निन्दन्तः = निंदा करते हुए; सामर्थ्यम् = ताकत
-2.37|Maare gaye to swarg paoge, jeete to dharti ka sukh bhogoge. Isliye hey Kaunteya, yuddh ka pakka nishchay karke utho.
+2.37|Maare gaye toh swarg paoge, jeete toh dharti ka sukh bhogoge. Isliye hey Kaunteya, yuddh ka pakka nishchay karke utho.
 2.37k|हतः = मारे गए; जित्वा = जीतकर; महीम् = धरती; कृतनिश्चयः = पक्का निश्चय करके
 2.38|Sukh dukh, laabh haani aur jeet haar ko ek jaisa samajhkar yuddh mein lag jao. Aise tumhe paap nahin lagega.
 2.38k|समे = समान; लाभालाभौ = लाभ और हानि; जयाजयौ = जीत और हार; युज्यस्व = लग जाओ
@@ -183,7 +183,7 @@
 2.44k|प्रसक्तानाम् = लगे हुओं की; अपहृतचेतसाम् = जिनका मन हर लिया गया; समाधौ = समाधि में
 2.45|Hey Arjun, Ved teen gunon ki baatein batate hain. Tum teen gunon se upar utho, sukh dukh jaise jodon se mukt raho, sada sattva mein tike raho, paane aur bachane ki chinta chhodo, aur apne mein raho.
 2.45k|त्रैगुण्य = तीन गुणों वाले; निर्द्वन्द्वः = द्वंद्वों से मुक्त; निर्योगक्षेमः = पाने बचाने की चिंता से मुक्त; आत्मवान् = अपने में
-2.46|Jab chaaron taraf paani bhara ho to chhote kuen ka jitna kaam hai, jaankar brahmin ke liye sab Vedon ka utna hi kaam hai.
+2.46|Jab chaaron taraf paani bhara ho toh chhote kuen ka jitna kaam hai, jaankar brahmin ke liye sab Vedon ka utna hi kaam hai.
 2.46k|उदपाने = कुएँ में; संप्लुतोदके = चारों ओर पानी भरा होने पर; विजानतः = जानने वाले का
 2.47|Tumhara haq sirf karm karne par hai, uske phal par kabhi nahin. Phal ke liye kaam mat karo, aur kaam chhod dene se bhi mat judo.
 2.47k|कर्मणि = काम में; फलेषु = फल में; सङ्गः = लगाव; अकर्मणि = काम न करने में
@@ -209,7 +209,7 @@
 2.57k|अनभिस्नेहः = लगाव रहित; शुभाशुभम् = अच्छा बुरा; अभिनन्दति = खुश होता है; द्वेष्टि = नफ़रत करता है
 2.58|Jaise kachhua apne ang sab taraf se samet leta hai, waise hi jab yeh apni indriyon ko bhogon se samet leta hai, tab uski buddhi sthir hoti hai.
 2.58k|संहरते = समेट लेता है; कूर्मः = कछुआ; अङ्गानि = अंग
-2.59|Bhogon se door rehne wale ke bhog to chhoot jaate hain, par unka swaad nahin chhootta. Param ko dekhkar uska swaad bhi chhoot jaata hai.
+2.59|Bhogon se door rehne wale ke bhog toh chhoot jaate hain, par unka swaad nahin chhootta. Param ko dekhkar uska swaad bhi chhoot jaata hai.
 2.59k|निराहारस्य = दूर रहने वाले के; रसवर्जम् = स्वाद को छोड़कर; परम् = परम को
 2.60|Hey Kaunteya, koshish karne wale samajhdaar insaan ka man bhi ye ateeli indriyan zabardasti kheench le jaati hain.
 2.60k|यततः = कोशिश करने वाले का; प्रमाथीनि = मथने वाली; प्रसभम् = ज़बरदस्ती
@@ -237,7 +237,7 @@
 2.71k|निःस्पृहः = चाह के बिना; निर्ममः = "मेरा" के बिना; निरहंकारः = अहंकार के बिना
 2.72|Hey Parth, yeh Brahm ki sthiti hai. Ise paakar insaan moh mein nahin padta. Ant samay mein bhi isme tikkar woh Brahm mein param shanti paata hai.
 2.72k|ब्राह्मी = ब्रह्म की; स्थितिः = स्थिति; अन्तकाले = अंत समय में
-3.1|Arjun ne kaha: Hey Janardan, agar aap buddhi ko karm se badhkar maante hain, to hey Keshav, mujhe is bhayanak karm mein kyon laga rahe hain?
+3.1|Arjun ne kaha: Hey Janardan, agar aap buddhi ko karm se badhkar maante hain, toh hey Keshav, mujhe is bhayanak karm mein kyon laga rahe hain?
 3.1k|ज्यायसी = बढ़कर; घोरे = भयानक में; नियोजयसि = लगा रहे हो
 3.2|Mili juli si baaton se aap meri buddhi ko uljha rahe hain. Isliye pakka karke ek hi baat bataiye, jisse mera bhala ho.
 3.2k|व्यामिश्रेण = मिली जुली; मोहयसि = उलझा रहे हो; निश्चित्य = पक्का करके
@@ -251,7 +251,7 @@
 3.6k|स्मरन् = याद करता हुआ; विमूढात्मा = भटका हुआ; मिथ्याचारः = ढोंगी
 3.7|Par hey Arjun, jo man se indriyon ko vash mein karke, bina lagaav ke karm indriyon se karm yog karta hai, woh shreshth hai.
 3.7k|नियम्य = वश में करके; असक्तः = बिना लगाव के; विशिष्यते = श्रेष्ठ है
-3.8|Tum apna tay karm karo. Karm na karne se karm karna behtar hai. Bina karm ke to tumhara shareer bhi nahin chalega.
+3.8|Tum apna tay karm karo. Karm na karne se karm karna behtar hai. Bina karm ke toh tumhara shareer bhi nahin chalega.
 3.8k|नियतम् = तय; शरीरयात्रा = शरीर का चलना; प्रसिद्ध्येत् = चलेगा
 3.9|Yagya ke liye kiye karm ke alawa, baaki karm se yeh duniya bandhti hai. Isliye hey Kaunteya, lagaav chhodkar usi ke liye karm karo.
 3.9k|यज्ञार्थात् = यज्ञ के लिए; कर्मबन्धनः = कर्म से बँधा; मुक्तसंगः = लगाव छोड़कर
@@ -281,9 +281,9 @@
 3.21k|श्रेष्ठः = श्रेष्ठ; इतरः = दूसरा; प्रमाणम् = मानक; अनुवर्तते = पीछे चलता है
 3.22|Hey Parth, teenon lokon mein mere liye kuchh bhi karna baaki nahin, aur na kuchh paana baaki hai. Phir bhi main karm mein laga rehta hoon.
 3.22k|कर्तव्यम् = करने को; अनवाप्तम् = न पाया हुआ; वर्ते = लगा रहता हूँ
-3.23|Hey Parth, agar main kabhi bina aalas ke karm mein na lagoon, to log har tarah se mere raaste par chalenge.
+3.23|Hey Parth, agar main kabhi bina aalas ke karm mein na lagoon, toh log har tarah se mere raaste par chalenge.
 3.23k|अतन्द्रितः = बिना आलस के; वर्त्म = राह; अनुवर्तन्ते = पीछे चलते हैं
-3.24|Agar main karm na karoon to ye lok nasht ho jayenge. Main gadbad ka kaaran banoonga aur is praja ka naash karoonga.
+3.24|Agar main karm na karoon toh ye lok nasht ho jayenge. Main gadbad ka kaaran banoonga aur is praja ka naash karoonga.
 3.24k|उत्सीदेयुः = नष्ट हो जाएँगे; सङ्करस्य = गड़बड़ का; उपहन्याम् = नाश करूँगा
 3.25|Hey Bharat, jaise na jaanne wale karm mein lagaav ke saath karm karte hain, waise hi jaanne wala, logon ki bhalai chahte hue, bina lagaav ke karm kare.
 3.25k|सक्ताः = लगाव वाले; अविद्वांसः = न जानने वाले; चिकीर्षुः = करना चाहता हुआ
@@ -383,7 +383,7 @@
 4.29k|अपाने = अपान में; रुद्ध्वा = रोककर; प्राणायाम = प्राणायाम
 4.30|Kuchh niyam se khana khakar praanon ko praanon mein homte hain. Ye sab yagya jaanne wale hain, aur yagya se inke paap mit gaye hain.
 4.30k|नियताहाराः = नियम से खाने वाले; क्षपित = मिटाए हुए; कल्मषाः = पाप
-4.31|Yagya se bache amrit ko khane wale sada rehne wale Brahm ko paate hain. Hey Kuru shreshth, yagya na karne wale ke liye yeh lok bhi nahin, to doosra kaise?
+4.31|Yagya se bache amrit ko khane wale sada rehne wale Brahm ko paate hain. Hey Kuru shreshth, yagya na karne wale ke liye yeh lok bhi nahin, toh doosra kaise?
 4.31k|अमृतभुजः = अमृत खाने वाले; सनातनम् = सदा का; अयज्ञस्य = यज्ञ न करने वाले का
 4.32|Is tarah kai tarah ke yagya Ved mein faile hue hain. Un sabko karm se paida hua jaano. Yeh jaankar tum mukt ho jaoge.
 4.32k|बहुविधाः = कई तरह के; विताताः = फैले हुए; विमोक्ष्यसे = मुक्त हो जाओगे
@@ -539,7 +539,7 @@
 6.36k|असंयतात्मना = वश में न रखने वाले से; दुष्प्राप = मुश्किल से मिलने वाला; उपायतः = तरीके से
 6.37|Arjun ne kaha: Hey Krishna, jo shraddha wala hai par koshish kam karta hai, aur jiska man yog se bhatak gaya, woh yog ki siddhi na paakar kaun si gati paata hai?
 6.37k|अयतिः = कम कोशिश करने वाला; चलितमानसः = भटके मन वाला; गतिम् = गति
-6.38|Hey mahabaho, kya woh dono taraf se gira hua, bina sahaare ka, Brahm ki raah mein bhatka hua, phate baadal ki tarah nasht to nahin ho jaata?
+6.38|Hey mahabaho, kya woh dono taraf se gira hua, bina sahaare ka, Brahm ki raah mein bhatka hua, phate baadal ki tarah nasht toh nahin ho jaata?
 6.38k|उभयविभ्रष्टः = दोनों ओर से गिरा; छिन्नाभ्रम् = फटा बादल; अप्रतिष्ठः = बिना सहारे का
 6.39|Hey Krishna, mere is shak ko poori tarah aap hi kaat sakte hain. Aapke siva is shak ko kaatne wala koi nahin.
 6.39k|छेत्तुम् = काटने को; अर्हसि = योग्य हो; छेत्ता = काटने वाला
@@ -593,7 +593,7 @@
 7.16k|चतुर्विधाः = चार तरह के; आर्तः = दुखी; जिज्ञासुः = जानना चाहने वाला; अर्थार्थी = धन चाहने वाला
 7.17|Inme sada juda hua, ek bhakti wala gyani sabse badhkar hai. Main gyani ko bahut pyaara hoon, aur woh mujhe pyaara hai.
 7.17k|नित्ययुक्तः = सदा जुड़ा; एकभक्तिः = एक भक्ति वाला; अत्यर्थम् = बहुत
-7.18|Ye sab udaar hain, par gyani to mera apna roop hi hai, yeh mera mat hai. Kyonki woh juda hua mujh sabse oonchi gati mein tika hai.
+7.18|Ye sab udaar hain, par gyani toh mera apna roop hi hai, yeh mera mat hai. Kyonki woh juda hua mujh sabse oonchi gati mein tika hai.
 7.18k|उदाराः = उदार; मतम् = मत; अनुत्तमाम् = सबसे ऊँची
 7.19|Bahut janmon ke ant mein gyani "Vasudev hi sab kuchh hai" jaankar meri sharan leta hai. Aisa mahatma bahut durlabh hai.
 7.19k|जन्मनाम् = जन्मों के; अन्ते = अंत में; सुदुर्लभः = बहुत दुर्लभ
@@ -733,13 +733,13 @@
 9.28k|शुभाशुभ = अच्छा बुरा; कर्मबन्धनैः = कर्म के बंधनों से; विमुक्तः = मुक्त
 9.29|Main sab praaniyon mein ek jaisa hoon. Mera na koi dushman hai, na pyaara. Par jo mujhe bhakti se bhajte hain, ve mujhme hain aur main unme.
 9.29k|समः = एक जैसा; द्वेष्यः = दुश्मन; प्रियः = प्यारा
-9.30|Agar bahut bura aacharan karne wala bhi kisi aur ko na bhajkar mujhe bhajta hai, to use saadhu hi maanna chahiye, kyonki usne sahi faisla kiya hai.
+9.30|Agar bahut bura aacharan karne wala bhi kisi aur ko na bhajkar mujhe bhajta hai, toh use saadhu hi maanna chahiye, kyonki usne sahi faisla kiya hai.
 9.30k|सुदुराचारः = बहुत बुरे आचरण वाला; अनन्यभाक् = और को न भजने वाला; व्यवसितः = पक्का फ़ैसला किया
 9.31|Woh jaldi dharmatma ban jaata hai aur sada ki shanti paata hai. Hey Kaunteya, pakka jaano ki mera bhakt kabhi nasht nahin hota.
 9.31k|धर्मात्मा = धर्मात्मा; शश्वत् = सदा की; प्रतिजानीहि = पक्का जानो
 9.32|Hey Parth, meri sharan lekar paap yoni wale, striyan, vaishya aur shoodra bhi param gati paate hain.
 9.32k|व्यपाश्रित्य = शरण लेकर; पापयोनयः = पाप योनि वाले; पराम् = परम
-9.33|To phir punya brahman aur bhakt raja rishiyon ki kya baat. Is anitya aur dukh bhare lok mein aakar mujhe bhajo.
+9.33|Toh phir punya brahman aur bhakt raja rishiyon ki kya baat. Is anitya aur dukh bhare lok mein aakar mujhe bhajo.
 9.33k|पुण्याः = पुण्य वाले; अनित्यम् = न टिकने वाला; असुखम् = दुख भरा
 9.34|Mujhme man lagao, mere bhakt bano, meri pooja karo, mujhe pranaam karo. Is tarah apne ko mujhme lagakar, mujhe param maankar tum mujhe hi paoge.
 9.34k|मन्मनाः = मुझमें मन वाला; मद्याजी = मेरी पूजा करने वाला; नमस्कुरु = प्रणाम करो
@@ -821,7 +821,7 @@
 10.38k|दण्डः = सज़ा; नीतिः = नीति; जिगीषताम् = जीत चाहने वालों में; मौनम् = चुप्पी
 10.39|Hey Arjun, sab praaniyon ka jo beej hai, woh main hoon. Chal ya achal koi bhi praani aisa nahin jo mere bina ho.
 10.39k|बीजम् = बीज; विना = बिना; चराचरम् = चल और अचल
-10.40|Hey Parantap, meri divya vibhutiyon ka ant nahin hai. Maine to vibhutiyon ka yeh vistaar sirf thoda sa bataya hai.
+10.40|Hey Parantap, meri divya vibhutiyon ka ant nahin hai. Maine toh vibhutiyon ka yeh vistaar sirf thoda sa bataya hai.
 10.40k|अन्तः = अंत; उद्देशतः = थोड़ा सा; विस्तरः = विस्तार
 10.41|Jo bhi cheez vibhuti wali, shobha wali ya shakti wali hai, use mere tej ke ek ansh se paida hua jaano.
 10.41k|विभूतिमत् = विभूति वाली; ऊर्जितम् = शक्ति वाली; तेजोंऽशसंभवम् = तेज के अंश से पैदा
@@ -833,7 +833,7 @@
 11.2k|भवाप्ययौ = पैदा होना और मिटना; कमलपत्राक्ष = कमल जैसी आँखों वाले; माहात्म्यम् = महिमा
 11.3|Hey Parmeshwar, aap apne baare mein jaisa kehte hain, waisa hi hai. Hey Purushottam, main aapka ishwariya roop dekhna chahta hoon.
 11.3k|यथात्थ = जैसा कहते हो; द्रष्टुम् = देखना; ऐश्वरम् = ईश्वरीय
-11.4|Hey Prabhu, agar aap maante hain ki main use dekh sakta hoon, to hey Yogeshwar, mujhe apna amar roop dikhaiye.
+11.4|Hey Prabhu, agar aap maante hain ki main use dekh sakta hoon, toh hey Yogeshwar, mujhe apna amar roop dikhaiye.
 11.4k|शक्यम् = हो सकने वाला; योगेश्वर = योग के ईश्वर; दर्शय = दिखाओ
 11.5|Shri Bhagwan ne kaha: Hey Parth, mere saikdon aur hazaaron roop dekho, kai tarah ke, divya, aur kai rang aur aakaar wale.
 11.5k|शतशः = सैकड़ों; सहस्रशः = हज़ारों; नानावर्ण = कई रंग; आकृतीनि = आकार
@@ -849,7 +849,7 @@
 11.10k|वक्त्र = मुख; नयन = आँख; आभरणम् = गहना; उद्यत = उठे हुए
 11.11|divya maala aur kapde pehne, divya sugandh ka lep lagaye, har tarah ke achraj se bhara, anant, har taraf mukh wala dev.
 11.11k|माल्य = माला; अम्बर = कपड़ा; अनुलेपनम् = लेप; अनन्तम् = अनंत
-11.12|Agar aakaash mein hazaar sooraj ek saath uthein, to unki roshni shaayad us mahatma ki roshni jaisi ho.
+11.12|Agar aakaash mein hazaar sooraj ek saath uthein, toh unki roshni shaayad us mahatma ki roshni jaisi ho.
 11.12k|सूर्यसहस्रस्य = हज़ार सूरज का; युगपत् = एक साथ; भाः = रोशनी
 11.13|Tab Pandav ne devon ke dev ke shareer mein kai hisson mein bata poora jagat ek jagah tika dekha.
 11.13k|प्रविभक्तम् = बँटा हुआ; अनेकधा = कई तरह; अपश्यत् = देखा
@@ -911,7 +911,7 @@
 11.41k|प्रसभम् = ज़िद में; महिमानम् = महिमा; प्रमादात् = भूल से; प्रणयेन = प्रेम से
 11.42|aur hey Achyut, mazaak mein ghoomte, sote, baithte, khaate hue, akele mein ya doosron ke saamne jo aapka apmaan hua, uske liye main aap apaar se maafi maangta hoon.
 11.42k|अवहासार्थम् = मज़ाक में; असत्कृतः = अपमान हुआ; क्षामये = माफ़ी माँगता हूँ
-11.43|Aap is chal achal lok ke pita hain, poojniya hain, aur sabse bade guru hain. Hey bejod prabhaav wale, teenon lokon mein aapke barabar koi nahin, to badhkar kaun hoga?
+11.43|Aap is chal achal lok ke pita hain, poojniya hain, aur sabse bade guru hain. Hey bejod prabhaav wale, teenon lokon mein aapke barabar koi nahin, toh badhkar kaun hoga?
 11.43k|पूज्यः = पूजनीय; गरीयान् = सबसे बड़ा; अप्रतिमप्रभाव = बेजोड़ प्रभाव वाले
 11.44|Isliye main shareer jhukakar pranaam karke aap stuti ke layak Ishwar ko prasann karta hoon. Hey Dev, jaise pita bete ko, dost dost ko aur priya priya ko sehta hai, waise aap mujhe sahiye.
 11.44k|प्रणिधाय = झुकाकर; ईड्यम् = स्तुति के लायक; सोढुम् = सहना
@@ -953,11 +953,11 @@
 12.7k|समुद्धर्ता = पार निकालने वाला; संसारसागरात् = संसार के समुद्र से; नचिरात् = जल्दी
 12.8|Mujhme hi man lagao, mujhme hi buddhi lagao. Iske baad tum mujhme hi rahoge, isme koi shak nahin.
 12.8k|आधत्स्व = लगाओ; निवेशय = लगाओ; निवसिष्यसि = रहोगे
-12.9|Hey Dhananjay, agar tum apna man mujhme sthir nahin tika sakte, to abhyaas ke yog se mujhe paane ki ichha karo.
+12.9|Hey Dhananjay, agar tum apna man mujhme sthir nahin tika sakte, toh abhyaas ke yog se mujhe paane ki ichha karo.
 12.9k|समाधातुम् = टिकाना; शक्नोषि = सकते हो; आप्तुम् = पाना
-12.10|Agar abhyaas mein bhi samarth nahin ho, to mere liye karm karne mein lag jao. Mere liye karm karte hue bhi tum siddhi paoge.
+12.10|Agar abhyaas mein bhi samarth nahin ho, toh mere liye karm karne mein lag jao. Mere liye karm karte hue bhi tum siddhi paoge.
 12.10k|असमर्थः = समर्थ नहीं; मत्कर्मपरमः = मेरे लिए कर्म में लगा; मदर्थम् = मेरे लिए
-12.11|Agar yeh bhi nahin kar sakte, to mere yog ki sharan lekar, apne ko vash mein rakhkar sab karmon ke phal ka tyaag karo.
+12.11|Agar yeh bhi nahin kar sakte, toh mere yog ki sharan lekar, apne ko vash mein rakhkar sab karmon ke phal ka tyaag karo.
 12.11k|अशक्तः = न कर सकने वाला; फलत्यागम् = फल का त्याग; यतात्मवान् = वश में रखने वाला
 12.12|Abhyaas se gyaan behtar hai, gyaan se dhyan badhkar hai, dhyan se karm ke phal ka tyaag, aur tyaag se turant shanti milti hai.
 12.12k|श्रेयः = बेहतर; ध्यानम् = ध्यान; अनन्तरम् = तुरंत
@@ -1359,9 +1359,9 @@
 18.56k|मद्व्यपाश्रयः = मेरी शरण में; मत्प्रसादात् = मेरी कृपा से; पदम् = पद
 18.57|Man se sab karm mujhme saunpkar, mujhe param maankar, buddhi yog ka sahara lekar sada mujhme chitt lagaye raho.
 18.57k|चेतसा = मन से; संन्यस्य = सौंपकर; बुद्धियोगम् = बुद्धि योग; मच्चित्तः = मुझमें चित्त
-18.58|Mujhme chitt lagakar tum meri kripa se sab mushkilon ke paar ho jaoge. Par agar ahankaar se meri baat nahin sunoge, to nasht ho jaoge.
+18.58|Mujhme chitt lagakar tum meri kripa se sab mushkilon ke paar ho jaoge. Par agar ahankaar se meri baat nahin sunoge, toh nasht ho jaoge.
 18.58k|दुर्गाणि = मुश्किलें; तरिष्यसि = पार करोगे; विनङ्क्ष्यसि = नष्ट हो जाओगे
-18.59|Agar ahankaar ka sahara lekar tum sochte ho ki "main nahin ladunga", to tumhara yeh faisla jhootha hai. Tumhari prakriti tumhe lagayegi.
+18.59|Agar ahankaar ka sahara lekar tum sochte ho ki "main nahin ladunga", toh tumhara yeh faisla jhootha hai. Tumhari prakriti tumhe lagayegi.
 18.59k|योत्स्ये = लड़ूँगा; मिथ्या = झूठा; व्यवसायः = फ़ैसला; नियोक्ष्यति = लगाएगी
 18.60|Hey Kaunteya, apne svabhaav se paida karm se bandhe hue, jo tum moh se nahin karna chahte, woh tum majboori mein bhi karoge.
 18.60k|निबद्धः = बँधा हुआ; इच्छसि = चाहते हो; अवशः = मजबूर
