@@ -123,7 +123,7 @@
 2.14k|मात्रास्पर्शाः = इंद्रियों का विषयों से मिलना; आगमापायिनः = आने जाने वाले; तितिक्षस्व = सहन करो
 2.15|He purushon mein shreshth, jise ye dukhi nahin karte, jo sukh dukh mein ek jaisa aur dheer rehta hai, wahi amrit ke yogya hota hai.
 2.15k|व्यथयन्ति = दुखी करते हैं; समदुःखसुखम् = सुख दुख में समान; अमृतत्वाय = अमरता के लिए
-2.16|Jo asat hai uska hona nahin hai, aur jo sat hai uska na hona nahin hai. Tattva ko dekhne walon ne in dono ka sach dekha hai.
+2.16|Jo hamesha nahin rehta, uska tikna sambhav nahin; aur jo hamesha rehta hai, wo kabhi mit nahin sakta. Sach ko jaanne walon ne in dono ka yeh fark dekha hai.
 2.16k|असतः = असत् का; सतः = सत् का; भावः = होना; तत्त्वदर्शिभिः = तत्त्व देखने वालों ने
 2.17|Use avinashi jaano jisse yeh sab vyapt hai. Is avinashi ka naash koi nahin kar sakta.
 2.17k|अविनाशि = नाश न होने वाला; ततम् = फैला हुआ; अव्ययस्य = न घटने वाले का
@@ -141,7 +141,7 @@
 2.23k|छिन्दन्ति = काटते हैं; पावकः = आग; क्लेदयन्ति = गीला करते हैं; मारुतः = हवा
 2.24|Yeh na kat sakta hai, na jal sakta hai, na gila ho sakta hai, na sookh sakta hai. Yeh nitya, sab jagah, sthir, achal aur sanatan hai.
 2.24k|अच्छेद्यः = न कटने वाला; सर्वगतः = सब जगह; स्थाणुः = स्थिर; सनातनः = सदा का
-2.25|Ise avyakt, sochne se pare aur na badalne wala kaha gaya hai. Isliye ise aisa jaankar tumhe shok nahin karna chahiye.
+2.25|Ise aankhon se na dikhne wala, sochne se pare aur na badalne wala kaha gaya hai. Isliye ise aisa jaankar tumhe shok nahin karna chahiye.
 2.25k|अव्यक्तः = न दिखने वाला; अचिन्त्यः = सोच से परे; अविकार्यः = न बदलने वाला
 2.26|Aur agar tum ise roz janmne wala aur roz marne wala bhi maano, tab bhi he mahabaho, tumhe aise shok nahin karna chahiye.
 2.26k|नित्यजातम् = रोज़ जन्मने वाला; मृतम् = मरा हुआ; शोचितुम् = शोक करना
@@ -243,7 +243,7 @@
 3.2k|व्यामिश्रेण = मिली जुली; मोहयसि = उलझा रहे हो; निश्चित्य = पक्का करके
 3.3|Shri Bhagwan ne kaha: He nishpaap, is duniya mein maine pehle do tarah ki nishtha batayi thi: gyaniyon ke liye gyaan yog, aur yogiyon ke liye karm yog.
 3.3k|द्विविधा = दो तरह की; निष्ठा = राह; अनघ = हे निष्पाप
-3.4|Karm shuru na karne se koi naishkarmya nahin paata, aur sirf sanyas le lene se siddhi nahin milti.
+3.4|Karm shuru na karne se koi karm ke bandhan se mukt nahin hota, aur sirf sanyas le lene se siddhi nahin milti.
 3.4k|अनारम्भात् = शुरू न करने से; नैष्कर्म्यम् = कर्म से मुक्ति; संन्यसनात् = संन्यास से
 3.5|Koi bhi ek pal ke liye bhi bina karm kiye nahin reh sakta. Prakriti se paida hue gun sabse majboori mein karm karwate hain.
 3.5k|क्षणम् = पल; अवशः = मजबूर; प्रकृतिजैः = प्रकृति से पैदा हुए
@@ -265,11 +265,11 @@
 3.13k|यज्ञशिष्ट = यज्ञ से बचा; किल्बिषैः = पापों से; अघम् = पाप; पचन्ति = पकाते हैं
 3.14|Anaj se praani hote hain, baarish se anaj hota hai, yagya se baarish hoti hai, aur yagya karm se hota hai.
 3.14k|अन्नात् = अनाज से; पर्जन्यात् = बारिश से; समुद्भवः = पैदा होने वाला
-3.15|Karm ko Ved se paida hua jaano, aur Ved ko akshar se paida hua. Isliye sab jagah rehne wala Brahm sada yagya mein tika hai.
+3.15|Karm ko Ved se paida hua jaano, aur Ved ko kabhi na mitne wale Brahm se paida hua. Isliye sab jagah rehne wala Brahm sada yagya mein tika hai.
 3.15k|ब्रह्मोद्भवम् = वेद से पैदा; अक्षर = अविनाशी; प्रतिष्ठितम् = टिका हुआ
 3.16|He Parth, is tarah chalaye gaye chakra ko jo yahan aage nahin badhata, woh paap bhari zindagi wala, indriyon mein khoya insaan bekaar jeeta hai.
 3.16k|चक्रम् = चक्र; अघायुः = पाप भरी ज़िंदगी वाला; इन्द्रियारामः = इंद्रियों में खोया; मोघम् = बेकार
-3.17|Par jo insaan aatma mein hi khush hai, aatma se tript hai aur aatma mein hi santusht hai, uske liye koi kaam baaki nahin.
+3.17|Par jo insaan aatma mein hi khush hai, aatma se hi bhara poora hai aur aatma mein hi santusht hai, uske liye koi kaam baaki nahin.
 3.17k|आत्मरतिः = आत्मा में खुश; आत्मतृप्तः = आत्मा से तृप्त; कार्यम् = करने का काम
 3.18|Use na kuchh karne se koi matlab hai, na na karne se. Aur use kisi praani se koi matlab nahin.
 3.18k|कृतेन = करने से; अकृतेन = न करने से; व्यपाश्रयः = सहारा
@@ -369,7 +369,7 @@
 4.22k|यदृच्छालाभ = अपने आप मिला; द्वन्द्वातीतः = जोड़ों से परे; विमत्सरः = बिना जलन
 4.23|Jiska lagaav chala gaya, jo mukt hai, jiska man gyaan mein tika hai, aur jo yagya ke liye karm karta hai, uska saara karm ghul jaata hai.
 4.23k|गतसङ्गस्य = लगाव गए हुए का; अवस्थित = टिका हुआ; प्रविलीयते = घुल जाता है
-4.24|Arpan Brahm hai, havi Brahm hai, Brahm ki aag mein Brahm dwara aahuti di gayi. Brahm karm mein dhyan lagane wala Brahm ko hi paata hai.
+4.24|Arpan Brahm hai, aahuti ki cheez Brahm hai, Brahm ki aag mein Brahm dwara aahuti di gayi. Brahm karm mein dhyan lagane wala Brahm ko hi paata hai.
 4.24k|अर्पणम् = अर्पण; हविः = आहुति की चीज़; हुतम् = होम किया
 4.25|Kuchh yogi devtaon ke yagya ki upasana karte hain. Kuchh Brahm ki aag mein yagya se hi yagya ki aahuti dete hain.
 4.25k|दैवम् = देवताओं का; पर्युपासते = उपासना करते हैं; उपजुह्वति = आहुति देते हैं
@@ -431,11 +431,11 @@
 5.11k|कायेन = शरीर से; केवलैः = सिर्फ़; आत्मशुद्धये = मन की शुद्धि के लिए
 5.12|Yog mein laga insaan karm ka phal chhodkar pakki shanti paata hai. Yog se door insaan ichha ke kaaran phal mein lagkar bandh jaata hai.
 5.12k|नैष्ठिकीम् = पक्की; कामकारेण = इच्छा के कारण; सक्तः = लगा हुआ
-5.13|Man se sab karm chhodkar, apne ko vash mein rakhne wala dehdhaari nau daravaze wale nagar mein sukh se rehta hai. Na khud karta hai, na karwata hai.
+5.13|Man se sab karm chhodkar, apne ko vash mein rakhne wala jeev nau daravaze wale shareer roopi nagar mein sukh se rehta hai. Na khud karta hai, na karwata hai.
 5.13k|वशी = वश में रखने वाला; नवद्वारे = नौ दरवाज़ों वाले; पुरे = नगर में
 5.14|Prabhu logon ka kartapan nahin banata, na karm, na karm aur phal ka jod. Yeh sab svabhaav se chalta hai.
 5.14k|कर्तृत्वम् = करने वाला होना; प्रभुः = स्वामी; स्वभावः = स्वभाव
-5.15|Vibhu kisi ka paap ya punya nahin leta. Agyaan ne gyaan ko dhak rakha hai, isliye praani bhatakte hain.
+5.15|Sab jagah rehne wala Prabhu kisi ka paap ya punya nahin leta. Agyaan ne gyaan ko dhak rakha hai, isliye praani bhatakte hain.
 5.15k|आदत्ते = लेता है; सुकृतम् = पुण्य; मुह्यन्ति = भटकते हैं
 5.16|Par jinka woh agyaan aatma ke gyaan se mit gaya hai, unka gyaan sooraj ki tarah us param ko roshan kar deta hai.
 5.16k|नाशितम् = मिटाया हुआ; आदित्यवत् = सूरज की तरह; प्रकाशयति = रोशन करता है
@@ -479,7 +479,7 @@
 6.6k|जितः = जीता हुआ; शत्रुत्वे = दुश्मनी में; शत्रुवत् = दुश्मन की तरह
 6.7|Apne ko jeetne wale, shaant insaan ka man thand garmi, sukh dukh aur maan apmaan mein param aatma mein tika rehta hai.
 6.7k|प्रशान्तस्य = शांत का; समाहितः = टिका हुआ; मानापमानयोः = मान अपमान में
-6.8|Gyaan aur vigyaan se tript, adig, indriyon ko jeetne wala, jiske liye mitti, patthar aur sona ek jaise hain, woh yogi yog mein laga kehlata hai.
+6.8|Gyaan aur vigyaan se santusht, adig, indriyon ko jeetne wala, jiske liye mitti, patthar aur sona ek jaise hain, woh yogi yog mein laga kehlata hai.
 6.8k|कूटस्थः = अडिग; लोष्ट = मिट्टी का ढेला; अश्म = पत्थर; काञ्चनः = सोना
 6.9|Jo hitaishi, mitra, dushman, udaasin, beech wale, nafrat ke laayak, rishtedaar, sajjan aur paapi, sabme ek jaisi buddhi rakhta hai, woh badhkar hai.
 6.9k|अरि = दुश्मन; उदासीन = तटस्थ; द्वेष्य = नफ़रत के लायक; समबुद्धिः = एक जैसी बुद्धि
@@ -605,7 +605,7 @@
 7.22k|आराधनम् = आराधना; ईहते = करता है; विहितान् = दी गई
 7.23|Par un kam samajh walon ka phal khatm hone wala hai. Devtaon ko poojne wale devtaon ke paas jaate hain, mere bhakt mere paas aate hain.
 7.23k|अन्तवत् = खत्म होने वाला; अल्पमेधसाम् = कम समझ वालों का; देवयजः = देवताओं को पूजने वाले
-7.24|Bina samajh wale log mujh avyakt ko vyakt hua maante hain. Ve mere avinashi, sabse oonche param bhaav ko nahin jaante.
+7.24|Bina samajh wale log mujh na dikhne wale ko aisa maante hain jaise main bas ek dikhne wala roop ban gaya hoon. Ve mere avinashi, sabse oonche param bhaav ko nahin jaante.
 7.24k|अव्यक्तम् = न दिखने वाला; व्यक्तिम् = दिखना; अबुद्धयः = बिना समझ वाले
 7.25|Yog maaya se dhaka hua main sabko dikhai nahin deta. Yeh bhatka hua sansaar mujh ajanma, avinashi ko nahin jaanta.
 7.25k|प्रकाशः = दिखाई देने वाला; समावृतः = ढका हुआ; अजम् = अजन्मा
@@ -625,7 +625,7 @@
 8.2k|अधियज्ञः = यज्ञ का स्वामी; देहे = शरीर में; नियतात्मभिः = वश में रखने वालों से
 8.3|Shri Bhagwan ne kaha: Param akshar Brahm hai. Svabhaav ko adhyatm kehte hain. Praaniyon ko paida karne wala tyaag karm kehlata hai.
 8.3k|अक्षरम् = अविनाशी; स्वभावः = स्वभाव; विसर्गः = त्याग; संज्ञितः = कहलाता है
-8.4|He dehdhaariyon mein shreshth, nasht hone wala bhaav adhibhoot hai, purush adhidaiv hai, aur is shareer mein adhiyagya main hi hoon.
+8.4|He shareer dhaaran karne walon mein shreshth, nasht hone wala bhaav adhibhoot hai, purush adhidaiv hai, aur is shareer mein adhiyagya main hi hoon.
 8.4k|क्षरः = नष्ट होने वाला; पुरुषः = पुरुष; देहभृताम् = देहधारियों में
 8.5|Jo ant samay mein mujhe hi yaad karte hue shareer chhodkar jaata hai, woh mere bhaav ko paata hai. Isme koi shak nahin.
 8.5k|अन्तकाले = अंत समय; कलेवरम् = शरीर; मद्भावम् = मेरा भाव
@@ -639,11 +639,11 @@
 8.9k|अनुशासितारम् = शासन करने वाला; अणोः = अणु से; अचिन्त्यरूपम् = सोच से परे रूप वाला; तमसः = अँधेरे से
 8.10|woh maut ke samay sthir man se, bhakti aur yog bal se juda, praan ko bhauhon ke beech theek se tikakar, us divya param purush ko paata hai.
 8.10k|अचलेन = स्थिर से; योगबलेन = योग के बल से; आवेश्य = टिकाकर
-8.11|Jise Ved jaanne wale akshar kehte hain, jisme raag chhode yati jaate hain, jise chahkar log brahmacharya paalte hain, woh pad main tumhe thode mein bataunga.
+8.11|Jise Ved jaanne wale kabhi na mitne wala kehte hain, jisme raag chhode yati jaate hain, jise chahkar log brahmacharya paalte hain, woh pad main tumhe thode mein bataunga.
 8.11k|वेदविदः = वेद जानने वाले; वीतरागाः = राग छोड़े हुए; संग्रहेण = थोड़े में
 8.12|Sab daravaze band karke, man ko dil mein rokkar, apne praan ko sir mein tikakar, yog ki dhaarana mein rehkar,
 8.12k|सर्वद्वाराणि = सब दरवाज़े; हृदि = दिल में; मूर्ध्नि = सिर में; धारणाम् = धारणा
-8.13|Om, is ek akshar Brahm ko bolte hue aur mujhe yaad karte hue jo shareer chhodkar jaata hai, woh param gati paata hai.
+8.13|Om, is ek akshar wale Brahm ke naam ko bolte hue aur mujhe yaad karte hue jo shareer chhodkar jaata hai, woh param gati paata hai.
 8.13k|एकाक्षरम् = एक अक्षर; व्याहरन् = बोलता हुआ; परमाम् = परम
 8.14|He Parth, jo kisi aur mein man na lagakar hamesha mujhe yaad karta hai, us sada jude yogi ke liye main aasani se milta hoon.
 8.14k|अनन्यचेताः = और में मन न लगाने वाला; नित्यशः = हमेशा; सुलभः = आसानी से मिलने वाला
@@ -653,13 +653,13 @@
 8.16k|आब्रह्मभुवनात् = ब्रह्मा के लोक तक; पुनरावर्तिनः = लौटकर आने वाले; उपेत्य = पाकर
 8.17|Jo jaante hain ki Brahma ka din hazaar yugon ka hai aur raat bhi hazaar yugon ki, ve din aur raat ko jaanne wale log hain.
 8.17k|सहस्रयुग = हज़ार युग; अहः = दिन; रात्रिम् = रात
-8.18|Brahma ka din aane par sab dikhne wali cheezein avyakt se paida hoti hain. Raat aane par usi avyakt mein ghul jaati hain.
+8.18|Brahma ka din aane par sab dikhne wali cheezein na dikhne wali avastha se paida hoti hain. Raat aane par usi na dikhne wali avastha mein ghul jaati hain.
 8.18k|अव्यक्तात् = न दिखने वाले से; अहरागमे = दिन आने पर; प्रलीयन्ते = घुल जाती हैं
 8.19|He Parth, wahi praaniyon ka jhund baar baar paida hokar raat aane par majboori mein ghul jaata hai, aur din aane par phir paida hota hai.
 8.19k|भूतग्रामः = प्राणियों का झुंड; भूत्वा भूत्वा = बार बार होकर; अवशः = मजबूर
-8.20|Par us avyakt se pare ek aur sanatan avyakt bhaav hai, jo sab praaniyon ke nasht hone par bhi nasht nahin hota.
+8.20|Par us na dikhne wali avastha se pare ek aur sada rehne wala, na dikhne wala bhaav hai, jo sab praaniyon ke nasht hone par bhi nasht nahin hota.
 8.20k|परः = परे; सनातनः = सदा का; नश्यत्सु = नष्ट होने पर
-8.21|Use avyakt aur akshar kaha gaya hai, use param gati kehte hain. Jise paakar log laut kar nahin aate, woh mera param dhaam hai.
+8.21|Use na dikhne wala aur kabhi na mitne wala kaha gaya hai, use param gati kehte hain. Jise paakar log laut kar nahin aate, woh mera param dhaam hai.
 8.21k|उक्तः = कहा गया; निवर्तन्ते = लौटते हैं; धाम = धाम
 8.22|He Parth, woh param purush ek nishtha wali bhakti se milta hai. Sab praani usi ke andar hain, aur usi se yeh sab faila hai.
 8.22k|अनन्यया = एक निष्ठा वाली; अन्तःस्थानि = अंदर बसे; ततम् = फैला हुआ
@@ -681,13 +681,13 @@
 9.2k|राजविद्या = विद्याओं का राजा; प्रत्यक्षावगमम् = सीधा अनुभव; सुसुखम् = बहुत आसान
 9.3|He Parantap, is dharm mein shraddha na rakhne wale log mujhe na paakar maut wale sansaar ki raah par laut aate hain.
 9.3k|अश्रद्दधानाः = श्रद्धा न रखने वाले; निवर्तन्ते = लौटते हैं; वर्त्मनि = राह में
-9.4|Mere avyakt roop se yeh saara jagat faila hai. Sab praani mujhme tike hain, par main unme tika nahin hoon.
+9.4|Mere na dikhne wale roop se yeh saara jagat faila hai. Sab praani mujhme tike hain, par main unme tika nahin hoon.
 9.4k|ततम् = फैला हुआ; अव्यक्तमूर्तिना = अव्यक्त रूप से; मत्स्थानि = मुझमें टिके
 9.5|Aur praani mujhme tike bhi nahin hain. Mera ishwariya yog dekho. Mera aap praaniyon ko paalne wala aur banane wala hai, par praaniyon mein tika nahin.
 9.5k|ऐश्वरम् = ईश्वरीय; भूतभृत् = प्राणियों को पालने वाला; भूतभावनः = प्राणियों को बनाने वाला
 9.6|Jaise har jagah chalne wali badi hawa sada aakaash mein tiki hai, waise hi sab praani mujhme tike hain, aisa samjho.
 9.6k|आकाशस्थितः = आकाश में टिका; सर्वत्रगः = हर जगह चलने वाला; उपधारय = समझो
-9.7|He Kaunteya, kalp ke ant mein sab praani meri prakriti mein chale jaate hain. Kalp ke shuru mein main unhe phir paida karta hoon.
+9.7|He Kaunteya, srishti ke ek yug chakra ke ant mein sab praani meri prakriti mein chale jaate hain. Agle chakra ke shuru mein main unhe phir paida karta hoon.
 9.7k|मामिकाम् = मेरी; कल्पक्षये = कल्प के अंत में; विसृजामि = पैदा करता हूँ
 9.8|Apni prakriti ka sahara lekar, main prakriti ke vash mein pade is poore praani samooh ko baar baar paida karta hoon.
 9.8k|अवष्टभ्य = सहारा लेकर; पुनः पुनः = बार बार; अवशम् = मजबूर
@@ -705,13 +705,13 @@
 9.14k|कीर्तयन्तः = कीर्तन करते; नमस्यन्तः = प्रणाम करते; उपासते = उपासना करते हैं
 9.15|Kuchh log gyaan yagya se mujhe poojte hue upasana karte hain, ek roop mein, alag roop mein, aur har taraf mukh wale ke kai roopon mein.
 9.15k|एकत्वेन = एक रूप में; पृथक्त्वेन = अलग रूप में; विश्वतोमुखम् = हर तरफ़ मुख वाले को
-9.16|Main kratu hoon, main yagya hoon, main swadha hoon, main aushadh hoon. Main mantra hoon, main ghee hoon, main aag hoon aur main aahuti hoon.
+9.16|Main vaidik yagya hoon, main yagya hoon, main pitron ko diya jaane wala anna hoon, main aushadh hoon. Main mantra hoon, main ghee hoon, main aag hoon aur main aahuti hoon.
 9.16k|क्रतुः = वैदिक यज्ञ; स्वधा = पितरों का अन्न; औषधम् = औषधि; आज्यम् = घी
 9.17|Is jagat ka pita main hoon, maata, dhaaran karne wala aur dada bhi. Jaanne layak, pavitra, Omkaar, Rig, Saam aur Yajur bhi main hoon.
 9.17k|धाता = धारण करने वाला; पितामहः = दादा; वेद्यम् = जानने लायक
 9.18|Main gati, paalne wala, swami, saakshi, ghar, sharan aur suhrid hoon. Utpatti, pralay, aadhaar, khazana aur avinashi beej bhi main hoon.
 9.18k|भर्ता = पालने वाला; साक्षी = गवाह; निधानम् = खज़ाना; सुहृत् = हितैषी
-9.19|He Arjun, main tapata hoon, main baarish ko rokta hoon aur barsata hoon. Amrit bhi main hoon aur maut bhi, sat aur asat bhi main hoon.
+9.19|He Arjun, main tapata hoon, main baarish ko rokta hoon aur barsata hoon. Amrit bhi main hoon aur maut bhi, jo hai woh bhi main hoon aur jo nahin hai woh bhi.
 9.19k|तपामि = तपाता हूँ; वर्षम् = बारिश; निगृह्णामि = रोकता हूँ; उत्सृजामि = छोड़ता हूँ
 9.20|Teen Ved jaanne wale, som peene wale, paap se shuddh log yagyon se mujhe poojkar swarg ki gati maangte hain. Ve punya se Indra ka lok paakar swarg mein devtaon ke divya bhog bhogte hain.
 9.20k|सोमपाः = सोम पीने वाले; स्वर्गतिम् = स्वर्ग जाना; सुरेन्द्रलोकम् = इंद्र का लोक
@@ -747,7 +747,7 @@
 10.1k|भूयः = फिर से; वचः = वचन; प्रीयमाणाय = खुश होने वाले को; हितकाम्यया = भलाई चाहते हुए
 10.2|Mere prakat hone ko na devta jaante hain, na maharshi. Kyonki main hi har tarah se devtaon aur maharshiyon ka aadi hoon.
 10.2k|सुरगणाः = देवता; प्रभवम् = प्रकट होना; आदिः = मूल
-10.3|Jo mujhe ajanma, anaadi aur lokon ka maha Ishwar jaanta hai, woh insaanon mein na bhatakne wala sab paapon se chhoot jaata hai.
+10.3|Jo mujhe ajanma, jiska koi shuru nahin aur lokon ka maha Ishwar jaanta hai, woh insaanon mein na bhatakne wala sab paapon se chhoot jaata hai.
 10.3k|अनादिम् = जिसका आदि नहीं; असम्मूढः = न भटका हुआ; मर्त्येषु = इंसानों में
 10.4|Buddhi, gyaan, na bhatakna, kshama, sach, indriyon par kaaboo, man ki shaanti, sukh, dukh, hona, na hona, dar aur nirbhayta,
 10.4k|असंमोहः = न भटकना; क्षमा = माफ़ी; दमः = इंद्रियों पर काबू; अभयम् = निडरता
@@ -765,7 +765,7 @@
 10.10k|सततयुक्तानाम् = सदा जुड़े; प्रीतिपूर्वकम् = प्रेम से; उपयान्ति = पास आते हैं
 10.11|Un par daya karne ke liye main unke bhaav mein rehkar, gyaan ke chamakte deepak se agyaan se paida andhera mita deta hoon.
 10.11k|अनुकम्पार्थम् = दया के लिए; तमः = अँधेरा; भास्वता = चमकते हुए
-10.12|Arjun ne kaha: Aap param Brahm, param dhaam aur param pavitra hain. Aap sanatan divya purush, aadi dev, ajanma aur sab jagah vyaapak hain.
+10.12|Arjun ne kaha: Aap param Brahm, param dhaam aur param pavitra hain. Aap sanatan divya purush, aadi dev, ajanma aur sab jagah faile hue hain.
 10.12k|परम् = परम; शाश्वतम् = सदा का; आदिदेवम् = पहला देव; विभुम् = सब जगह फैला
 10.13|Sab rishi aapko aisa kehte hain. Devrishi Narad, Asit, Deval aur Vyas bhi kehte hain, aur aap khud bhi mujhse keh rahe hain.
 10.13k|आहुः = कहते हैं; देवर्षिः = देवऋषि; ब्रवीषि = कहते हो
@@ -791,7 +791,7 @@
 10.23k|वित्तेशः = कुबेर; पावकः = आग; शिखरिणाम् = पहाड़ों में
 10.24|He Parth, purohiton mein mukhya Brihaspati mujhe jaano. Senapatiyon mein main Skand hoon, aur jalaashayon mein samudra hoon.
 10.24k|पुरोधसाम् = पुरोहितों में; सेनानीनाम् = सेनापतियों में; सागरः = समुद्र
-10.25|Maharshiyon mein main Bhrigu hoon, vaani mein ek akshar Om hoon, yagyon mein jap yagya hoon, aur na hilne walon mein Himalaya hoon.
+10.25|Maharshiyon mein main Bhrigu hoon, vaani mein ek akshar wala Om hoon, yagyon mein jap yagya hoon, aur na hilne walon mein Himalaya hoon.
 10.25k|गिराम् = वाणी में; जपयज्ञः = जप का यज्ञ; स्थावराणाम् = न हिलने वालों में
 10.26|Sab pedon mein peepal hoon, devrishiyon mein Narad hoon, gandharvon mein Chitrarath hoon, aur siddhon mein Kapil muni hoon.
 10.26k|अश्वत्थः = पीपल; गन्धर्वाणाम् = गंधर्वों में; सिद्धानाम् = सिद्धों में
@@ -861,7 +861,7 @@
 11.16k|बाहु = भुजा; उदर = पेट; विश्वरूप = विश्व रूप वाले
 11.17|Mukut, gada aur chakra dhaaran kiye, tej ke dher, har taraf chamakte, jinhe dekhna mushkil hai, jalti aag aur sooraj jaise, jinka maap nahin, aise aapko main dekhta hoon.
 11.17k|किरीटिनम् = मुकुट वाले; तेजोराशिम् = तेज का ढेर; दुर्निरीक्ष्यम् = देखना मुश्किल; अप्रमेयम् = बिना माप
-11.18|Aap jaanne layak param akshar hain, is vishwa ke param aadhaar hain. Aap avinashi, sanatan dharm ke rakshak aur sanatan purush hain, aisa mera maanna hai.
+11.18|Aap jaanne layak param aur kabhi na mitne wale hain, is vishwa ke param aadhaar hain. Aap avinashi, sanatan dharm ke rakshak aur sanatan purush hain, aisa mera maanna hai.
 11.18k|वेदितव्यम् = जानने लायक; निधानम् = आधार; गोप्ता = रक्षक
 11.19|Bina shuru, beech aur ant wale, anant shakti wale, anant bhujaon wale, chaand aur sooraj jaisi aankhon wale, jalti aag jaise mukh wale, apne tej se is vishwa ko tapaate hue aapko main dekhta hoon.
 11.19k|अनन्तवीर्यम् = अनंत शक्ति वाले; हुताश = आग; तपन्तम् = तपाते हुए
@@ -891,7 +891,7 @@
 11.31k|आख्याहि = बताओ; उग्ररूपः = भयानक रूप वाले; प्रवृत्तिम् = काम
 11.32|Shri Bhagwan ne kaha: Main lokon ka naash karne wala badha hua kaal hoon, yahan lokon ko samettne aaya hoon. Tumhare bina bhi saamne ki senaon mein khade ye sab yoddha nahin bachenge.
 11.32k|कालः = काल; लोकक्षयकृत् = लोकों का नाश करने वाला; प्रत्यनीकेषु = सामने की सेनाओं में
-11.33|Isliye tum utho, yash pao. Dushmanon ko jeetkar bhara poora raaj bhogo. Ye mere dwara pehle hi maare ja chuke hain. He Savyasachi, tum sirf nimitt bano.
+11.33|Isliye tum utho, yash pao. Dushmanon ko jeetkar bhara poora raaj bhogo. Ye mere dwara pehle hi maare ja chuke hain. He Savyasachi, tum sirf iska zariya bano.
 11.33k|यशः = यश; निहताः = मारे गए; निमित्तमात्रम् = सिर्फ़ निमित्त; सव्यसाचिन् = दोनों हाथ से तीर चलाने वाले
 11.34|Dron, Bheeshm, Jayadrath, Karn aur doosre veer yoddha mere dwara maare ja chuke hain. Tum unhe maaro, ghabrao mat. Yuddh karo, tum ran mein dushmanon ko jeetoge.
 11.34k|हतान् = मारे हुए; जहि = मारो; व्यथिष्ठाः = घबराओ; सपत्नान् = दुश्मनों को
@@ -899,13 +899,13 @@
 11.35k|वेपमानः = काँपते हुए; सगद्गदम् = गला भरकर; भीतभीतः = बहुत डरा हुआ
 11.36|Arjun ne kaha: He Hrishikesh, yeh theek hi hai ki aapki kirti se jagat khush hota hai aur prem karta hai. Raakshas dar kar dishaon mein bhaagte hain, aur siddhon ke sab jhund pranaam karte hain.
 11.36k|स्थाने = ठीक ही; प्रकीर्त्या = कीर्ति से; अनुरज्यते = प्रेम करता है; द्रवन्ति = भागते हैं
-11.37|He mahatma, ve aapko pranaam kyon na karein? Aap Brahma se bhi bade aur pehle karta hain. He anant, he Devesh, he jagat ke ghar, aap akshar hain, sat aur asat hain, aur unse pare bhi.
+11.37|He mahatma, ve aapko pranaam kyon na karein? Aap Brahma se bhi bade aur pehle karta hain. He anant, he Devesh, he jagat ke ghar, aap kabhi na mitne wale hain, jo hai aur jo nahin hai woh aap hi hain, aur unse pare bhi.
 11.37k|नमेरन् = प्रणाम करें; गरीयसे = बड़े को; आदिकर्त्रे = पहले करने वाले को
 11.38|Aap aadi dev, puraane purush aur is vishwa ke param aadhaar hain. Aap jaanne wale hain, jaanne layak hain, aur param dhaam hain. He anant roop, yeh vishwa aapse faila hai.
 11.38k|पुराणः = पुराने; वेत्ता = जानने वाले; वेद्यम् = जानने लायक
 11.39|Aap Vayu, Yam, Agni, Varun, chandrama, Prajapati aur pardada hain. Aapko hazaar baar pranaam, aur phir se baar baar pranaam.
 11.39k|शशाङ्कः = चंद्रमा; प्रपितामहः = परदादा; सहस्रकृत्वः = हज़ार बार
-11.40|Aapko aage se pranaam, peechhe se pranaam. He sab kuchh, aapko har taraf se pranaam. Aap anant shakti aur apaar parakram wale hain. Aap sabme vyaapt hain, isliye aap sab kuchh hain.
+11.40|Aapko aage se pranaam, peechhe se pranaam. He sab kuchh, aapko har taraf se pranaam. Aap anant shakti aur apaar parakram wale hain. Aap sabme faile hue hain, isliye aap sab kuchh hain.
 11.40k|पुरस्तात् = आगे से; पृष्ठतः = पीछे से; अमितविक्रमः = अपार पराक्रम वाले; समाप्नोषि = व्याप्त हो
 11.41|Aapko sakha maankar, aapki is mahima ko na jaankar, bhool se ya prem se maine zid mein jo "he Krishna, he Yadav, he sakha" kaha,
 11.41k|प्रसभम् = ज़िद में; महिमानम् = महिमा; प्रमादात् = भूल से; प्रणयेन = प्रेम से
@@ -937,15 +937,15 @@
 11.54k|अनन्यया = एक निष्ठा वाली; ज्ञातुम् = जानना; प्रवेष्टुम् = प्रवेश करना
 11.55|He Pandav, jo mere liye karm karta hai, mujhe param maanta hai, mera bhakt hai, lagaav chhode hue hai, aur kisi praani se bair nahin rakhta, woh mujhe paata hai.
 11.55k|मत्कर्मकृत् = मेरे लिए कर्म करने वाला; सङ्गवर्जितः = लगाव छोड़े; निर्वैरः = बिना बैर
-12.1|Arjun ne kaha: Jo bhakt is tarah sada jude rehkar aapki upasana karte hain, aur jo akshar avyakt ki upasana karte hain, in dono mein yog ko sabse achchha kaun jaanta hai?
+12.1|Arjun ne kaha: Jo bhakt is tarah sada jude rehkar aapki upasana karte hain, aur jo kabhi na mitne wale, na dikhne wale ki upasana karte hain, in dono mein yog ko sabse achchha kaun jaanta hai?
 12.1k|सततयुक्ताः = सदा जुड़े; अक्षरम् = अविनाशी; योगवित्तमाः = योग को सबसे अच्छा जानने वाले
 12.2|Shri Bhagwan ne kaha: Jo mujhme man lagakar, sada jude rehkar, param shraddha ke saath meri upasana karte hain, unhe main sabse achchha yogi maanta hoon.
 12.2k|आवेश्य = लगाकर; परया = परम; युक्ततमाः = सबसे अच्छे योगी
-12.3|Par jo bataya na ja sakne wale, avyakt, har jagah wale, soch se pare, adig, na hilne wale aur pakke akshar ki upasana karte hain,
+12.3|Par jo bataya na ja sakne wale, na dikhne wale, har jagah wale, soch se pare, adig, na hilne wale aur kabhi na mitne wale ki upasana karte hain,
 12.3k|अनिर्देश्यम् = बताया न जा सकने वाला; अचिन्त्यम् = सोच से परे; ध्रुवम् = पक्का
 12.4|indriyon ke jhund ko rokkar, har jagah ek jaisi buddhi rakhte hue, sab praaniyon ki bhalai mein lage, ve bhi mujhe hi paate hain.
 12.4k|संनियम्य = रोककर; समबुद्धयः = एक जैसी बुद्धि वाले; रताः = लगे हुए
-12.5|Avyakt mein man lagane walon ko kasht zyada hai, kyonki shareer walon ko avyakt ki gati mushkil se milti hai.
+12.5|Na dikhne wale mein man lagane walon ko kasht zyada hai, kyonki shareer walon ko na dikhne wale ki gati mushkil se milti hai.
 12.5k|क्लेशः = कष्ट; अधिकतरः = ज़्यादा; देहवद्भिः = शरीर वालों से
 12.6|Par jo sab karm mujhme saunpkar, mujhe param maankar, ek nishtha wale yog se mera dhyan karte hue upasana karte hain,
 12.6k|संन्यस्य = सौंपकर; मत्पराः = मुझे परम मानने वाले; ध्यायन्तः = ध्यान करते हुए
@@ -987,7 +987,7 @@
 13.4k|यादृक् = कैसा; विकारि = बदलने वाला; प्रभावः = प्रभाव; समासेन = थोड़े में
 13.5|Rishiyon ne ise kai tarah se gaaya hai, alag alag chhandon mein alag alag, aur tark wale, pakke Brahm sutra ke padon mein bhi.
 13.5k|गीतम् = गाया हुआ; छन्दोभिः = छंदों से; ब्रह्मसूत्रपदैः = ब्रह्मसूत्र के पदों से; हेतुमद्भिः = तर्क वाले
-13.6|Paanch mahabhoot, ahankaar, buddhi, avyakt, das indriyan aur ek man, aur paanch indriyon ke vishay,
+13.6|Paanch mahabhoot, ahankaar, buddhi, na dikhne wali mool prakriti, das indriyan aur ek man, aur paanch indriyon ke vishay,
 13.6k|महाभूतानि = महाभूत; अव्यक्तम् = अव्यक्त; इन्द्रियगोचराः = इंद्रियों के विषय
 13.7|ichha, nafrat, sukh, dukh, shareer ka jod, chetna aur dhairya, thode mein badlaavon samet yeh kshetra kaha gaya hai.
 13.7k|सङ्घातः = शरीर का जोड़; चेतना = चेतना; धृतिः = धीरज; उदाहृतम् = कहा गया
@@ -1001,7 +1001,7 @@
 13.11k|अव्यभिचारिणी = न डिगने वाली; विविक्तदेश = अकेली जगह; जनसंसदि = लोगों की भीड़ में
 13.12|adhyatm gyaan mein sada tikna, aur sach ke gyaan ka matlab dekhna, ise gyaan kaha gaya hai. Jo isse alag hai, woh agyaan hai.
 13.12k|नित्यत्वम् = सदा टिकना; तत्त्वज्ञान = सच का ज्ञान; अन्यथा = अलग
-13.13|Ab main woh bataunga jo jaanne layak hai, jise jaankar insaan amrit paata hai. Woh anaadi param Brahm hai, jise na sat kaha jaata hai, na asat.
+13.13|Ab main woh bataunga jo jaanne layak hai, jise jaankar insaan amrit paata hai. Woh param Brahm hai jiska koi shuru nahin, jise na "hai" kaha jaata hai, na "nahin hai".
 13.13k|ज्ञेयम् = जानने लायक; अनादिमत् = जिसका आदि नहीं; सत् = सत; असत् = असत
 13.14|Uske har taraf haath aur pair hain, har taraf aankhen, sir aur mukh hain, har taraf kaan hain. Woh duniya mein sabko dhakkar tika hai.
 13.14k|पाणिपादम् = हाथ पैर; अक्षिशिरोमुखम् = आँख, सिर, मुख; श्रुतिमत् = कान वाला
@@ -1015,7 +1015,7 @@
 13.18k|ज्योतिषाम् = रोशनियों की; तमसः = अँधेरे से; ज्ञानगम्यम् = ज्ञान से पाने लायक; विष्ठितम् = बैठा हुआ
 13.19|Is tarah kshetra, gyaan aur gyey thode mein bataye gaye. Mera bhakt ise jaankar mere bhaav ko paane layak ho jaata hai.
 13.19k|समासतः = थोड़े में; विज्ञाय = जानकर; उपपद्यते = लायक होता है
-13.20|Prakriti aur purush dono ko anaadi jaano. Badlaav aur gunon ko prakriti se paida hua jaano.
+13.20|Prakriti aur purush dono ka koi shuru nahin, yeh jaano. Badlaav aur gunon ko prakriti se paida hua jaano.
 13.20k|अनादी = दोनों अनादि; विकारान् = बदलावों को; प्रकृतिसंभवान् = प्रकृति से पैदा
 13.21|Kaarya, kaaran aur kartapan mein prakriti ko kaaran kaha jaata hai. Sukh aur dukh ke bhogne mein purush ko kaaran kaha jaata hai.
 13.21k|कार्यकारण = काम और कारण; हेतुः = कारण; भोक्तृत्वे = भोगने में
@@ -1039,11 +1039,11 @@
 13.30k|क्रियमाणानि = किए जाते; सर्वशः = हर तरह; अकर्तारम् = न करने वाला
 13.31|Jab woh praaniyon ke alag alag bhaav ko ek mein tika aur usi se faila hua dekhta hai, tab woh Brahm ko paata hai.
 13.31k|पृथग्भावम् = अलग अलग भाव; एकस्थम् = एक में टिका; विस्तारम् = फैलाव
-13.32|He Kaunteya, anaadi aur gunon se pare hone ke kaaran yeh avinashi Parmatma shareer mein rehkar bhi na kuchh karta hai, na lipta hai.
+13.32|He Kaunteya, jiska koi shuru nahin aur jo gunon se pare hai, isliye yeh avinashi Parmatma shareer mein rehkar bhi na kuchh karta hai, na lipta hai.
 13.32k|अनादित्वात् = अनादि होने से; निर्गुणत्वात् = गुणों से परे होने से; लिप्यते = लिपटता है
 13.33|Jaise har jagah faila aakaash sookshm hone se lipta nahin, waise hi shareer mein har jagah tiki aatma nahin lipti.
 13.33k|सर्वगतम् = हर जगह फैला; सौक्ष्म्यात् = सूक्ष्म होने से; उपलिप्यते = लिपटता है
-13.34|He Bharat, jaise ek sooraj is poore lok ko roshan karta hai, waise hi kshetri poore kshetra ko roshan karta hai.
+13.34|He Bharat, jaise ek sooraj is poore lok ko roshan karta hai, waise hi shareer ka swami poore shareer ko roshan karta hai.
 13.34k|प्रकाशयति = रोशन करता है; रविः = सूरज; क्षेत्री = शरीर का स्वामी
 13.35|Jo gyaan ki aankh se kshetra aur kshetragya ka is tarah antar, aur praaniyon ka prakriti se chhootna jaante hain, ve param ko paate hain.
 13.35k|अन्तरम् = अंतर; ज्ञानचक्षुषा = ज्ञान की आँख से; मोक्षम् = छूटना
@@ -1055,13 +1055,13 @@
 14.3k|योनिः = योनि; महद्ब्रह्म = महत ब्रह्म; गर्भम् = गर्भ; दधामि = रखता हूँ
 14.4|He Kaunteya, sab yoniyon mein jo bhi roop paida hote hain, unki badi yoni Brahm hai, aur beej dene wala pita main hoon.
 14.4k|मूर्तयः = रूप; बीजप्रदः = बीज देने वाला; पिता = पिता
-14.5|He mahabaho, sattva, rajas aur tamas, prakriti se paida ye gun avinashi dehdhaari ko shareer mein baandhte hain.
+14.5|He mahabaho, sattva, rajas aur tamas, prakriti se paida ye gun shareer mein rehne wale avinashi jeev ko shareer mein baandhte hain.
 14.5k|सत्त्वम् = सत्त्व; रजः = रजस; तमः = तमस; निबध्नन्ति = बाँधते हैं
 14.6|He nishpaap, inme sattva saaf hone se roshni dene wala aur bina rog ka hai. Woh sukh ke lagaav aur gyaan ke lagaav se baandhta hai.
 14.6k|निर्मलत्वात् = साफ़ होने से; प्रकाशकम् = रोशनी देने वाला; अनामयम् = बिना रोग का
-14.7|He Kaunteya, rajas ko raag bhara jaano, jo pyaas aur lagaav se paida hota hai. Woh dehdhaari ko karm ke lagaav se baandhta hai.
+14.7|He Kaunteya, rajas ko raag bhara jaano, jo pyaas aur lagaav se paida hota hai. Woh jeev ko karm ke lagaav se baandhta hai.
 14.7k|रागात्मकम् = राग भरा; तृष्णा = प्यास, लालच; कर्मसङ्गेन = कर्म के लगाव से
-14.8|He Bharat, tamas ko agyaan se paida aur sab dehdhaariyon ko bhatkane wala jaano. Woh laaparwahi, aalas aur neend se baandhta hai.
+14.8|He Bharat, tamas ko agyaan se paida aur sab jeevon ko bhatkane wala jaano. Woh laaparwahi, aalas aur neend se baandhta hai.
 14.8k|अज्ञानजम् = अज्ञान से पैदा; प्रमाद = लापरवाही; आलस्य = आलस; निद्राभिः = नींद से
 14.9|He Bharat, sattva sukh mein lagata hai, rajas karm mein. Par tamas gyaan ko dhakkar laaparwahi mein lagata hai.
 14.9k|सञ्जयति = लगाता है; आवृत्य = ढककर; प्रमादे = लापरवाही में
@@ -1073,7 +1073,7 @@
 14.12k|लोभः = लालच; प्रवृत्तिः = भाग दौड़; अशमः = बेचैनी; स्पृहा = चाह
 14.13|He Kurunandan, tamas badhne par andhera, kuchh na karna, laaparwahi aur moh paida hote hain.
 14.13k|अप्रकाशः = अँधेरा; अप्रवृत्तिः = कुछ न करना; मोहः = मोह
-14.14|Jab sattva badha ho aur dehdhaari mar jaata hai, tab woh uttam jaanne walon ke shuddh lokon mein jaata hai.
+14.14|Jab sattva badha ho aur jeev mar jaata hai, tab woh uttam jaanne walon ke shuddh lokon mein jaata hai.
 14.14k|प्रवृद्धे = बढ़ने पर; प्रलयम् = मृत्यु; अमलान् = शुद्ध
 14.15|Rajas mein marne wala karm mein lage logon mein paida hota hai. Tamas mein marne wala moodh yoniyon mein paida hota hai.
 14.15k|कर्मसङ्गिषु = कर्म में लगे लोगों में; प्रलीनः = मरा हुआ; मूढयोनिषु = मूढ़ योनियों में
@@ -1085,7 +1085,7 @@
 14.18k|ऊर्ध्वम् = ऊपर; मध्ये = बीच में; जघन्य = सबसे नीचे का; अधः = नीचे
 14.19|Jab dekhne wala gunon ke siva kisi aur ko karta nahin dekhta, aur gunon se pare ko jaanta hai, tab woh mere bhaav ko paata hai.
 14.19k|कर्तारम् = करने वाला; द्रष्टा = देखने वाला; अनुपश्यति = देखता है
-14.20|Shareer se paida in teen gunon ke paar jaakar dehdhaari janm, maut, budhape ke dukhon se chhootkar amrit paata hai.
+14.20|Shareer se paida in teen gunon ke paar jaakar jeev janm, maut, budhape ke dukhon se chhootkar amrit paata hai.
 14.20k|अतीत्य = पार जाकर; देहसमुद्भवान् = शरीर से पैदा; अमृतम् = अमृत
 14.21|Arjun ne kaha: He Prabhu, in teen gunon ke paar gaya insaan kin lakshanon se pehchana jaata hai? Uska aacharan kaisa hota hai, aur woh in teen gunon ke paar kaise jaata hai?
 14.21k|लिङ्गैः = लक्षणों से; अतीतः = पार गया; आचारः = आचरण
@@ -1139,7 +1139,7 @@
 15.18k|अतीतः = परे; प्रथितः = जाना गया; पुरुषोत्तमः = पुरुषोत्तम
 15.19|He Bharat, jo na bhatakne wala mujhe is tarah Purushottam jaanta hai, woh sab jaanne wala poore bhaav se mujhe bhajta hai.
 15.19k|असम्मूढः = न भटका हुआ; सर्ववित् = सब जानने वाला; सर्वभावेन = पूरे भाव से
-15.20|He nishpaap, is tarah maine yeh sabse gupt shastra kaha. He Bharat, ise jaankar insaan buddhimaan aur kritakritya ho jaata hai.
+15.20|He nishpaap, is tarah maine yeh sabse gupt shastra kaha. He Bharat, ise jaankar insaan buddhimaan ho jaata hai aur uske sab kaam poore ho jaate hain.
 15.20k|गुह्यतमम् = सबसे गुप्त; शास्त्रम् = शास्त्र; कृतकृत्यः = जिसका काम पूरा हो गया
 16.1|Shri Bhagwan ne kaha: Nidarta, man ki poori shuddhi, gyaan aur yog mein tikna, daan, indriyon par kaaboo, yagya, swadhyay, tap, seedhapan,
 16.1k|अभयम् = निडरता; सत्त्वसंशुद्धिः = मन की शुद्धि; स्वाध्यायः = ग्रंथ पढ़ना; आर्जवम् = सीधापन
@@ -1191,7 +1191,7 @@
 16.24k|प्रमाणम् = प्रमाण; कार्याकार्य = करने और न करने लायक; विधानोक्तम् = विधि में बताया
 17.1|Arjun ne kaha: He Krishna, jo shastra ki vidhi chhodkar shraddha se pooja karte hain, unki nishtha kaisi hai? Sattva, rajas ya tamas?
 17.1k|उत्सृज्य = छोड़कर; निष्ठा = टिकाव; आहो = या
-17.2|Shri Bhagwan ne kaha: Dehdhaariyon ki svabhaav se paida shraddha teen tarah ki hoti hai, saatvik, raajasi aur taamasi. Use suno.
+17.2|Shri Bhagwan ne kaha: Jeevon ki svabhaav se paida shraddha teen tarah ki hoti hai, saatvik, raajasi aur taamasi. Use suno.
 17.2k|त्रिविधा = तीन तरह की; स्वभावजा = स्वभाव से पैदा; सात्त्विकी = सात्त्विक
 17.3|He Bharat, sabki shraddha unke man ke anusaar hoti hai. Yeh insaan shraddha se bana hai. Jiski jaisi shraddha hai, woh waisa hi hai.
 17.3k|सत्त्वानुरूपा = मन के अनुसार; श्रद्धामयः = श्रद्धा से बना; यच्छ्रद्धः = जैसी श्रद्धा वाला
