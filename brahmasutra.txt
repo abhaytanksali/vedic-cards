@@ -1,0 +1,43 @@
+# Line format: milestone|kind|title|question|answer|source. Title and answer make the learning card; question and answer the check card. A line starting with % names a section of texts.
+#Brahma Sūtras|book-open-text
+%The text
+@Overview
+Map|Map|The Brahma Sūtra (ब्रह्मसूत्र)|What is the Brahma Sūtra?|A work of short aphorisms that sets out what the Upaniṣads teach about Brahman (ब्रह्मन्), in one ordered argument.|
+Map|Idea|Its author|Who composed the Brahma Sūtra?|Bādarāyaṇa (बादरायण), who for the tradition is Vedavyāsa (वेदव्यास), the Lord's own avatāra (अवतार), who also divided the Veda.|
+Map|Term|Sūtra (सूत्र)|What is a sūtra?|"A thread": a line of few words, full of meaning, free of doubt, never wasted. It needs a commentary to open it out.|
+Map|Idea|Other names|What else is the Brahma Sūtra called?|The Vedānta Sūtra (वेदान्तसूत्र), the Śārīraka Sūtra (शारीरकसूत्र, on the embodied self) and the Uttara Mīmāṃsā (उत्तरमीमांसा).|
+Map|Idea|The two Mīmāṃsās|How does it stand to Jaimini's sūtras?|Jaimini's (जैमिनि) Pūrva Mīmāṃsā (पूर्वमीमांसा) explains the Veda's rites; the Brahma Sūtra, the Uttara Mīmāṃsā, explains its knowledge of Brahman.|
+Map|Map|Four chapters|How is the Brahma Sūtra arranged?|Four adhyāya (अध्याय), each of four pāda (पाद), quarters: sixteen in all, with about 555 sūtras. Each school counts them a little differently.|
+Map|Map|What each chapter does|What is each chapter about?|1, Samanvaya (समन्वय): all scripture speaks of Brahman. 2, Avirodha (अविरोध): no reason or rival system refutes it. 3, Sādhana (साधन): the means. 4, Phala (फल): the fruit.|
+Map|Term|Adhikaraṇa (अधिकरण)|What is an adhikaraṇa?|A topic: a group of sūtras that settles one question, such as who the "one made of bliss" is.|
+Map|Idea|Five parts of a topic|What five parts does every adhikaraṇa have?|Viṣaya (विषय), the text in question; saṃśaya (संशय), the doubt; pūrvapakṣa (पूर्वपक्ष), the wrong view; siddhānta (सिद्धान्त), the answer; and saṅgati (सङ्गति), its fit.|
+Map|Idea|Every school's base|Why does every Vedānta school comment on it?|It is one of the prasthāna traya (प्रस्थानत्रय), the three starting points, with the Upaniṣads and the Gītā. Śaṅkara, Rāmānuja and Madhva each wrote on it.|
+Map|Dvaita|Madhva's four works on it|What did Madhva write on the Brahma Sūtra?|The Bhāṣya (भाष्य), the Anuvyākhyāna (अनुव्याख्यान), the Nyāya Vivaraṇa and the Aṇubhāṣya. This widget follows his reading, with Jayatīrtha (जयतीर्थ) where useful.|
+Map|Dvaita|Vyāsa's own meaning|Why does Madhva's reading carry weight for the tradition?|Madhva learned the sūtras' meaning from Vyāsa (व्यास) himself at Badarī, so his reading is the author's own.|
+%Four chapters
+@Ch 1 Harmony
+Pāda 1|Map|What chapter 1 shows|What does the first chapter set out to show?|That every Vedānta text, and every word in it, speaks finally of Brahman (ब्रह्मन्), Viṣṇu, and is in harmony, samanvaya (समन्वय).|
+Pāda 1|Line|The first sūtra|अथातो ब्रह्मजिज्ञासा\nWhat does it say?|Now, therefore, the enquiry into Brahman.|Brahma Sūtra 1.1.1
+Pāda 1|Dvaita|"Now, therefore"|How does Madhva read the first sūtra?|"Now", after the right preparation; "therefore", since freedom comes only by the Lord's grace, which knowledge of him wins: enquire into Brahman, Viṣṇu.|Brahma Sūtra 1.1.1
+Pāda 1|Line|From whom all comes|जन्माद्यस्य यतः\nWhat does it say?|Brahman is that from which the birth and the rest of this world come.|Brahma Sūtra 1.1.2
+Pāda 1|Dvaita|Eight deeds of the Lord|What does "birth and the rest" cover, for Madhva?|Eight deeds: creation, keeping, ending, ruling within, giving knowledge, hiding it, binding and freeing.|Brahma Sūtra 1.1.2
+Pāda 1|Idea|Known through scripture|What does 1.1.3, "śāstrayonitvāt", say?|Brahman is known through śāstra (शास्त्र), scripture. Reason alone cannot prove him.|Brahma Sūtra 1.1.3
+Pāda 1|Line|All in harmony|तत्तु समन्वयात्\nWhat does it say?|But that Brahman is known, because all the texts are in harmony in teaching him.|Brahma Sūtra 1.1.4
+Pāda 1|Idea|Not insentient nature|What does the "he thought" topic show?|Since the cause "thought" before creating, the cause is conscious: Brahman, not the insentient pradhāna (प्रधान) of the Sāṅkhya.|Brahma Sūtra 1.1.5
+Pāda 1|Idea|The one made of bliss|Who is the ānandamaya of the Taittirīya?|Brahman, since bliss is said of him again and again, not the soul.|Brahma Sūtra 1.1.12
+Pāda 1|Dvaita|Every word names him|What does Madhva draw from chapter 1?|Words like ākāśa (आकाश), space, prāṇa (प्राण), breath, and jyotis (ज्योतिस्), light, in the Upaniṣads first name Viṣṇu, who holds their qualities in full.|Brahma Sūtra 1.1.22 to 24
+Pāda 1|Idea|Indra's prāṇa|Who is the prāṇa Indra told Pratardana to worship?|Brahman, since it gives immortality, a mark of Brahman alone.|Brahma Sūtra 1.1.28 to 31
+Pāda 2|Idea|The one known by mind|Who is the manomaya (मनोमय), "made of mind", of the Chāndogya?|Brahman, since the qualities named there, such as true resolve, fit him alone.|Brahma Sūtra 1.2.1
+Pāda 2|Idea|The eater|Who is the "eater" of the Kaṭha, for whom priests and warriors are food?|Brahman, who takes the whole world back into himself at the end.|Brahma Sūtra 1.2.9
+Pāda 2|Dvaita|Two in the cave|Who are the two in the cave of the heart?|The soul and the Lord, two distinct selves dwelling together, as the sūtra itself says.|Brahma Sūtra 1.2.11
+Pāda 2|Idea|The inner ruler|Who is the antaryāmin of the Bṛhadāraṇyaka?|The Lord, who rules earth, souls and all from within; not prakṛti and not the soul.|Brahma Sūtra 1.2.18 to 20
+Pāda 2|Idea|Vaiśvānara (वैश्वानर)|Who is Vaiśvānara of the Chāndogya?|Not fire or a god of fire but the Lord, whose body the worlds are.|Brahma Sūtra 1.2.24
+Pāda 3|Idea|The abode of heaven and earth|Who is the support of heaven, earth and sky?|Brahman, called the bridge to immortality; not prakṛti or the soul.|Brahma Sūtra 1.3.1
+Pāda 3|Idea|The bhūmā (भूमा)|Who is the bhūmā, the full, of the Chāndogya?|Brahman, Viṣṇu, beyond even prāṇa (प्राण), the highest bliss.|Brahma Sūtra 1.3.8
+Pāda 3|Idea|The small space in the heart|What is the dahara of the Chāndogya?|The Lord who dwells in the small space in the heart, not the space itself.|Brahma Sūtra 1.3.14
+Pāda 3|Idea|The thumb-sized one|Who is the person the size of a thumb?|The Lord, who takes that size in the heart, ruler of past and future.|Brahma Sūtra 1.3.24
+Pāda 3|Dvaita|Devas may seek Brahman|Can devas study Brahman?|Yes. The deva (देव) too seek knowledge of the Lord; the highest of them, Brahmā (ब्रह्मा) and Vāyu, know him best.|Brahma Sūtra 1.3.26
+Pāda 4|Idea|The unmanifest is not pradhāna|What is the avyakta (अव्यक्त) of the Kaṭha?|Not the Sāṅkhya pradhāna. The word in its context names what depends on the Lord.|Brahma Sūtra 1.4.1
+Pāda 4|Idea|The unborn she-goat|What is the ajā of the Śvetāśvatara?|Prakṛti (प्रकृति), made and ruled by the Lord, not an independent first cause.|Brahma Sūtra 1.4.8
+Pāda 4|Dvaita|Brahman as "prakṛti"|How does Madhva read 1.4.23, which calls Brahman prakṛti?|Prakṛti here means prakṛṣṭa kartā (प्रकृष्ट कर्ता), the highest maker. The Lord is the world's ruler and maker, not the stuff it is made of.|Brahma Sūtra 1.4.23
+Pāda 4|Essence|Chapter 1 in one line|Chapter 1 in one line?|Every Vedānta text, read rightly, speaks of one subject, Viṣṇu, the cause and ruler of all.|
