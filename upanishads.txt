@@ -192,7 +192,7 @@ Madhva|Dvaita|Who speaks as prāṇa?|Who is the prāṇa Indra tells Pratardana
 Story|Walkthrough|Bālāki and Ajātaśatru|What happens in chapter 4?|The learned Bālāki (बालाकि) offers to teach King Ajātaśatru (अजातशत्रु) Brahman, but fails. The king then teaches him who truly is the maker of all.|Kauṣītakī 4
 Essence|Essence|The Kauṣītakī in one line|The Kauṣītakī in one line?|The Lord within is the life of all; the soul that knows him goes by the path of light to him.|
 @Maitrī
-Map|Map|The Maitrī|What is the Maitrī Upaniṣad?|An Upaniṣad of the Kṛṣṇa Yajurveda (कृष्णयजुर्वेद), also called Maitrāyaṇīya (मैत्रायणीय), in seven chapters.|
+Map|Map|The Maitrī|What is the Maitrī Upaniṣad?|An Upaniṣad of the Kṛṣṇa Yajurveda (कृष्णयजुर्वेद), also called Maitrāyaṇīya (मैत्रायणीय), in seven chapters. The Muktikā lists it under the Sāmaveda.|
 Story|Walkthrough|A king in the forest|How does the Maitrī begin?|King Bṛhadratha (बृहद्रथ) gives his kingdom to his son and goes to the forest. After long tapas (तपस्) he asks the sage Śākāyanya (शाकायन्य) to teach him.|Maitrī 1.1 to 2
 Teaching|Idea|The body cannot satisfy|What does the king say about the body?|What joy is there in a body of bone, flesh and waste, struck by desire, anger, greed, age and death?|Maitrī 1.3
 Teaching|Idea|Two selves|What two selves does the Maitrī name?|The bhūtātmā (भूतात्मा), the self caught in the body and its acts, and the pure one within, untouched by them.|Maitrī 3.2
@@ -204,20 +204,130 @@ Essence|Essence|The Maitrī in one line|The Maitrī in one line?|Turn from the b
 Map|Map|The Muktikā list|Where does the count of 108 come from?|From the Muktikā Upaniṣad (मुक्तिकोपनिषद्), where Rāma (राम) teaches Hanumān (हनुमान्) the names of 108 Upaniṣads.|Muktikā 1.30 to 39
 Map|Map|108 by Veda|How are the 108 spread over the Vedas?|Ṛgveda 10, Śukla Yajurveda 19, Kṛṣṇa Yajurveda 32, Sāmaveda 16 and Atharvaveda 31.|Muktikā
 Map|Idea|Old and later|Are all 108 equally old?|No. The ten Madhva explained and the three before this are the oldest. Most of the rest are short and later, each on one theme.|
-Map|Map|Seven groups|How are the rest usually grouped?|Sāmānya Vedānta (सामान्यवेदान्त, general teaching), Saṃnyāsa (संन्यास, renunciation), Yoga (योग), and those for Viṣṇu, Śiva and Devī (देवी).|
-General|Idea|Sāmānya Vedānta (सामान्यवेदान्त)|What do the general Vedānta Upaniṣads teach?|The self, Brahman and liberation in short form, often as a question and answer. The Muktikā itself is one of them.|
-General|Idea|Vajrasūcī (वज्रसूची)|What does the Vajrasūcī ask?|Who is a true brāhmaṇa (ब्राह्मण)? Not by birth, body, learning or rites alone, it says, but by knowing Brahman and living by it.|Vajrasūcī
-Renunciation|Idea|Saṃnyāsa (संन्यास) Upaniṣads|What do the renunciation Upaniṣads teach?|When and how to take saṃnyāsa, the life of the renouncer: his staff, begging, silence and steady thought on the Lord.|
-Renunciation|Idea|The Jābāla|What is the Jābāla Upaniṣad known for?|For saying a person may renounce from any stage of life, the day detachment arises.|Jābāla 4
-Yoga|Idea|Yoga (योग) Upaniṣads|What do the yoga Upaniṣads teach?|Breath control, Om (ॐ), inner sound (nāda, नाद) and meditation, as means to steady the mind on the Lord.|
-Yoga|Idea|Examples of yoga Upaniṣads|Name some yoga Upaniṣads.|Haṃsa (हंस), Nādabindu (नादबिन्दु), Dhyānabindu (ध्यानबिन्दु), Amṛtabindu (अमृतबिन्दु), Yogatattva (योगतत्त्व) and Śāṇḍilya (शाण्डिल्य).|
-Deities|Idea|Vaiṣṇava (वैष्णव) Upaniṣads|Which Upaniṣads are for Viṣṇu?|Nārāyaṇa (नारायण), Nṛsiṃha Tāpanīya (नृसिंहतापनीय), Rāma Tāpanīya (रामतापनीय), Tārasāra (तारसार) and Kali Santaraṇa (कलिसन्तरण), among others.|
-Deities|Line|Nārāyaṇa is supreme|नारायणः परं ब्रह्म\nWhat does it say?|Nārāyaṇa is the highest Brahman, the highest truth, the highest light. The tradition holds this line dear.|Mahānārāyaṇa
-Deities|Idea|Kali Santaraṇa (कलिसन्तरण)|What does the Kali Santaraṇa teach?|That in the age of Kali the Lord's name is the way across, and it gives the mantra of sixteen names, Hare Rāma Hare Kṛṣṇa.|Kali Santaraṇa
-Deities|Idea|Śaiva (शैव) and Śākta (शाक्त) Upaniṣads|Which Upaniṣads are for Śiva and Devī?|Śaiva: Kaivalya (कैवल्य), Atharvaśiras, Rudrahṛdaya and others. Śākta: Tripurā (त्रिपुरा), Sītā (सीता), Devī and others.|
+Map|Map|Six groups|How are the rest usually grouped?|Besides the principal ones, six groups: Sāmānya Vedānta (सामान्यवेदान्त, general teaching), Saṃnyāsa (संन्यास, renunciation), Yoga (योग), and those for Viṣṇu, Śiva and Devī (देवी). The next six stations follow them.|
 Madhva|Dvaita|How Madhva treats them|How does Madhva treat the later Upaniṣads?|Every true śruti (श्रुति) is apauruṣeya (अपौरुषेय) and speaks of Viṣṇu (विष्णु). Names of other gods in them point, by their deeper meaning, to him as the inner Lord.|
 Madhva|Dvaita|Why the ten come first|Why did Madhva explain only the ten?|They are the principal Upaniṣads that the Brahma Sūtra (ब्रह्मसूत्र) draws on. With the ten rightly read, the rest fall into place.|
 Essence|Essence|The 108 in one line|The 108 in one line?|Many Upaniṣads, many themes, one subject: the Lord, known through the oldest ten and honoured in all.|
+@General
+About|Map|Sāmānya Vedānta (सामान्यवेदान्त)|What are the general Vedānta Upaniṣads?|About two dozen short Upaniṣads on the self, Brahman and liberation, often as questions and answers between a teacher and a student.|
+Ātmabodha|Map|Ātmabodha (आत्मबोध)|What is the Ātmabodha Upaniṣad?|A short Ṛgveda (ऋग्वेद) Upaniṣad that opens with praise of Nārāyaṇa (नारायण) and the mantra Om namo Nārāyaṇāya, then tells of the one who knows the self.|
+Mudgala|Map|Mudgala (मुद्गल)|What does the Mudgala Upaniṣad explain?|The Puruṣa Sūkta (पुरुषसूक्त) of the Ṛgveda, verse by verse, as the hymn of Viṣṇu (विष्णु), the cosmic Puruṣa.|
+Mudgala|Dvaita|Dear to the tradition|Why is the Mudgala dear to Vaiṣṇavas?|It reads the Puruṣa Sūkta as Śruti (श्रुति) itself explaining that the Puruṣa of the hymn is Viṣṇu.|
+Mahā|Map|Mahā Upaniṣad (महोपनिषद्)|What is the Mahā Upaniṣad?|A long Sāmaveda (सामवेद) Upaniṣad. Much of it is the sage Ṛbhu (ऋभु) teaching his student Nidāgha (निदाघ).|
+Mahā|Line|Nārāyaṇa alone|एको ह वै नारायण आसीन्न ब्रह्मा नेशानः\nWhat does it say?|In the beginning Nārāyaṇa (नारायण) alone was; there was no Brahmā (ब्रह्मा) and no Īśāna (ईशान).|Mahā 1.1
+Mahā|Line|The world is one family|वसुधैव कुटुम्बकम्\nWhat does it say?|To the large-hearted, the whole earth is one family. "This is mine, that is his" is the thought of small minds.|Mahā 6.71 to 72
+Vajrasūcī|Idea|Vajrasūcī (वज्रसूची)|Who is a true brāhmaṇa, says the Vajrasūcī?|Not one made so by birth, body, learning or rites alone, but one who knows Brahman (ब्रह्मन्) and lives by it.|
+Sāvitrī|Map|Sāvitrī (सावित्री)|What does the Sāvitrī Upaniṣad teach?|Savitṛ (सवितृ), the sun god, and Sāvitrī as pairs found in all things, and the Gāyatrī (गायत्री) as their mantra.|
+Akṣi|Map|Akṣi (अक्षि)|What is the Akṣi Upaniṣad?|Sūrya (सूर्य) teaches the sage Sāṅkṛti (साङ्कृति) a prayer for the eyes, then the seven stages of knowledge.|
+Ekākṣara|Map|Ekākṣara (एकाक्षर)|What is the Ekākṣara Upaniṣad?|A short hymn to the Lord as Om (ॐ), the one imperishable syllable (eka akṣara) that holds all.|
+Garbha|Map|Garbha (गर्भ)|What does the Garbha Upaniṣad describe?|How the body forms in the womb month by month, and the soul's resolve there to seek the Lord and be free of birth.|
+Prāṇāgnihotra|Idea|Prāṇāgnihotra (प्राणाग्निहोत्र)|What is the Prāṇāgnihotra?|Eating as an offering: food placed in the fire of prāṇa (प्राण) within, with mantras, is an agnihotra (अग्निहोत्र) done in the body.|
+Śārīraka|Map|Śārīraka (शारीरक)|What is the Śārīraka Upaniṣad about?|The body: its elements, senses, inner organs and guṇa (गुण), listed so one learns the self is not the body.|
+Śukarahasya|Story|Śukarahasya (शुकरहस्य)|What is the Śukarahasya?|Vyāsa (व्यास) asks Śiva (शिव) to teach his son Śuka (शुक) the secret of the four mahāvākya (महावाक्य).|
+Skanda|Map|Skanda (स्कन्द)|What is the Skanda Upaniṣad?|A short text in which Skanda (स्कन्द) teaches that the Lord dwells in the body as in a temple.|
+Sarvasāra|Map|Sarvasāra (सर्वसार)|What is the Sarvasāra Upaniṣad?|A glossary in question and answer: what bondage is, what freedom is, what the kośa (कोश) and the states of the soul are.|
+Adhyātma|Map|Adhyātma (अध्यात्म)|What is the Adhyātma Upaniṣad?|A teaching on the inner self, said to have been taught by Apāntaratamas (अपान्तरतमस्) to Brahmā (ब्रह्मा).|
+Nirālamba|Map|Nirālamba (निरालम्ब)|What is the Nirālamba Upaniṣad?|A list of questions and short answers: what is Brahman, Īśvara (ईश्वर), the soul, bondage, freedom, the guru, the disciple.|
+Paiṅgala|Story|Paiṅgala (पैङ्गल)|What is the Paiṅgala Upaniṣad?|Yājñavalkya (याज्ञवल्क्य) teaches his student Paiṅgala how the world comes forth, how the soul is bound, and how it is freed.|
+Mantrika|Map|Mantrika (मन्त्रिक)|What does the Mantrika Upaniṣad describe?|The self in the body as a swan (haṃsa, हंस) and the play of prakṛti (प्रकृति), in the terms of Sāṅkhya (साङ्ख्य).|
+Muktikā|Story|Muktikā (मुक्तिका)|What does the Muktikā teach besides the list?|Rāma (राम) tells Hanumān (हनुमान्) that his devotee is freed by the Lord's grace, and that study of the Upaniṣads leads there.|
+Subāla|Map|Subāla (सुबाल)|What is the Subāla Upaniṣad?|Brahmā (ब्रह्मा) teaches the sage Subāla how the world comes from the Lord and returns to him.|
+Subāla|Line|The one inner Lord|एष सर्वभूतान्तरात्मा अपहतपाप्मा दिव्यो देव एको नारायणः\nWhat does it say?|He is the inner self of all beings, free of all sin, the divine God, the one Nārāyaṇa (नारायण).|Subāla 7
+Ātmā|Map|Ātmā (आत्मा)|What does the Ātmā Upaniṣad teach?|Aṅgiras (अङ्गिरस्) names three selves: the outer self, the body; the inner self, the soul; and the supreme self, the Lord.|
+Sūrya|Map|Sūrya (सूर्य)|What is the Sūrya Upaniṣad?|An Atharvaveda (अथर्ववेद) hymn to Sūrya (सूर्य), the sun, as the source of all beings and the eye of the world.|
+Mahāvākya|Map|Mahāvākya (महावाक्य)|What is the Mahāvākya Upaniṣad?|Brahmā teaches the devas to see the Lord as light beyond darkness, "the one in the sun".|
+@Renunciation
+About|Map|Saṃnyāsa (संन्यास) Upaniṣads|What do the renunciation Upaniṣads teach?|When and how to take saṃnyāsa, the renouncer's life: his staff, food by begging, silence and steady thought on the Lord.|
+About|Idea|Four kinds of renouncer|What four kinds of renouncer are named?|Kuṭīcaka (कुटीचक), who stays in a hut; bahūdaka (बहूदक), who wanders; haṃsa (हंस); and paramahaṃsa (परमहंस), the highest.|Bhikṣuka
+Jābāla|Idea|Jābāla (जाबाल)|What is the Jābāla Upaniṣad known for?|For saying one may renounce from any stage of life, the very day detachment arises.|Jābāla 4
+Nirvāṇa|Map|Nirvāṇa (निर्वाण)|What is the Nirvāṇa Upaniṣad?|A Ṛgveda (ऋग्वेद) text of short sayings on the paramahaṃsa (परमहंस): his vow, his freedom and his peace.|
+Āruṇeya|Story|Āruṇeya (आरुणेय)|What does the Āruṇeya teach?|Āruṇi (आरुणि) asks Prajāpati (प्रजापति) how to give up all rites. He is told to renounce, keep only what is needed, and chant the Upaniṣads.|
+Kuṇḍikā|Map|Kuṇḍikā (कुण्डिका)|What is the Kuṇḍikā about?|The renouncer's life in old age: his water pot (kuṇḍikā), his few things, and meditation on the Lord.|
+Maitreya|Map|Maitreya (मैत्रेय)|What does the Maitreya Upaniṣad teach?|That the body is a temple and the soul within is its god. True renunciation is inner, not only outer.|
+Saṃnyāsa|Map|Saṃnyāsa Upaniṣad (संन्यासोपनिषद्)|What is the Saṃnyāsa Upaniṣad?|The rite of taking saṃnyāsa (संन्यास), and the kinds of renouncers and their rules.|
+Turīyātīta|Map|Turīyātīta (तुरीयातीत)|What is the Turīyātīta?|Nārāyaṇa (नारायण) teaches Brahmā (ब्रह्मा) about the avadhūta (अवधूत), the renouncer beyond all forms.|
+Paramahaṃsa|Story|Paramahaṃsa (परमहंस)|What is the Paramahaṃsa Upaniṣad?|Nārada (नारद) asks Brahmā (ब्रह्मा) about the path of the paramahaṃsa, who has given up everything but the Lord.|
+Bhikṣuka|Map|Bhikṣuka (भिक्षुक)|What is the Bhikṣuka Upaniṣad?|A short text that names the four kinds of renouncers and how each lives.|
+Yājñavalkya|Story|Yājñavalkya (याज्ञवल्क्य)|What is the Yājñavalkya Upaniṣad?|King Janaka (जनक) asks Yājñavalkya about renunciation, and he explains when and how to take it.|
+Śāṭyāyanī|Map|Śāṭyāyanī (शाट्यायनी)|What is the Śāṭyāyanī Upaniṣad?|A Vaiṣṇava (वैष्णव) text on renunciation: the renouncer as Viṣṇu's (विष्णु) servant, devoted to him.|
+Avadhūta|Story|Avadhūta (अवधूत)|What is the Avadhūta Upaniṣad?|Dattātreya (दत्तात्रेय) describes the avadhūta, who has shaken off all ties and lives free.|
+Kaṭharudra|Map|Kaṭharudra (कठरुद्र)|What is the Kaṭharudra Upaniṣad?|The rite of renunciation, and the renouncer's inner life, taught to the devas.|
+Brahma|Map|Brahma Upaniṣad (ब्रह्मोपनिषद्)|What is the Brahma Upaniṣad?|Śaunaka (शौनक) asks Pippalāda (पिप्पलाद) about the self; it gives the inner meaning of the sacred thread and the tuft.|
+Nārada-parivrājaka|Map|Nārada-parivrājaka (नारदपरिव्राजक)|What is the Nārada-parivrājaka?|A long text in which Nārada (नारद) teaches the sages the whole life of the wandering renouncer.|
+Parabrahma|Map|Parabrahma (परब्रह्म)|What is the Parabrahma Upaniṣad?|Pippalāda (पिप्पलाद) teaches Śaunaka the inner sacred thread and tuft: knowledge, worn by the renouncer.|
+Paramahaṃsa-parivrājaka|Map|Paramahaṃsa-parivrājaka (परमहंसपरिव्राजक)|What is the Paramahaṃsa-parivrājaka?|Nārāyaṇa (नारायण) teaches Brahmā (ब्रह्मा) the way of the wandering paramahaṃsa.|
+@Yoga
+About|Map|Yoga (योग) Upaniṣads|What do the yoga Upaniṣads teach?|Breath control, Om (ॐ), inner sound (nāda, नाद) and meditation, as ways to hold the mind steady on the Lord.|
+Yogatattva|Map|Yogatattva (योगतत्त्व)|What is the Yogatattva Upaniṣad?|Viṣṇu (विष्णु) teaches Brahmā (ब्रह्मा) yoga. It names four kinds: mantra, laya, haṭha and rāja (राज) yoga.|
+Nādabindu|Map|Nādabindu (नादबिन्दु)|What does the Nādabindu teach?|Om (ॐ) pictured as a bird, a, u and m its parts, and meditation on inner sound.|
+Yogacūḍāmaṇi|Map|Yogacūḍāmaṇi (योगचूडामणि)|What is the Yogacūḍāmaṇi?|"The crest jewel of yoga": the cakra (चक्र), the nāḍī (नाडी), prāṇāyāma (प्राणायाम) and Om.|
+Darśana|Story|Darśana (दर्शन)|What is the Jābāla Darśana Upaniṣad?|Dattātreya (दत्तात्रेय) teaches the sage Sāṅkṛti (साङ्कृति) the eight limbs of yoga, one by one.|
+Amṛtanāda|Map|Amṛtanāda (अमृतनाद)|What is the Amṛtanāda Upaniṣad?|A short yoga text: Om (ॐ) as the chariot to the Lord, and a six-limbed yoga.|
+Amṛtabindu|Map|Amṛtabindu (अमृतबिन्दु)|What does the Amṛtabindu teach?|The mind is pure or impure by its wishes; the mind alone binds and frees. Hold it still and turned to the Lord.|Amṛtabindu 1 to 2
+Kṣurikā|Idea|Kṣurikā (क्षुरिका)|What is the Kṣurikā Upaniṣad?|"The knife": yoga as a blade that cuts the knots that bind the soul.|
+Tejobindu|Map|Tejobindu (तेजोबिन्दु)|What does the Tejobindu teach?|Meditation on the point of light (tejas, तेजस्) in the heart, hard to reach, held by steady practice.|
+Dhyānabindu|Map|Dhyānabindu (ध्यानबिन्दु)|What does the Dhyānabindu teach?|Meditation on Om (ॐ) and on the Lord in the lotus of the heart, with prāṇāyāma (प्राणायाम).|
+Brahmavidyā|Map|Brahmavidyā (ब्रह्मविद्या)|What is the Brahmavidyā Upaniṣad?|Om (ॐ) and the haṃsa (हंस) mantra as the way to know Brahman.|
+Yogakuṇḍalī|Map|Yogakuṇḍalī (योगकुण्डली)|What is the Yogakuṇḍalī Upaniṣad?|Kuṇḍalinī (कुण्डलिनी), the power coiled at the base of the spine, and how breath and practice awaken it.|
+Yogaśikhā|Map|Yogaśikhā (योगशिखा)|What is the Yogaśikhā Upaniṣad?|Brahmā (ब्रह्मा) asks Śiva about yoga: the nāḍī (नाडी), breath and inner sound.|
+Varāha|Story|Varāha (वराह)|What is the Varāha Upaniṣad?|The sage Ṛbhu (ऋभु) does tapas; Viṣṇu (विष्णु) as Varāha (वराह) appears and teaches him the tattva (तत्त्व) and yoga.|
+Advayatāraka|Line|What "guru" means|गुशब्दस्त्वन्धकारः स्यात् रुशब्दस्तन्निरोधकः\nWhat does it say?|"Gu" means darkness, "ru" what removes it. So the guru (गुरु) is the one who removes darkness.|Advayatāraka 16
+Triśikhi|Map|Triśikhi (त्रिशिखि)|What is the Triśikhi Brāhmaṇa Upaniṣad?|A brāhmaṇa with three tufts asks Sūrya (सूर्य); he is taught the body, the self and the eight limbs of yoga.|
+Maṇḍala|Map|Maṇḍala Brāhmaṇa (मण्डलब्राह्मण)|What is the Maṇḍala Brāhmaṇa?|Sūrya (सूर्य) teaches Yājñavalkya the inner lights seen in meditation and the yoga that leads beyond them.|
+Haṃsa|Map|Haṃsa (हंस)|What does the Haṃsa Upaniṣad teach?|The haṃsa mantra said with each breath, and ten inner sounds heard in deep meditation.|
+Pāśupata|Map|Pāśupata Brahma (पाशुपतब्रह्म)|What is the Pāśupata Brahma Upaniṣad?|Teaching on the inner yajña (यज्ञ) and the haṃsa (हंस), where the Lord is the one honoured within.|
+Śāṇḍilya|Story|Śāṇḍilya (शाण्डिल्य)|What is the Śāṇḍilya Upaniṣad?|The sage Śāṇḍilya (शाण्डिल्य) asks Atharvan (अथर्वन्) and is taught the eight limbs of yoga, with ten yama and ten niyama.|
+@Viṣṇu
+About|Map|Vaiṣṇava (वैष्णव) Upaniṣads|What do the Vaiṣṇava Upaniṣads teach?|Viṣṇu (विष्णु), as Nārāyaṇa, Rāma, Kṛṣṇa, Nṛsiṃha and his other forms, is the supreme Brahman. Each gives his mantra and its meaning.|
+Nārāyaṇa|Map|Nārāyaṇa (नारायण)|What does the Nārāyaṇa Upaniṣad teach?|All beings come from Nārāyaṇa and return to him. It gives the eight-syllable mantra, Om namo Nārāyaṇāya.|
+Nārāyaṇa|Line|Nārāyaṇa is supreme|नारायणः परं ब्रह्म\nWhat does it say?|Nārāyaṇa (नारायण) is the highest Brahman, the highest truth, the highest light.|Mahānārāyaṇa
+Avyakta|Map|Avyakta (अव्यक्त)|What is the Avyakta Upaniṣad?|How the world came from the unmanifest (avyakta), and the praise and mantra of Nṛsiṃha (नृसिंह).|
+Vāsudeva|Story|Vāsudeva (वासुदेव)|What does the Vāsudeva Upaniṣad teach?|Vāsudeva (वासुदेव) teaches Nārada (नारद) the use of gopīcandana (गोपीचन्दन) to mark the ūrdhva puṇḍra (ऊर्ध्वपुण्ड्र), the upright mark of Viṣṇu.|
+Vāsudeva|Dvaita|The marks Mādhvas wear|Why does the Vāsudeva matter to Mādhvas?|It is Śruti (श्रुति) for the gopīcandana marks a Mādhva wears daily, the sign that the body belongs to Viṣṇu (विष्णु).|
+Kali Santaraṇa|Idea|Kali Santaraṇa (कलिसन्तरण)|What does the Kali Santaraṇa teach?|In the age of Kali the Lord's name carries one across. It gives the mantra of sixteen names, Hare Rāma Hare Kṛṣṇa.|
+Tārasāra|Map|Tārasāra (तारसार)|What does the Tārasāra teach?|The tāraka (तारक) mantra that carries one across, and the meaning of each letter of Om namo Nārāyaṇāya.|
+Kṛṣṇa|Story|Kṛṣṇa (कृष्ण)|What does the Kṛṣṇa Upaniṣad tell?|When the Lord came as Kṛṣṇa (कृष्ण), the devas and sages were born as the gopa (गोप) and gopī (गोपी) of Vraja to serve him.|
+Garuḍa|Map|Garuḍa (गरुड)|What is the Garuḍa Upaniṣad?|A mantra to Garuḍa (गरुड), Viṣṇu's carrier, said against snake poison.|
+Gopālatāpanī|Story|Gopālatāpanī (गोपालतापनी)|What does the Gopālatāpanī teach?|Brahmā (ब्रह्मा) tells the sages that Kṛṣṇa (कृष्ण) as Gopāla (गोपाल) is the supreme God, and gives his mantra of eighteen syllables.|
+Tripādvibhūti|Map|Tripādvibhūti Mahānārāyaṇa (त्रिपाद्विभूतिमहानारायण)|What does this Upaniṣad describe?|Nārāyaṇa (नारायण) shows Brahmā his "three quarters", the eternal world beyond this one, as the Puruṣa Sūkta says.|
+Tripādvibhūti|Dvaita|The eternal world|Why do Vaiṣṇavas prize the Tripādvibhūti?|It describes Vaikuṇṭha (वैकुण्ठ), the Lord's own world beyond saṃsāra (संसार), where the freed serve him.|
+Dattātreya|Map|Dattātreya (दत्तात्रेय)|What is the Dattātreya Upaniṣad?|The mantras of Dattātreya (दत्तात्रेय), a form of Viṣṇu, and their power to free.|
+Nṛsiṃhatāpanī|Map|Nṛsiṃhatāpanī (नृसिंहतापनी)|What is the Nṛsiṃhatāpanī?|An Upaniṣad in two parts on the mantra of Nṛsiṃha (नृसिंह), the man-lion form of Viṣṇu, and its meaning.|
+Rāmatāpanī|Map|Rāmatāpanī (रामतापनी)|What does the Rāmatāpanī teach?|Rāma (राम) is the supreme Brahman. It gives his mantra and the meaning of his name.|
+Rāmarahasya|Story|Rāmarahasya (रामरहस्य)|What is the Rāmarahasya?|Hanumān (हनुमान्) teaches the sages the mantras of Rāma (राम) and how to worship him.|
+Hayagrīva|Map|Hayagrīva (हयग्रीव)|What is the Hayagrīva Upaniṣad?|The mantras of Hayagrīva (हयग्रीव), the horse-headed form of Viṣṇu who restored the Veda, giver of learning.|
+Hayagrīva|Dvaita|Hayagrīva in the tradition|Why is Hayagrīva close to the Mādhva tradition?|He is worshipped as the giver of knowledge. Vādirāja (वादिराज) of the Sode maṭha was a great devotee of Hayagrīva.|
+Sītā|Story|Sītā (सीता)|What does the Sītā Upaniṣad teach?|Sītā (सीता) is the Lord's own power, the source of the world, inseparable from Rāma (राम).|
+Sītā|Dvaita|Sītā is Lakṣmī|Who is Sītā, for the tradition?|Lakṣmī (लक्ष्मी), the eternal consort of Viṣṇu (विष्णु), highest after him and wholly dependent on him.|
+@Śiva
+About|Map|Śaiva (शैव) Upaniṣads|What do the Śaiva Upaniṣads teach?|Śiva (शिव) or Rudra as the highest, and the marks of his worship: holy ash, the rudrākṣa (रुद्राक्ष) and his mantras.|
+About|Dvaita|How the tradition reads them|How does Madhva read Śaiva Upaniṣads?|Rudra (रुद्र) is a great deva, first among devotees of Viṣṇu. Where these texts call Rudra supreme, the names point to Viṣṇu within him.|
+Kaivalya|Story|Kaivalya (कैवल्य)|What does the Kaivalya Upaniṣad teach?|Āśvalāyana (आश्वलायन) asks Brahmā (ब्रह्मा) for the highest knowledge. He is told: know it by faith, devotion and meditation.|
+Kaivalya|Line|Not by rites or wealth|न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः\nWhat does it say?|Not by rites, not by children, not by wealth; by giving up alone have some reached the deathless.|Kaivalya 3
+Akṣamālikā|Map|Akṣamālikā (अक्षमालिका)|What is the Akṣamālikā Upaniṣad?|Prajāpati (प्रजापति) asks Guha (गुह) about the rosary, akṣamālā (अक्षमाला): its beads stand for the letters of the alphabet.|
+Rudrākṣa Jābāla|Map|Rudrākṣa Jābāla (रुद्राक्षजाबाल)|What does the Rudrākṣa Jābāla teach?|Kālāgnirudra (कालाग्निरुद्र) tells the origin of the rudrākṣa (रुद्राक्ष) beads and how to wear them.|
+Jābāli|Map|Jābāli (जाबालि)|What does the Jābāli Upaniṣad teach?|Jābāli (जाबालि) teaches Paippalādi (पैप्पलादि) about Paśupati (पशुपति) and the holy ash marked in three lines.|
+Kālāgnirudra|Map|Kālāgnirudra (कालाग्निरुद्र)|What is the Kālāgnirudra Upaniṣad?|The rite of the tripuṇḍra (त्रिपुण्ड्र), three lines of holy ash on the forehead.|
+Dakṣiṇāmūrti|Map|Dakṣiṇāmūrti (दक्षिणामूर्ति)|What is the Dakṣiṇāmūrti Upaniṣad?|Śiva (शिव) as Dakṣiṇāmūrti (दक्षिणामूर्ति), the silent teacher facing south, and his mantras.|
+Pañcabrahma|Map|Pañcabrahma (पञ्चब्रह्म)|What is the Pañcabrahma Upaniṣad?|The five faces of Śiva (शिव), named Sadyojāta (सद्योजात), Vāmadeva, Aghora, Tatpuruṣa and Īśāna.|
+Rudrahṛdaya|Map|Rudrahṛdaya (रुद्रहृदय)|What is the Rudrahṛdaya Upaniṣad?|Śuka (शुक) asks Vyāsa (व्यास) which god is highest; it praises Rudra (रुद्र) and Umā (उमा) as all pairs in the world.|
+Atharvaśiras|Map|Atharvaśiras (अथर्वशिरस्)|What is the Atharvaśiras Upaniṣad?|The devas ask Rudra (रुद्र) who he is, and he names himself in all things. Om (ॐ) is praised as his.|
+Atharvaśikhā|Map|Atharvaśikhā (अथर्वशिखा)|What is the Atharvaśikhā Upaniṣad?|A meditation on Om (ॐ), its parts and its power, taught by Atharvan (अथर्वन्).|
+Bṛhajjābāla|Map|Bṛhajjābāla (बृहज्जाबाल)|What does the Bṛhajjābāla teach?|Kālāgnirudra (कालाग्निरुद्र) teaches Bhusuṇḍa (भुसुण्ड) the making and wearing of holy ash, bhasma (भस्म).|
+Bhasmajābāla|Map|Bhasmajābāla (भस्मजाबाल)|What is the Bhasmajābāla?|Another teaching on bhasma (भस्म), holy ash, and its daily use in Śiva's (शिव) worship.|
+Śarabha|Map|Śarabha (शरभ)|What is the Śarabha Upaniṣad?|A Śaiva (शैव) text that praises Śiva (शिव) in the form of Śarabha (शरभ). The Vaiṣṇava tradition does not accept its account.|
+Gaṇapati|Map|Gaṇapati (गणपति)|What is the Gaṇapati Upaniṣad?|Also called the Gaṇapati Atharvaśīrṣa (अथर्वशीर्ष): a hymn to Gaṇeśa (गणेश), chanted before worship and study.|
+@Devī
+About|Map|Śākta (शाक्त) Upaniṣads|What do the Śākta Upaniṣads teach?|Devī (देवी), the Goddess, as the power behind all, with her mantras and the Śrī cakra (श्रीचक्र).|
+About|Dvaita|How the tradition reads them|How does the tradition read the Goddess texts?|The supreme power is Lakṣmī (लक्ष्मी), Viṣṇu's (विष्णु) consort, always dependent on him. Other goddesses serve under her.|
+Tripurā|Map|Tripurā (त्रिपुरा)|What is the Tripurā Upaniṣad?|A Ṛgveda (ऋग्वेद) text on Tripurasundarī (त्रिपुरसुन्दरी) and the Śrī Vidyā (श्रीविद्या) worship.|
+Bahvṛca|Map|Bahvṛca (बह्वृच)|What does the Bahvṛca Upaniṣad teach?|Devī (देवी) alone was in the beginning, and from her came all, including the three gods.|
+Saubhāgyalakṣmī|Map|Saubhāgyalakṣmī (सौभाग्यलक्ष्मी)|What is the Saubhāgyalakṣmī Upaniṣad?|Worship of Lakṣmī (लक्ष्मी) with the Śrī Sūkta (श्रीसूक्त), and meditation on her in yoga.|
+Sarasvatīrahasya|Map|Sarasvatīrahasya (सरस्वतीरहस्य)|What is the Sarasvatīrahasya?|Āśvalāyana (आश्वलायन) is taught the mantras of Sarasvatī (सरस्वती), goddess of speech and learning.|
+Annapūrṇā|Story|Annapūrṇā (अन्नपूर्णा)|What does the Annapūrṇā Upaniṣad teach?|Ṛbhu (ऋभु) teaches Nidāgha (निदाघ) what he learned from the goddess Annapūrṇā (अन्नपूर्णा): the five errors of thought and freedom from them.|
+Tripurātāpinī|Map|Tripurātāpinī (त्रिपुरातापिनी)|What is the Tripurātāpinī?|A text on the Śrī Vidyā mantra and worship of Tripurā (त्रिपुरा).|
+Devī|Map|Devī (देवी)|What is the Devī Upaniṣad?|Also called the Devī Atharvaśīrṣa: the devas ask Devī who she is, and she says she is the power in all.|
+Bhāvanā|Map|Bhāvanā (भावना)|What is the Bhāvanā Upaniṣad?|Inner worship: the body pictured as the Śrī cakra (श्रीचक्र), worshipped in the mind.|
 @Mahāvākyas
 Map|Term|Mahāvākya (महावाक्य)|What is a mahāvākya?|A "great saying": four short lines, one from each Veda, that later teachers took as the heart of the Upaniṣads.|
 Map|Map|The four|What are the four mahāvākyas?|Prajñānaṃ brahma (Ṛgveda, Aitareya); Ahaṃ brahmāsmi (Yajurveda, Bṛhadāraṇyaka); Tat tvam asi (Sāmaveda, Chāndogya); Ayam ātmā brahma (Atharvaveda, Māṇḍūkya).|
