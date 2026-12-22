@@ -1,0 +1,61 @@
+# Line format: milestone|kind|title|question|answer|source. Title and answer make the learning card; question and answer the check card. A line starting with % names a section of stations.
+#Madhva|flower-lotus
+%His life
+@Life
+Birth|Map|Madhvācārya (मध्वाचार्य)|Who is Madhvācārya?|The founder of Tattvavāda (तत्त्ववाद), known as Dvaita (द्वैत): the teaching that the Lord, souls and matter are eternally distinct.|
+Birth|Map|Born near Udupi|Where and when was Madhva born?|At Pājaka (पाजक), near Udupi in Karnataka, in 1238 by the tradition's reckoning.|Sumadhva Vijaya
+Birth|Map|His parents and his name|Who were Madhva's parents?|Madhyageha Bhaṭṭa (मध्यगेह भट्ट) and Vedavatī (वेदवती). They named the boy Vāsudeva (वासुदेव).|Sumadhva Vijaya
+Birth|Idea|The third avatāra of Vāyu|Whom does the tradition hold Madhva to be?|The third avatāra (अवतार) of Vāyu (वायु): first Hanumān (हनुमान्), then Bhīma (भीम), then Madhva.|
+Birth|Idea|The Balittha Sūkta (बलित्थ सूक्त)|Where does the Veda speak of Vāyu's three forms?|The tradition reads a Ṛgveda (ऋग्वेद) hymn, the Balittha Sūkta, as foretelling Vāyu's three forms, the last a teacher of true knowledge.|Ṛgveda 1.141
+Saṃnyāsa|Walkthrough|Saṃnyāsa (संन्यास) young|When did Vāsudeva become a monk?|As a youth he took saṃnyāsa from Acyutaprekṣa (अच्युतप्रेक्ष) and was named Pūrṇaprajña (पूर्णप्रज्ञ), "full of wisdom".|Sumadhva Vijaya
+Saṃnyāsa|Walkthrough|Named Ānandatīrtha (आनन्दतीर्थ)|What other name did he receive?|Made head of Vedānta (वेदान्त) teaching, he was named Ānandatīrtha. He signs his works with it.|Sumadhva Vijaya
+Saṃnyāsa|Idea|Why he taught anew|Why did Madhva set out to teach Vedānta afresh?|He held that the teaching of identity of soul and Brahman hid the Lord's supremacy, and set out to restore the Veda's true meaning.|
+Travels|Walkthrough|To Badarī and Vyāsa|What happened at Badarī (बदरी)?|Madhva went to Badarī in the Himālaya, met Vedavyāsa (वेदव्यास) in person, and was taught by him; then he wrote his Brahma Sūtra commentary.|Sumadhva Vijaya
+Travels|Walkthrough|Debates across India|How did Madhva spread his teaching?|He travelled widely, debated scholars of other schools, and won many to Tattvavāda, Trivikrama Paṇḍitācārya (त्रिविक्रम पण्डिताचार्य) among them.|Sumadhva Vijaya
+Udupi|Walkthrough|Kṛṣṇa of Udupi|How did the Kṛṣṇa (कृष्ण) image come to Udupi?|A ship in danger off the coast was saved by Madhva. In its ballast of gopīcandana (गोपीचन्दन) clay was an image of Kṛṣṇa, which he installed at Udupi.|Sumadhva Vijaya
+Udupi|Walkthrough|Eight maṭhas|Who did Madhva set over the Udupi worship?|Eight disciples, each heading a maṭha (मठ), to worship Kṛṣṇa at Udupi in turn. These are the Aṣṭa Maṭha (अष्टमठ).|
+Udupi|Idea|Paryāya (पर्याय)|What is the paryāya?|The turn by which each of the eight maṭhas takes charge of Kṛṣṇa's worship at Udupi. It now runs two years each.|
+End|Walkthrough|How he left the world|How did Madhva leave the world, by the tradition?|While teaching the Aitareya Upaniṣad (ऐतरेय उपनिषद्) at Udupi, he vanished from sight, and flowers rained on the place. He is held to dwell at Badarī with Vyāsa.|Sumadhva Vijaya
+End|Idea|Madhva Navamī (मध्वनवमी)|When is Madhva Navamī observed?|On the ninth day of the bright half of Māgha (माघ), the day he left the world.|
+End|Term|Sumadhva Vijaya (सुमध्वविजय)|What is the Sumadhva Vijaya?|The poem of Madhva's life by Nārāyaṇa Paṇḍitācārya (नारायण पण्डिताचार्य), son of Trivikrama, his disciple. It is the main source for his life.|
+%Tattvavāda
+@Nine truths
+Nine|Map|The nine truths|What are the nine truths of Madhva's teaching?|Nine prameya (प्रमेय), things to be known, set in one famous verse by Vyāsatīrtha (व्यासतीर्थ). The next cards take them one by one.|
+Nine|Line|The verse of nine truths|श्रीमन्मध्वमते हरिः परतमः सत्यं जगत्तत्त्वतो भेदः\nWhat does it say?|In Śrī Madhva's teaching, Hari (हरि) is supreme; the world is truly real; difference is real.|Vyāsatīrtha
+Nine|Idea|Hari sarvottama (हरिः सर्वोत्तमः)|What is the first truth?|Hari, Viṣṇu (विष्णु), is the highest of all, full of every good quality and free of every flaw.|
+Nine|Idea|Jagat satya (जगत् सत्य)|What is the second truth?|The world is real, not an illusion. The Lord made it, and what he makes is true.|
+Nine|Idea|Bheda satya (भेद सत्य)|What is the third truth?|Difference is real and eternal. It is the very nature of each thing, not something added later.|
+Nine|Idea|Souls serve Hari|What is the fourth truth?|Jīva (जीव), souls, are Hari's anucara (अनुचर), his servants, by nature, in bondage and in freedom alike.|
+Nine|Idea|Souls are graded|What is the fifth truth?|Souls differ by nature, higher and lower, nīcocca bhāva (नीचोच्चभाव), in bondage and even in freedom.|
+Nine|Idea|Mukti (मुक्ति) as innate bliss|What is the sixth truth?|Liberation is the soul's enjoyment of its own innate bliss, naija sukha (नैजसुख), freed of all sorrow, in the Lord's presence.|
+Nine|Idea|Amala bhakti (अमला भक्ति)|What is the seventh truth?|Pure devotion, founded on knowing the Lord's greatness, is the means to mukti; the Lord's grace answers it.|
+Nine|Idea|Three pramāṇa (प्रमाण)|What is the eighth truth?|There are three ways of valid knowing: pratyakṣa (प्रत्यक्ष, perception), anumāna (अनुमान, inference) and āgama (आगम, scripture).|
+Nine|Idea|Known by all the Veda|What is the ninth truth?|Hari is the one subject of all the Veda (वेद); every word of it, rightly read, speaks of him.|
+@Key ideas
+Difference|Idea|Pañcabheda (पञ्चभेद)|What are the five differences?|God and soul, God and matter, soul and soul, soul and matter, matter and matter. All five are real and eternal.|
+Difference|Idea|Svatantra (स्वतन्त्र) and asvatantra|What are the two kinds of reality?|Svatantra, independent: Viṣṇu alone. Asvatantra (अस्वतन्त्र), dependent: everything else, souls and matter.|
+Difference|Idea|Bimba and pratibimba|How does the soul stand to the Lord?|As pratibimba (प्रतिबिम्ब), reflection, to bimba (बिम्ब), the original: like him in kind, wholly dependent on him, never him.|
+Difference|Idea|Viśeṣa (विशेष)|What is viśeṣa?|The power by which we speak of the Lord and his qualities as distinct, though in him they are one and never apart.|
+Souls|Idea|Three kinds of souls|Into what three kinds are souls divided?|Mukti yogya (मुक्तियोग्य), fit for freedom; nitya saṃsārin (नित्यसंसारिन्), ever in rebirth; and tamo yogya (तमोयोग्य), bound for darkness. Each by its own nature.|
+Souls|Idea|Svarūpa (स्वरूप)|Why do souls end so differently?|Each soul has its own svarūpa, its inner nature, good or bad, from beginningless time. The Lord helps each nature unfold; he does not create it.|
+Souls|Idea|Tāratamya (तारतम्य)|What is tāratamya?|The gradation of souls by nature and bliss: Lakṣmī (लक्ष्मी) highest after Hari, then Brahmā (ब्रह्मा) and Vāyu, and so on down.|
+Souls|Idea|Vāyu jīvottama (वायुर्जीवोत्तमः)|What is the place of Vāyu?|Vāyu is the highest of souls, jīvottama. Through him the Lord's grace reaches all other souls.|
+Knowing|Idea|Sākṣī (साक्षी)|What is the sākṣī?|The soul's own witness consciousness. What it knows directly, such as "I exist", is never wrong, and it is the final test of knowledge.|
+Knowing|Idea|Svataḥ prāmāṇya (स्वतः प्रामाण्य)|How is knowledge known to be valid?|Knowledge is valid by itself; it is doubted only when there is a reason. So the Veda is trusted unless proven wrong, and it never is.|
+Knowing|Idea|Apauruṣeya (अपौरुषेय)|Why is the Veda the final authority?|It is apauruṣeya, made by no person, not even by the Lord: eternal, so free from any author's error.|
+%His works
+@Sarvamūla
+Works|Map|The Sarvamūla (सर्वमूल)|What is the Sarvamūla?|"The root of all": the 37 works of Madhva, gathered together and studied in his tradition.|
+Works|Map|How the 37 are grouped|How are Madhva's works grouped?|On the Brahma Sūtra; on the Gītā; on the Upaniṣads; on the Ṛgveda; ten Prakaraṇa (प्रकरण); on the Itihāsa and Purāṇa; and works of worship, conduct and hymns.|
+Works|Idea|Written in Sanskrit, briefly|How did Madhva write?|In terse Sanskrit, often in verse, citing many scriptures. His commentators, Jayatīrtha above all, opened them out.|
+Works|Idea|His aim in all|What is the aim of every work Madhva wrote?|To show that all scripture, rightly read, teaches Hari as supreme and souls as his dependent servants.|
+@Brahma Sūtra
+Map|Map|Four works on the Brahma Sūtra|What did Madhva write on the Brahma Sūtra (ब्रह्मसूत्र)?|Four works: the Bhāṣya (भाष्य), the Anuvyākhyāna (अनुव्याख्यान), the Nyāya Vivaraṇa (न्यायविवरण) and the Aṇubhāṣya (अणुभाष्य).|
+Bhāṣya|Idea|The Brahma Sūtra Bhāṣya|What is Madhva's Brahma Sūtra Bhāṣya?|His first and short commentary on the sūtras, built on Śruti (श्रुति) quotations. Written after he met Vyāsa at Badarī.|
+Bhāṣya|Idea|The first sūtra, read his way|How does Madhva read the first sūtra, "athāto brahmajijñāsā"?|Now, after the right preparation, enquire into Brahman (ब्रह्मन्), that is, Viṣṇu, full of qualities, by whose grace alone freedom comes.|Brahma Sūtra 1.1.1
+Bhāṣya|Idea|Brahman is full of qualities|What does "brahman" mean for Madhva?|"Bṛhat" (बृहत्), great: the one full of infinite good qualities. So Brahman is never without qualities.|
+Anuvyākhyāna|Idea|The Anuvyākhyāna|What is the Anuvyākhyāna?|A long verse commentary on the Brahma Sūtra, Madhva's great work of argument, answering the other schools point by point.|
+Anuvyākhyāna|Idea|Jayatīrtha's Nyāya Sudhā|What is the Nyāya Sudhā (न्यायसुधा)?|Jayatīrtha's (जयतीर्थ) vast commentary on the Anuvyākhyāna, the crown of Dvaita learning.|
+Anuvyākhyāna|Line|Study the Sudhā|सुधा वा पठनीया वसुधा वा पालनीया\nWhat does it say?|Either study the Sudhā or rule the earth: a saying of the tradition on the worth of the Nyāya Sudhā.|
+Others|Idea|Nyāya Vivaraṇa (न्यायविवरण)|What is the Nyāya Vivaraṇa?|A short work that sets out the reasoning of each adhikaraṇa (अधिकरण), topic, of the Brahma Sūtra.|
+Others|Idea|Aṇubhāṣya (अणुभाष्य)|What is the Aṇubhāṣya?|"The atomic commentary": the whole Brahma Sūtra in 32 verses, recited daily by many Mādhvas.|

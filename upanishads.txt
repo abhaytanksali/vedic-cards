@@ -1,5 +1,6 @@
-# Line format: milestone|kind|title|question|answer|source. Title and answer make the learning card; question and answer the check card.
+# Line format: milestone|kind|title|question|answer|source. Title and answer make the learning card; question and answer the check card. A line starting with % names a section of texts.
 #Upaniṣads|scroll
+%Madhva's ten
 @Overview
 Map|Term|Upaniṣad (उपनिषद्)|What does the word Upaniṣad mean?|Upa (उप), near; ni (नि), down; ṣad (सद्), to sit. Sitting down near the teacher, to receive the secret teaching about Brahman (ब्रह्मन्).|
 Map|Term|Vedānta (वेदान्त)|Why are the Upaniṣads called Vedānta?|Vedānta, "the end of the Veda (वेद)": they come at the close of each Vedic branch, and they are its highest aim, knowing the Lord.|
@@ -167,6 +168,7 @@ Madhva|Dvaita|The inner ruler is the Lord|What does the antaryāmin passage prov
 Madhva|Dvaita|"Ahaṃ brahmāsmi"|How does the tradition read "I am Brahman"?|The soul is like Brahman in being conscious, as a reflection is like its source, and wholly dependent on him. Never identical.|
 Essence|Essence|The Bṛhadāraṇyaka in one line|The Bṛhadāraṇyaka in one line?|Hear, reflect and meditate on the inner ruler, who dwells in all and is ruled by none.|
 Essence|Deeper|Go deeper|Go deeper|Eknath Easwaran's The Upanishads on Kindle has selections from the Bṛhadāraṇyaka.|
+%Other principal
 @Śvetāśvatara
 Map|Map|The Śvetāśvatara|What is the Śvetāśvatara Upaniṣad?|An Upaniṣad of the Kṛṣṇa Yajurveda (कृष्णयजुर्वेद) in six chapters, taught by the sage Śvetāśvatara (श्वेताश्वतर). Madhva quotes it often.|
 Teaching|Idea|What is the cause?|How does the Śvetāśvatara open?|Seekers ask: what is the cause of all? Time, nature, chance, the elements? None of these. The cause is the Lord's own power.|Śvetāśvatara 1.1 to 3
@@ -200,6 +202,7 @@ Teaching|Idea|Six limbs of yoga|What is the sixfold yoga of the Maitrī?|Prāṇ
 Lines|Line|The mind binds and frees|मन एव मनुष्याणां कारणं बन्धमोक्षयोः\nWhat does it say?|The mind alone is the cause of bondage and freedom for people: bound when it clings to things, free when it lets go.|Maitrī 6.34
 Teaching|Idea|Time and the timeless|What two forms of Brahman does 6.15 name?|Time and the timeless. What comes before the sun is timeless; what is measured by the sun is time.|Maitrī 6.15
 Essence|Essence|The Maitrī in one line|The Maitrī in one line?|Turn from the body to the Lord within; the mind, held by yoga, is the door to freedom.|
+%The rest of the 108
 @The 108
 Map|Map|The Muktikā list|Where does the count of 108 come from?|From the Muktikā Upaniṣad (मुक्तिकोपनिषद्), where Rāma (राम) teaches Hanumān (हनुमान्) the names of 108 Upaniṣads.|Muktikā 1.30 to 39
 Map|Map|108 by Veda|How are the 108 spread over the Vedas?|Ṛgveda 10, Śukla Yajurveda 19, Kṛṣṇa Yajurveda 32, Sāmaveda 16 and Atharvaveda 31.|Muktikā
@@ -328,6 +331,7 @@ Annapūrṇā|Story|Annapūrṇā (अन्नपूर्णा)|What does the
 Tripurātāpinī|Map|Tripurātāpinī (त्रिपुरातापिनी)|What is the Tripurātāpinī?|A text on the Śrī Vidyā mantra and worship of Tripurā (त्रिपुरा).|
 Devī|Map|Devī (देवी)|What is the Devī Upaniṣad?|Also called the Devī Atharvaśīrṣa: the devas ask Devī who she is, and she says she is the power in all.|
 Bhāvanā|Map|Bhāvanā (भावना)|What is the Bhāvanā Upaniṣad?|Inner worship: the body pictured as the Śrī cakra (श्रीचक्र), worshipped in the mind.|
+%Mahāvākyas
 @Mahāvākyas
 Map|Term|Mahāvākya (महावाक्य)|What is a mahāvākya?|A "great saying": four short lines, one from each Veda, that later teachers took as the heart of the Upaniṣads.|
 Map|Map|The four|What are the four mahāvākyas?|Prajñānaṃ brahma (Ṛgveda, Aitareya); Ahaṃ brahmāsmi (Yajurveda, Bṛhadāraṇyaka); Tat tvam asi (Sāmaveda, Chāndogya); Ayam ātmā brahma (Atharvaveda, Māṇḍūkya).|
