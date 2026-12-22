@@ -1,6 +1,6 @@
 # Line format: milestone|kind|title|question|answer|source. Title and answer make the learning card; question and answer the check card.
 #Upaniṣads|scroll
-@Upaniṣads
+@Overview
 Map|Term|Upaniṣad (उपनिषद्)|What does the word Upaniṣad mean?|Upa (उप), near; ni (नि), down; ṣad (सद्), to sit. Sitting down near the teacher, to receive the secret teaching about Brahman (ब्रह्मन्).|
 Map|Term|Vedānta (वेदान्त)|Why are the Upaniṣads called Vedānta?|Vedānta, "the end of the Veda (वेद)": they come at the close of each Vedic branch, and they are its highest aim, knowing the Lord.|
 Map|Map|Where they sit in the Veda|Which part of the Veda holds the Upaniṣads?|Each Veda has Saṃhitā (संहिता, hymns), Brāhmaṇa (ब्राह्मण, rites), Āraṇyaka (आरण्यक, forest texts) and Upaniṣad. The Upaniṣads are the last layer, the jñāna kāṇḍa (ज्ञानकाण्ड), the part on knowledge.|
