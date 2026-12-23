@@ -1,0 +1,87 @@
+# Line format: milestone|kind|title|question|answer|source|sanskrit|hindi. Title and answer make the learning card; question and answer the check card. A line starting with % names a section of texts.
+#Vedas|books
+%The Veda
+@Overview
+What it is|Term|Veda (वेद)|What does Veda mean?|"Knowledge", from vid (विद्), to know: knowledge of what perception and reason alone cannot reach, above all the Lord.|
+What it is|Term|Śruti (श्रुति)|Why is the Veda called śruti?|"What is heard": heard by the ṛṣis and handed down by ear, teacher to pupil, never made up.|
+What it is|Dvaita|Apauruṣeya (अपौरुषेय)|Who wrote the Veda?|No one, not even the Lord. It is unauthored and eternal. The Lord knows it and teaches it anew in each creation, so no author's flaw can touch it.|
+What it is|Term|Ṛṣi (ऋषि)|Who is the ṛṣi of a mantra?|The seer who saw it, not its maker. Each sūkta names its ṛṣi, its devatā (देवता), god, and its chandas (छन्दस्), metre.|
+What it is|Idea|Vyāsa divides it|How did the Veda become four?|At the end of the Dvāpara yuga, Vedavyāsa (वेदव्यास) divided the one Veda into four and gave them to Paila, Vaiśampāyana, Jaimini and Sumantu.|
+Its meaning|Line|All Vedas speak of him|वेदैश्च सर्वैरहमेव वेद्यः\nWhat does it say?|Saare Vedon se mujhe hi jaana jaata hai.|Gītā 15.15
+Its meaning|Dvaita|Every word names Viṣṇu|What do Vedic words finally mean, for Madhva?|Every word, Agni, Indra or Vāyu, first names Viṣṇu, in whom its meaning is complete, and then the god who serves him.|
+Its meaning|Dvaita|Three layers of meaning|In how many ways does Madhva read a mantra?|Three: adhibhūta (अधिभूत), about the world; adhyātma (अध्यात्म), about the body and self; adhidaiva (अधिदैव), about the gods and finally the Lord.|
+Its meaning|Dvaita|Madhva's Ṛg Bhāṣya|What did Madhva write on the Veda itself?|The Ṛg Bhāṣya (ऋग्भाष्य) on the first forty sūktas of the Ṛgveda, showing each hymn as praise of Viṣṇu. Jayatīrtha wrote a gloss on it.|
+Two parts|Idea|Karma and jñāna|What are the Veda's two parts by subject?|Karma kāṇḍa (कर्मकाण्ड), on rites, and jñāna kāṇḍa (ज्ञानकाण्ड), on knowledge of the Lord, chiefly the Upaniṣads.|
+Two parts|Dvaita|Rites too praise him|Does the karma kāṇḍa also lead to Viṣṇu?|Yes. Rites done as his worship, without wanting their fruit, lead to him. The gods worshipped are his servants, and he gives every fruit.|
+@Four Saṃhitās
+Ṛgveda|Term|Saṃhitā (संहिता)|What is a saṃhitā?|The collection of mantras, the core of each Veda.|
+Ṛgveda|Idea|Ṛgveda (ऋग्वेद)|What is the Ṛgveda?|The Veda of praise, ṛc (ऋच्): about 1,028 sūktas, hymns, in ten maṇḍala (मण्डल), books, recited by the hotṛ (होतृ) priest.|
+Ṛgveda|Line|The first verse|अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम्\nWhat does it say?|Main Agni ki stuti karta hoon, jo yagya mein aage rakha gaya hai, jo dev hai aur yagya karaata hai.|Ṛgveda 1.1.1
+Ṛgveda|Dvaita|Agni is first Viṣṇu|How does Madhva read the first verse?|Agni (अग्नि) here first means Viṣṇu, the one who leads, agra (अग्र), praised before all; then the fire god, his servant.|
+Yajurveda|Idea|Yajurveda (यजुर्वेद)|What is the Yajurveda?|The Veda of the rite, yajus (यजुस्): prose formulas said by the adhvaryu (अध्वर्यु) priest, who does the actions.|
+Yajurveda|Idea|Black and white|What are the two Yajurvedas?|Kṛṣṇa (कृष्ण), black, where mantra and explanation are mixed, as in the Taittirīya; and Śukla (शुक्ल), white, the Vājasaneyi, where they stand apart.|
+Sāmaveda|Idea|Sāmaveda (सामवेद)|What is the Sāmaveda?|The Veda of song: mostly Ṛgveda verses set to melody, sāman (सामन्), sung by the udgātṛ (उद्गातृ) priest.|
+Sāmaveda|Line|Among Vedas, the Sāma|वेदानां सामवेदोऽस्मि\nWhat does it say?|Vedon mein main Saamved hoon.|Gītā 10.22
+Atharvaveda|Idea|Atharvaveda (अथर्ववेद)|What is the Atharvaveda?|The Veda of Atharvan and Aṅgiras: hymns for healing, protection, home and kingship, and deep hymns on Brahman. Its priest, the brahman (ब्रह्मन्), oversees the rite.|
+Branches|Term|Śākhā (शाखा)|What is a śākhā?|A branch: a line of teachers keeping one Veda's own text and rites. Of more than a thousand, a few survive, such as Śākala (Ṛg), Taittirīya and Mādhyandina (Yajus), Kauthuma (Sāma) and Śaunaka (Atharva).|
+@Brāhmaṇas
+Four layers|Map|Four layers of each Veda|What are the layers of a Veda?|Saṃhitā (संहिता), mantras; Brāhmaṇa (ब्राह्मण), the rites explained; Āraṇyaka (आरण्यक), forest teachings; Upaniṣad (उपनिषद्), knowledge of Brahman.|
+Brāhmaṇas|Idea|What a Brāhmaṇa holds|What is in a Brāhmaṇa?|Rules for the rites, why each act is done, and stories that praise and explain them, arthavāda (अर्थवाद).|
+Brāhmaṇas|Idea|The great Brāhmaṇas|Name some Brāhmaṇas.|Aitareya and Kauṣītakī (Ṛg), Taittirīya and Śatapatha (Yajus), Tāṇḍya (Sāma) and Gopatha (Atharva).|
+Āraṇyakas|Idea|Forest books|What are the Āraṇyakas?|Teachings for the forest on the inner meaning of the rites and of breath. They lead into the Upaniṣads, which often sit at their end.|
+Āraṇyakas|Idea|Where Upaniṣads sit|Give an example.|The Aitareya Upaniṣad is in the Aitareya Āraṇyaka, the Taittirīya in the Taittirīya Āraṇyaka, and the Bṛhadāraṇyaka is itself the Āraṇyaka of the Śatapatha.|
+@Vedāṅgas
+Six limbs|Map|Six limbs of the Veda|What are the Vedāṅgas?|Six vedāṅga (वेदाङ्ग), aids to the Veda: śikṣā, chandas, vyākaraṇa, nirukta, jyotiṣa and kalpa.|
+Sound and form|Term|Śikṣā (शिक्षा)|What is śikṣā?|Phonetics: how each sound, length and accent is said. The Pāṇinīya Śikṣā calls it the Veda's nose.|
+Sound and form|Term|Chandas (छन्दस्)|What is chandas?|Metre, the Veda's feet. Gāyatrī has three lines of eight syllables, anuṣṭubh four of eight, triṣṭubh four of eleven, jagatī four of twelve.|
+Sound and form|Term|Vyākaraṇa (व्याकरण)|What is vyākaraṇa?|Grammar, the Veda's mouth, chiefly Pāṇini's Aṣṭādhyāyī (अष्टाध्यायी).|
+Meaning and time|Term|Nirukta (निरुक्त)|What is nirukta?|The meaning of words from their roots, the Veda's ear. Yāska's Nirukta explains the hard words of the Veda.|
+Meaning and time|Term|Jyotiṣa (ज्योतिष)|What is jyotiṣa?|Reckoning time by sun, moon and stars to fix the right moment for each rite, the Veda's eye.|
+Rites|Term|Kalpa (कल्प)|What is kalpa?|The ritual manuals, the Veda's hands: śrauta (श्रौत) sūtras for the great fire rites, gṛhya (गृह्य) sūtras for home rites and saṃskāras, and dharma sūtras for conduct.|
+Rites|Idea|Āśvalāyana and Āpastamba|Which sūtras guide a family's rites?|Those of its own Veda: Āśvalāyana (आश्वलायन) for Ṛgvedins, Āpastamba (आपस्तम्ब) or Bodhāyana for Taittirīya Yajurvedins.|
+%Sūktas
+@Gāyatrī
+The mantra|Line|The Gāyatrī mantra|तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि धियो यो नः प्रचोदयात्\nWhat does it say?|Hum Savita dev ke us sabse achhe tej ka dhyaan karte hain. Woh hamaari buddhi ko sahi raah dikhaaye.|Ṛgveda 3.62.10
+The mantra|Idea|Seer and metre|Who is the Gāyatrī's ṛṣi?|Viśvāmitra (विश्वामित्र). Its devatā is Savitṛ (सवितृ), and its metre is gāyatrī, three lines of eight syllables.|
+The mantra|Term|Vyāhṛti (व्याहृति)|What is said before it in japa?|Oṃ and the three vyāhṛti: bhūḥ, bhuvaḥ, svaḥ, the three worlds.|
+Madhva's reading|Dvaita|Savitṛ is Nārāyaṇa|Whom does the Gāyatrī worship, for Madhva?|Nārāyaṇa within the sun, who moves the mind. The sun god is his seat and his servant.|
+Madhva's reading|Idea|Given at upanayana|When is the Gāyatrī given?|At the upanayana (उपनयन), the sacred thread, when father or guru teaches it and daily sandhyā begins.|
+@Puruṣa sūkta
+The cosmic person|Line|A thousand heads|सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात्\nWhat does it say?|Purush ke hazaaron sir, hazaaron aankhen aur hazaaron pair hain.|Ṛgveda 10.90.1
+The cosmic person|Line|Only a quarter here|पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि\nWhat does it say?|Saare jeev uska ek chautha hissa hain. Uske baaki teen hisse amar hain, upar svarg mein.|Ṛgveda 10.90.3
+The cosmic person|Idea|The first sacrifice|What does the hymn tell?|The gods offered the Puruṣa in sacrifice, and from it came the Vedas, the animals, the four varṇas, the moon, the sun and the worlds.|
+Madhva's reading|Dvaita|The Puruṣa is Nārāyaṇa|Who is the Puruṣa, for Madhva?|Nārāyaṇa himself. The "sacrifice" is the gods' worship of him in thought, by which creation unfolds; he is never cut or changed.|
+Madhva's reading|Idea|Where it is chanted|Where is the Puruṣa sūkta used?|In the Lord's pūjā and abhiṣeka (अभिषेक), one verse with each of the sixteen offerings, ṣoḍaśopacāra (षोडशोपचार).|
+@Nāsadīya
+Before creation|Line|Neither being nor non-being|नासदासीन्नो सदासीत्तदानीम्\nWhat does it say?|Us samay na kuch nahin tha, aur na kuch tha.|Ṛgveda 10.129.1
+Before creation|Line|That one breathed|आनीदवातं स्वधया तदेकम्\nWhat does it say?|Bina hawa ke, woh ek apni shakti se saans le raha tha.|Ṛgveda 10.129.2
+Before creation|Idea|Who knows?|How does the hymn end?|It asks where creation came from, and says perhaps only he who watches over it from the highest heaven knows.|Ṛgveda 10.129.7
+Madhva's reading|Dvaita|That one is the Lord|How does Madhva read "that one"?|As Viṣṇu, alone independent at the dissolution, with prakṛti and the souls resting subtle within him.|
+@Śrī sūkta
+Lakṣmī|Line|Golden Lakṣmī|हिरण्यवर्णां हरिणीं सुवर्णरजतस्रजाम्\nWhat does it say?|Sone jaise rang waali, hirni jaisi, sone aur chaandi ki maala pehne hue.|Śrī Sūkta 1
+Lakṣmī|Idea|A supplement hymn|Where is the Śrī Sūkta?|In the khila (खिल), supplements, after the fifth maṇḍala of the Ṛgveda: fifteen verses to Śrī, Lakṣmī.|
+Madhva's reading|Dvaita|Lakṣmī in Tattvavāda|Where does Lakṣmī stand, for Madhva?|Highest of all souls, ever free and never touched by sorrow, the Lord's consort, yet dependent on him like every other.|
+@Other hymns
+Viṣṇu|Line|Viṣṇu's mighty deeds|विष्णोर्नु कं वीर्याणि प्र वोचम्\nWhat does it say?|Ab main Vishnu ke veer kaamon ka bakhaan karta hoon.|Ṛgveda 1.154.1
+Viṣṇu|Idea|Three strides|What did Viṣṇu do in three strides?|He measured out earth, sky and heaven. In his highest step is a spring of honey, madhva utsa (मध्व उत्स).|Ṛgveda 1.154.5
+Vāyu|Dvaita|The Balitthā sūkta|Which hymn does the tradition read as Madhva's coming?|Ṛgveda 1.141, the Balitthā sūkta (बलित्था सूक्त). Its first verses are read as Vāyu's three forms: Hanumān, Bhīma and Madhva.|Ṛgveda 1.141
+Nārāyaṇa|Idea|Nārāyaṇa sūkta|What does the Nārāyaṇa sūkta teach?|That Nārāyaṇa is the highest, thousand headed, filling all within and without, dwelling in the lotus of the heart.|Taittirīya Āraṇyaka 10
+Nārāyaṇa|Line|Within and without|अन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितः\nWhat does it say?|Andar aur baahar, sab kuch mein Naaraayan bhare hue hain.|Nārāyaṇa Sūkta
+%Recitation
+@Svara and pāṭha
+Accents|Term|Svara (स्वर)|What are the Vedic accents?|Three pitches: udātta (उदात्त), raised; anudātta (अनुदात्त), lowered; and svarita (स्वरित), falling. A wrong accent can change the meaning.|
+Accents|Idea|Indra's enemy|What story warns about accent?|Tvaṣṭṛ chanted "indraśatru" with the wrong accent. Instead of a son who would slay Indra, he got one whom Indra slew.|
+Ways to recite|Map|Pāṭhas|How is the text kept from change?|By set ways of recitation, pāṭha (पाठ): saṃhitā, pada and krama, and eight harder ones such as jaṭā and ghana, which repeat words in patterns.|
+Ways to recite|Idea|Pada pāṭha|What is the pada pāṭha?|The text broken into separate words, undoing sandhi, so each word is kept exact.|
+Ways to recite|Idea|Ghana pāṭha|What is the ghana pāṭha?|The hardest pattern, words repeated forward and back as 12, 21, 123, 321, 123. A ghanapāṭhī (घनपाठी) knows a whole śākhā this way.|
+Ways to recite|Idea|Kept by mouth|Why did UNESCO honour Vedic chanting?|For keeping a text some three thousand years by mouth alone, almost without change. It was named world heritage in 2008.|
+Learning|Term|Svādhyāya (स्वाध्याय)|What is svādhyāya?|Learning one's own śākhā by heart from a teacher and reciting it daily: a lifelong duty of the dvija (द्विज), the twice born.|
+@Mādhva practice
+Daily duties|Idea|Sandhyāvandana (सन्ध्यावन्दन)|What is the daily Vedic duty?|Sandhyāvandana at dawn, noon and dusk: water offered to the sun, arghya (अर्घ्य), and Gāyatrī japa, as worship of Nārāyaṇa within the sun.|
+Daily duties|Idea|Brahmayajña (ब्रह्मयज्ञ)|What is brahmayajña?|Daily recital of a portion of one's own Veda, one of the five daily duties, pañca mahāyajña (पञ्चमहायज्ञ).|
+Daily duties|Dvaita|Given to the Lord|How does a Mādhva end each rite?|By giving it to Nārāyaṇa: "kāyena vācā manasendriyair vā ... nārāyaṇāyeti samarpayāmi", whatever I do by body, speech or mind, I offer to Nārāyaṇa.|
+Daily duties|Dvaita|Ekādaśī (एकादशी)|How does a Mādhva keep Ekādaśī?|As the Lord's day, with a full fast as Madhva taught, and never eating grain.|
+Before study|Idea|Śānti mantra (शान्तिमन्त्र)|What is said before Veda study?|Oṃ and the peace verse of one's Veda, such as "saha nāvavatu" of the Taittirīya.|
+Before study|Line|Protect us both|सह नाववतु सह नौ भुनक्तु\nWhat does it say?|Woh hum dono ki raksha kare, hum dono ka saath mein paalan kare.|Taittirīya Upaniṣad 2.1
+Rites|Dvaita|Tantrasāra|Which Madhva work guides worship?|His Tantrasāra Saṅgraha (तन्त्रसारसङ्ग्रह): mantras, pūjā and meditation on the Lord, drawn from the Pañcarātra and the Veda.|
+Rites|Dvaita|Vedic hymns in pūjā|Which Vedic hymns run through Mādhva worship?|The Puruṣa sūkta, Śrī sūkta and Nārāyaṇa sūkta, chiefly at the abhiṣeka of the Lord.|
