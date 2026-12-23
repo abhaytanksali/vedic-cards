@@ -73,3 +73,125 @@ Worship|Idea|The image is his seat|How is the temple image worshipped?|As the Lo
 Worship|Idea|Udupi Kṛṣṇa|How is Kṛṣṇa worshipped at Udupi?|By the eight maṭhas in turn, through the paryāya (पर्याय), in the way Madhva set, rooted in Pañcarātra rites.|
 Worship|Idea|Mudrā and tapta|What is taptamudrā dhāraṇa?|Being marked with the heated conch and discus of Viṣṇu, a Pañcarātra rite Mādhvas take, often on Ekādaśī of Āṣāḍha.|
 Worship|Idea|Festivals|Which festivals come from these texts?|Kṛṣṇa Janmāṣṭamī, Rāma Navamī, Narasiṃha Jayantī and the Ekādaśīs, with their stories told in the Purāṇas.|
+
+%Itihāsa
+@Rāmāyaṇa story
+Bāla|Idea|A king without sons|How does the story begin?|King Daśaratha (दशरथ) of Ayodhyā has no son. The sage Ṛṣyaśṛṅga leads a putrakāmeṣṭi (पुत्रकामेष्टि), a rite for sons, and a divine figure brings him pāyasa to share with his queens.|
+Bāla|Idea|Four sons|Who are Daśaratha's sons?|Rāma from Kausalyā, Bharata from Kaikeyī, and the twins Lakṣmaṇa and Śatrughna from Sumitrā.|
+Bāla|Idea|Viśvāmitra's request|Why does Viśvāmitra take Rāma away?|To guard his sacrifice from rākṣasas. On the way Rāma kills Tāṭakā (ताटका) and learns the mantras Balā and Atibalā, which keep away hunger and tiredness.|
+Bāla|Idea|Ahalyā freed|Whom does Rāma free on the way to Mithilā?|Ahalyā (अहल्या), Gautama's wife, who had lived unseen under her husband's curse until Rāma came.|
+Bāla|Idea|Śiva's bow|How does Rāma win Sītā?|At Mithilā, King Janaka promised Sītā to whoever could string Śiva's bow. Rāma lifts it, strings it, and it breaks in two.|
+Bāla|Dvaita|Rāma meets Paraśurāma|What happens with Paraśurāma?|On the way home Paraśurāma (परशुराम) challenges Rāma and yields. For Madhva both are Viṣṇu himself, so the meeting is a play, not a real contest.|
+Ayodhyā|Idea|Mantharā's poison|Who turns Kaikeyī?|Her maid Mantharā (मन्थरा), on the eve of Rāma's crowning, until Kaikeyī asks for her two old boons.|
+Ayodhyā|Idea|The two boons|What does Kaikeyī ask?|That Bharata be crowned and Rāma go to the forest for fourteen years.|
+Ayodhyā|Idea|Rāma goes gladly|How does Rāma take it?|With calm, to keep his father's word. Sītā and Lakṣmaṇa insist on going with him.|
+Ayodhyā|Idea|Daśaratha dies|What happens to Daśaratha?|He dies of grief, remembering the curse from a blind couple whose son he had killed by mistake.|
+Ayodhyā|Idea|Bharata's sandals|What does Bharata do?|He refuses the throne, goes to Citrakūṭa to bring Rāma back, and returns with Rāma's pādukā (पादुका), sandals, ruling in his name from Nandigrāma.|
+Araṇya|Idea|In Daṇḍaka|Where do they live?|In the Daṇḍaka forest, among sages, and later in a hut at Pañcavaṭī by the Godāvarī.|
+Araṇya|Idea|Śūrpaṇakhā|Who starts the war?|Rāvaṇa's sister Śūrpaṇakhā (शूर्पणखा), who desires Rāma and attacks Sītā. Lakṣmaṇa cuts off her nose; Rāma then kills Khara and Dūṣaṇa with their army.|
+Araṇya|Idea|The golden deer|How is Sītā taken?|Mārīca, in the form of a golden deer, draws Rāma and then Lakṣmaṇa away. Rāvaṇa comes as a mendicant and carries Sītā off.|
+Araṇya|Dvaita|Only a likeness|What did Rāvaṇa take, for Madhva?|A likeness of Sītā. Lakṣmī cannot be touched by any demon; Rāma's grief is shown to the world, not felt.|
+Araṇya|Idea|Jaṭāyu and Śabarī|Who helps Rāma in his search?|The old vulture Jaṭāyu (जटायु), who fights Rāvaṇa and dies telling Rāma what he saw, and Śabarī (शबरी), who waited a lifetime to serve him.|
+Kiṣkindhā|Dvaita|Meeting Hanumān|Who meets Rāma at Ṛṣyamūka?|Hanumān (हनुमान्), Vāyu's first form. For Madhva this is the meeting of the Lord and his greatest servant.|
+Kiṣkindhā|Idea|Friendship with Sugrīva|What pact do Rāma and Sugrīva make?|Rāma will help Sugrīva win back his kingdom and wife from his brother Vālī; Sugrīva will search for Sītā.|
+Kiṣkindhā|Idea|Vālī killed|How does Vālī die?|In single combat with Sugrīva, by Rāma's arrow from hiding.|
+Kiṣkindhā|Idea|The search south|Who learns where Sītā is?|The southern party, led by Aṅgada and Hanumān, hears from Sampāti, Jaṭāyu's brother, that she is in Laṅkā across the sea.|
+Sundara|Idea|The great leap|How does Hanumān reach Laṅkā?|He leaps across the ocean from Mount Mahendra, passing Mainaka, Surasā and Siṃhikā.|
+Sundara|Idea|Sītā in the grove|Where does he find Sītā?|In the Aśoka grove, guarded by rākṣasīs. He gives her Rāma's ring and takes her cūḍāmaṇi (चूडामणि), hair jewel, as a sign.|
+Sundara|Idea|Laṅkā burns|How does Hanumān leave Laṅkā?|Captured and brought before Rāvaṇa, his tail is set on fire. He burns Laṅkā with it and leaps back.|
+Sundara|Dvaita|Hanumān's power|How does Madhva see these deeds?|As Vāyu's strength and devotion, never troubled by fear or doubt; his capture was allowed by him to see Rāvaṇa.|
+Yuddha|Idea|Vibhīṣaṇa comes|Who leaves Rāvaṇa for Rāma?|His brother Vibhīṣaṇa (विभीषण), after begging Rāvaṇa to return Sītā.|
+Yuddha|Line|Refuge for all|सकृदेव प्रपन्नाय तवास्मीति च याचते अभयं सर्वभूतेभ्यो ददाम्येतद्व्रतं मम\nWhat does it say?|Jo ek baar bhi meri sharan mein aakar kahe "main tumhaara hoon", use main sab se abhay deta hoon. Yeh mera vrat hai.|Rāmāyaṇa 6.18.33
+Yuddha|Idea|The bridge|How does the army cross?|Nala builds a setu (सेतु), bridge, of stones and trees across the sea to Laṅkā.|
+Yuddha|Idea|Kumbhakarṇa and Indrajit|Who are Rāvaṇa's great fighters?|His giant brother Kumbhakarṇa, killed by Rāma, and his son Indrajit, killed by Lakṣmaṇa.|
+Yuddha|Idea|The healing mountain|What does Hanumān bring?|When Lakṣmaṇa falls, Hanumān carries the whole mountain of healing herbs from the Himālaya.|
+Yuddha|Idea|Rāvaṇa falls|How is Rāvaṇa killed?|By Rāma's Brahmāstra, after Agastya taught him the Āditya Hṛdaya hymn on the battlefield.|
+Yuddha|Idea|Fire and return|What happens after the war?|Sītā passes through fire, Agni returns her, and they fly home on the Puṣpaka for Rāma's crowning.|
+Uttara|Idea|Rāma rājya|What is Rāma rājya?|Rāma's rule, remembered as the ideal of justice and peace.|
+Uttara|Idea|Sītā sent away|Why does Sītā leave Ayodhyā?|Rāma sends her away when people doubt her. She lives at Vālmīki's āśrama and bears Lava and Kuśa.|
+Uttara|Idea|Lava and Kuśa|How do the sons meet their father?|They sing Vālmīki's Rāmāyaṇa at Rāma's horse sacrifice. Sītā then returns into the Earth, her mother.|
+Uttara|Dvaita|Sītā never suffers|How does Madhva read these trials?|As līlā (लीला), play, to teach the world. Lakṣmī is ever with the Lord and never truly parted from him.|
+@Mahābhārata story
+Ādi|Idea|Bhīṣma's vow|How did Devavrata become Bhīṣma?|His father Śantanu (शन्तनु) wished to marry Satyavatī. Devavrata vowed never to rule or marry, and was named Bhīṣma (भीष्म), "the terrible vow".|
+Ādi|Idea|Vyāsa's sons|How were Dhṛtarāṣṭra and Pāṇḍu born?|When Satyavatī's sons died childless, her son Vyāsa fathered Dhṛtarāṣṭra, born blind, Pāṇḍu, born pale, and Vidura, by a maid.|
+Ādi|Idea|The Pāṇḍavas born|How were the five Pāṇḍavas born?|Under a curse Pāṇḍu could not father children. Kuntī used a mantra to call gods: Yama, Vāyu and Indra; Mādrī called the Aśvins for the twins.|
+Ādi|Idea|Karṇa's birth|Who is Karṇa, at birth?|Kuntī's son by Sūrya before her marriage, set afloat in a basket and raised by the charioteer Adhiratha.|
+Ādi|Dvaita|Bhīma and the poison|What did young Bhīma survive?|Duryodhana poisoned him and threw him in the Gaṅgā; the nāgas revived him with nectar. For Madhva it shows Vāyu's strength from birth.|
+Ādi|Idea|The house of lac|How did the Pāṇḍavas escape the first plot?|Duryodhana built a house of lac at Vāraṇāvata to burn them. Warned by Vidura, they escaped through a tunnel, Bhīma carrying the family.|
+Ādi|Idea|Hiḍimba and Baka|Which demons did Bhīma kill in the forest?|Hiḍimba, whose sister Hiḍimbā bore Bhīma's son Ghaṭotkaca, and Baka, who ate a villager each day at Ekacakrā.|
+Ādi|Idea|Draupadī's svayaṃvara|How was Draupadī won?|Arjuna, disguised as a brāhmaṇa, hit the fish target. By Kuntī's word all five brothers married her.|
+Ādi|Dvaita|Who Draupadī is|Who is Draupadī, for Madhva?|Bhāratī, Vāyu's consort, with portions of other goddesses. So she is first Bhīma's wife.|
+Sabhā|Idea|Indraprastha and the hall|What did the Pāṇḍavas build?|The city Indraprastha, and a wondrous hall made by the asura Maya, where Duryodhana fell into a pool and was laughed at.|
+Sabhā|Idea|Rājasūya and Śiśupāla|What happened at the rājasūya?|Kṛṣṇa received first honour. Śiśupāla insulted him a hundred times and was killed by his discus.|
+Sabhā|Idea|The dice game|How did the Pāṇḍavas lose everything?|Śakuni's loaded dice won Yudhiṣṭhira's kingdom, brothers, himself and Draupadī.|
+Sabhā|Idea|Draupadī's cry|What happened when Duḥśāsana pulled her sari?|She called on Kṛṣṇa, and the cloth never ended. Bhīma vowed to break Duryodhana's thigh and drink Duḥśāsana's blood.|
+Vana|Idea|Twelve years in the forest|What was the exile?|Twelve years in the forest and a thirteenth in hiding.|
+Vana|Idea|Arjuna's weapons|How did Arjuna win the Pāśupata?|By tapas, fighting Śiva disguised as a hunter, Kirāta (किरात); then he learned weapons in Indra's heaven.|
+Vana|Dvaita|Bhīma meets Hanumān|Whom did Bhīma meet seeking the saugandhika flower?|Hanumān, his elder form as Vāyu. For Madhva this is Vāyu meeting himself, a play to teach.|
+Vana|Line|The greatest wonder|अहन्यहनि भूतानि गच्छन्तीह यमालयम् शेषाः स्थावरमिच्छन्ति किमाश्चर्यमतः परम्\nWhat does it say?|Roz log Yam ke ghar jaa rahe hain, phir bhi baaki log hamesha rehna chaahte hain. Isse badi hairaani ki baat kya hai?|Mahābhārata 3.313.116
+Vana|Idea|The yakṣa's questions|What is the yakṣa praśna?|At a lake a yakṣa (यक्ष), Dharma in disguise, killed four brothers who drank without answering. Yudhiṣṭhira answered his questions and won them back.|
+Virāṭa|Idea|A year in hiding|Where did the Pāṇḍavas hide?|At King Virāṭa's court: Yudhiṣṭhira as a dice partner, Bhīma as a cook, Arjuna as the dance teacher Bṛhannalā, the twins in the stables.|
+Virāṭa|Idea|Kīcaka killed|Whom did Bhīma kill there?|Kīcaka (कीचक), the queen's brother, who harassed Draupadī.|
+Virāṭa|Idea|Arjuna unmasked|How did the year end?|The Kauravas raided Virāṭa's cattle. Arjuna, with prince Uttara, defeated them all alone.|
+Udyoga|Idea|Kṛṣṇa or his army|What did Arjuna and Duryodhana choose?|Arjuna chose Kṛṣṇa alone, unarmed; Duryodhana chose his Nārāyaṇī army.|
+Udyoga|Idea|The peace mission|What did Kṛṣṇa ask at Hastināpura?|Five villages for the Pāṇḍavas. Duryodhana refused even a needle's point of land and tried to seize him.|
+Udyoga|Dvaita|The cosmic form in court|What did Kṛṣṇa show?|His viśvarūpa (विश्वरूप), cosmic form. Only a few, Bhīṣma, Droṇa, Vidura and the sages, could bear to see it.|
+Bhīṣma|Idea|The Gītā|What comes first in the Bhīṣma parvan?|The Bhagavad Gītā, Kṛṣṇa's teaching to Arjuna as the armies stand ready.|
+Bhīṣma|Idea|Ten days of Bhīṣma|How did Bhīṣma fall?|On the tenth day Arjuna shot him from behind Śikhaṇḍin, whom Bhīṣma would not fight. He lay on a bed of arrows.|
+Droṇa|Idea|Abhimanyu|How did Abhimanyu die?|On the 13th day he broke into the cakravyūha (चक्रव्यूह) and was killed by many warriors together.|
+Droṇa|Idea|Jayadratha|What did Arjuna vow?|To kill Jayadratha before sunset the next day or enter fire. Kṛṣṇa veiled the sun, and Arjuna kept his word.|
+Droṇa|Idea|Ghaṭotkaca|How did Ghaṭotkaca die?|Karṇa used Indra's one-time śakti on him, the weapon saved for Arjuna.|
+Droṇa|Idea|"Aśvatthāmā is dead"|How did Droṇa fall?|Bhīma killed an elephant named Aśvatthāmā. Yudhiṣṭhira said "Aśvatthāmā is dead", muttering "the elephant". Droṇa laid down his arms.|
+Karṇa|Idea|Karṇa falls|How was Karṇa killed?|On the 17th day his chariot wheel sank, and Arjuna shot him at Kṛṣṇa's word.|
+Karṇa|Dvaita|Bhīma's vow kept|Did Bhīma drink Duḥśāsana's blood?|He killed Duḥśāsana and kept his vow. For Madhva, Bhīma only touched the blood to his lips to show the vow kept; he did not drink it.|
+Śalya|Idea|The mace duel|How did Duryodhana fall?|In a mace duel at the lake. At Kṛṣṇa's sign Bhīma struck his thigh, as he had vowed.|
+Śalya|Dvaita|Bhīma killed the hundred|Who killed Dhṛtarāṣṭra's sons?|Bhīma killed all of them, as Vāyu's avatāra, to end adharma.|
+Sauptika|Idea|The night raid|What did Aśvatthāmā do?|He killed the sleeping Pāñcālas and Draupadī's sons, then loosed a Brahmāstra at the unborn Parīkṣit.|
+Sauptika|Idea|Parīkṣit saved|Who saved the unborn child?|Kṛṣṇa, entering Uttarā's womb and shielding him. That child became King Parīkṣit.|
+Strī|Idea|Gāndhārī's curse|Whom did Gāndhārī curse?|Kṛṣṇa, that his clan would destroy itself in 36 years. He accepted it calmly.|
+Śānti|Idea|Bhīṣma teaches|What fills the Śānti parvan?|Bhīṣma, on his arrow bed, teaches Yudhiṣṭhira rājadharma (राजधर्म), the duty of kings, and mokṣadharma, the way to freedom.|
+Anuśāsana|Idea|The Thousand Names|Where is the Viṣṇu Sahasranāma?|In the Anuśāsana parvan, where Bhīṣma tells Yudhiṣṭhira the thousand names of Viṣṇu.|
+Anuśāsana|Idea|Bhīṣma departs|When does Bhīṣma die?|At uttarāyaṇa (उत्तरायण), the sun's northern turn, which he waited for by his boon to choose his time of death.|
+Āśvamedhika|Idea|The horse sacrifice|What does Yudhiṣṭhira perform?|An aśvamedha (अश्वमेध). Here too is the Anugītā, Kṛṣṇa's later teaching to Arjuna.|
+Āśramavāsika|Idea|Into the forest|What became of the elders?|Dhṛtarāṣṭra, Gāndhārī and Kuntī left for the forest and died in a forest fire.|
+Mausala|Idea|The Yādavas end|How did Kṛṣṇa's clan end?|Drunk at Prabhāsa, they killed each other with iron clubs grown from reeds, and Dvārakā sank into the sea.|
+Mausala|Dvaita|Kṛṣṇa's departure|Did the hunter's arrow kill Kṛṣṇa?|For Madhva, no. Kṛṣṇa's body is not made of matter and cannot be hurt; his going was a show to end his avatāra.|
+Mahāprasthānika|Idea|The last walk|How did the Pāṇḍavas leave?|They walked north toward Meru. Draupadī and four brothers fell on the way; only Yudhiṣṭhira and a dog went on.|
+Svargārohaṇa|Idea|The dog and heaven|What did Yudhiṣṭhira refuse?|To enter heaven without the dog, who was Dharma. After a glimpse of hell he found his family in heaven.|
+%Purāṇa
+@Bhāgavata story
+Canto 1|Idea|At Naimiṣa|Where is the Bhāgavata told?|In the Naimiṣa forest, where Sūta tells it to the sages led by Śaunaka.|
+Canto 1|Idea|Vyāsa's unease|Why did Vyāsa write the Bhāgavata?|After the Vedas and the Mahābhārata he still felt empty. Nārada told him to sing the Lord's glories plainly.|
+Canto 1|Idea|Parīkṣit's curse|How does Parīkṣit come to hear it?|He insulted a meditating sage and was cursed by the sage's son to die by the snake Takṣaka in seven days. He sat by the Gaṅgā, and Śuka came.|
+Canto 2|Idea|Śuka begins|What does Śuka teach first?|To fix the mind on the Lord at the hour of death, and to see the world as his cosmic body.|
+Canto 2|Line|The four verses|अहमेवासमेवाग्रे नान्यद्यत्सदसत्परम्\nWhat does it say?|Shuruaat mein sirf main hi tha. Mere siva aur kuch nahin tha.|Bhāgavata 2.9.32
+Canto 2|Idea|Catuḥślokī|What is the catuḥślokī?|Four verses the Lord taught Brahmā, said to hold the whole Bhāgavata in seed.|Bhāgavata 2.9.32 to 35
+Canto 3|Idea|Vidura and Maitreya|Who teaches creation in canto 3?|The sage Maitreya, to Vidura, who left Hastināpura before the war.|
+Canto 3|Idea|Varāha|What does Varāha do?|The Lord as a boar lifts the Earth from the ocean and kills Hiraṇyākṣa.|
+Canto 3|Idea|Kapila and Devahūti|What does Kapila teach his mother?|Sāṅkhya joined with bhakti: knowing prakṛti and puruṣa, and loving the Lord.|
+Canto 4|Idea|Dakṣa and Satī|What happens at Dakṣa's sacrifice?|Dakṣa insults Śiva; his daughter Satī gives up her body in the fire, and Śiva's Vīrabhadra destroys the rite.|
+Canto 4|Idea|Dhruva|What does Dhruva win?|Hurt by his stepmother, the child does tapas, sees Viṣṇu and is given the pole star.|
+Canto 4|Idea|Pṛthu|Who is Pṛthu?|The first true king, who milked the Earth, in the form of a cow, for all beings; she is named Pṛthvī after him.|
+Canto 5|Idea|Ṛṣabha|Who is Ṛṣabha?|A king and avatāra who ruled well, then gave up everything and wandered as a free ascetic.|
+Canto 5|Idea|Jaḍa Bharata|What happened to King Bharata?|He grew attached to a fawn, was reborn as a deer, then as Jaḍa Bharata, who lived as if dull but knew the truth.|
+Canto 6|Idea|Ajāmila|How was Ajāmila saved?|A fallen man, he called his son Nārāyaṇa at death. Viṣṇu's messengers stopped Yama's men, and he turned to the Lord.|
+Canto 6|Idea|Vṛtra|Who is Vṛtra?|A demon who fought Indra yet prayed to Hari with deep devotion as he died.|
+Canto 7|Idea|Prahlāda|What does canto 7 tell?|Prahlāda's devotion against his father Hiraṇyakaśipu, and Narasiṃha (नरसिंह) bursting from the pillar.|
+Canto 7|Dvaita|Prahlāda in the tradition|Why does Prahlāda matter to Mādhvas?|The tradition holds that Rāghavendra Tīrtha was Prahlāda in an earlier life.|
+Canto 8|Idea|Gajendra|What does Gajendra's story teach?|An elephant held by a crocodile cries to Hari, who comes on Garuḍa and frees him: surrender when strength fails.|
+Canto 8|Idea|The churning|What is the churning of the ocean?|Gods and demons churn the milk ocean with Mount Mandara on Kūrma's back. Śiva drinks the poison; Lakṣmī and amṛta rise.|
+Canto 8|Idea|Mohinī|How do the gods get the amṛta?|Viṣṇu as Mohinī charms the demons and serves the nectar to the gods.|
+Canto 8|Idea|Vāmana and Bali|What does Vāmana ask Bali for?|Three steps of land. Growing vast, he covers earth and heaven in two, and Bali offers his own head for the third.|
+Canto 9|Idea|The royal lines|What does canto 9 trace?|The solar and lunar dynasties, with Rāma's story told briefly and Paraśurāma's deeds.|
+Canto 9|Idea|Ambarīṣa|What does Ambarīṣa's story show?|Durvāsā cursed the devoted king; Viṣṇu's discus chased the sage until Ambarīṣa himself forgave him.|
+Canto 10|Idea|Birth in prison|How was Kṛṣṇa born?|To Devakī and Vasudeva in Kaṃsa's prison. Vasudeva carried him across the Yamunā to Nanda and Yaśodā in Gokula.|
+Canto 10|Idea|Childhood wonders|What deeds mark his childhood?|Killing Pūtanā, stealing butter, showing the universe in his mouth to Yaśodā, and subduing the serpent Kāliya.|
+Canto 10|Idea|Govardhana|Why did Kṛṣṇa lift Govardhana?|He stopped the worship of Indra; Indra sent storms, and Kṛṣṇa held up the hill for seven days to shelter Vraja.|
+Canto 10|Dvaita|The rāsa|How does Madhva read the rāsa?|As free of any worldly desire. The gopīs were heavenly beings born to serve the Lord.|
+Canto 10|Idea|Kaṃsa killed|How does Kṛṣṇa leave Vraja?|Akrūra brings him to Mathurā, where he kills Kaṃsa and frees his parents.|
+Canto 10|Idea|Dvārakā|What does Kṛṣṇa do as king?|He builds Dvārakā, marries Rukmiṇī and others, and welcomes his poor friend Sudāmā, whom he makes rich.|
+Canto 11|Idea|The 24 gurus|What does the avadhūta teach?|That he learned from 24 teachers in nature, such as the earth, the bee and the python.|
+Canto 11|Idea|Uddhava Gītā|What is Kṛṣṇa's last teaching?|To Uddhava: bhakti, renunciation and knowledge, before he leaves the world.|
+Canto 12|Idea|Kali yuga foretold|What does canto 12 foretell?|The kings and troubles of Kali yuga, and that chanting the Lord's name is the way in this age.|
+Canto 12|Idea|Parīkṣit's end|How does Parīkṣit die?|Having heard the Bhāgavata, he meets Takṣaka's bite in peace, his mind on the Lord.|
+Canto 12|Dvaita|Madhva's Tātparya|What does Madhva add on the Bhāgavata?|In his Bhāgavata Tātparya Nirṇaya he reads each story as proof that Hari alone is independent and all others serve him.|
