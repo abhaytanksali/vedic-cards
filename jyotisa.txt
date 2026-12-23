@@ -91,3 +91,85 @@ Steps|Idea|Three lagnas|Why read from the Moon and Sun too?|A result seen from t
 Example|Idea|A made-up chart|Read this: Cancer lagna, Jupiter in Cancer, Moon in Capricorn.|Jupiter is exalted in the 1st, a kendra: Haṃsa yoga. The Moon in the 7th faces Jupiter: gajakesarī. A wise, well-liked person.|
 Example|Idea|Same chart, Mars|Mars sits in Leo in the 2nd. What does it bring?|Mars rules the 5th and 10th for a Cancer lagna, so it is the yogakāraka. In the 2nd it brings wealth through effort and strong speech.|
 Care|Idea|Read with care|What does the tradition ask of a reader?|Read with humility, give no fear, and point to remedies of dharma: prayer, japa, charity and right action.|
+
+%Reading tools
+@Houses in depth
+1st house|Idea|Tanu bhāva (तनुभाव)|What does the 1st house show?|The body, health, nature, looks and the start of life. It is the root of the whole chart.|
+1st house|Idea|A strong lagna lord|What does a strong lagna lord give?|In a kendra or trikoṇa, in own or exalted sign, the tradition reads vitality, confidence and a life that holds together.|
+1st house|Idea|Directional strength|Which grahas are strongest by direction?|Dig bala (दिग्बल): Jupiter and Mercury in the 1st, Moon and Venus in the 4th, Saturn in the 7th, Sun and Mars in the 10th.|
+2nd house|Idea|Dhana bhāva (धनभाव)|What does the 2nd house show?|Wealth kept, family, speech, food, the face and early learning.|
+2nd house|Idea|Jupiter in the 2nd|How is Jupiter in the 2nd read?|As kind, truthful speech, family harmony and steady savings.|
+2nd house|Idea|A māraka house|What is a māraka (मारक) house?|The 2nd and 7th, the "houses of ending". The tradition watches their lords' periods for health, and never reads them alone.|
+3rd house|Idea|Sahaja bhāva (सहजभाव)|What does the 3rd house show?|Courage, younger siblings, effort, short journeys, writing and the hands.|
+3rd house|Idea|Malefics in the 3rd|How are malefics in the 3rd read?|Well. Mars or Saturn here gives drive and the will to keep going, as it is an upacaya house.|
+3rd house|Idea|Mercury in the 3rd|How is Mercury in the 3rd read?|As skill with words, writing, trade and quick hands.|
+4th house|Idea|Sukha bhāva (सुखभाव)|What does the 4th house show?|Mother, home, land, vehicles, inner peace and schooling.|
+4th house|Idea|Moon in the 4th|How is the Moon in the 4th read?|With directional strength: a settled mind, love of home and close ties with the mother.|
+4th house|Idea|The 4th lord|How is the 4th lord read?|Strong and well placed, the tradition reads a home of one's own, vehicles and a peaceful mind.|
+5th house|Idea|Putra bhāva (पुत्रभाव)|What does the 5th house show?|Children, intelligence, past merit, pūrva puṇya (पूर्वपुण्य), mantra and devotion.|
+5th house|Idea|Jupiter as kāraka|Why is Jupiter tied to the 5th?|Jupiter is the kāraka of children and wisdom. Its strength and its place from the 5th are read together with the 5th lord.|
+6th house|Idea|Ripu bhāva (रिपुभाव)|What does the 6th house show?|Enemies, debts, illness, disputes, service and daily work.|
+6th house|Idea|Malefics in the 6th|How are malefics in the 6th read?|As the power to beat rivals and obstacles. A 6th lord in the 6th, 8th or 12th can also give vipārīta rāja yoga.|
+6th house|Idea|Service and health|What else does the 6th govern?|Daily routine, service to others and the care of health; a strong 6th gives the strength to recover.|
+7th house|Idea|Kalatra bhāva (कलत्रभाव)|What does the 7th house show?|Marriage, the spouse, partners, trade and life away from home.|
+7th house|Idea|Venus and the 7th|How is marriage read?|From the 7th house and lord, Venus as kāraka for a man's chart and Jupiter for a woman's in the classical texts, and the navāṃśa. No single factor decides.|
+7th house|Idea|Read gently|How should marriage readings be given?|As tendencies the tradition reads, never as fate. Effort, choice and grace shape a marriage more than any one placement.|
+8th house|Idea|Āyur bhāva (आयुर्भाव)|What does the 8th house show?|Longevity, sudden change, hidden matters, research, inheritance and the occult.|
+8th house|Idea|Read gently|How should the 8th be read?|With care and no fear. The classics warn against declaring length of life; the 8th is read for depth, change and inner work.|
+9th house|Idea|Dharma bhāva (धर्मभाव)|What does the 9th house show?|Dharma, fortune, the father, guru, long journeys, pilgrimage and higher learning.|
+9th house|Idea|The best trikoṇa|Why is the 9th lord prized?|It is the strongest house of fortune. Its lord linked with the 10th lord is the classic dharma karmādhipati yoga.|
+9th house|Idea|Jupiter in the 9th|How is Jupiter in the 9th read?|As faith, a good guru, blessings from the father and a life guided by dharma.|
+10th house|Idea|Karma bhāva (कर्मभाव)|What does the 10th house show?|Work, status, actions in the world, authority and reputation.|
+10th house|Idea|Sun and Mars in the 10th|How are they read there?|With directional strength: leadership, energy at work and public standing.|
+10th house|Idea|The 10th lord|How is the 10th lord read for work?|Its sign, house and the grahas with it suggest the kind of work, read again in the daśāṃśa, D10.|
+11th house|Idea|Lābha bhāva (लाभभाव)|What does the 11th house show?|Gains, income, elder siblings, friends and wishes fulfilled.|
+11th house|Idea|Any graha in the 11th|How are grahas in the 11th read?|Most do well here: the tradition reads gains through what the graha signifies.|
+11th house|Idea|The 11th lord|How is the 11th lord read?|Linked with the 2nd, 5th or 9th lords it forms dhana yogas for income.|
+12th house|Idea|Vyaya bhāva (व्ययभाव)|What does the 12th house show?|Loss, expense, sleep, foreign lands, hospitals and retreats, and mokṣa.|
+12th house|Idea|Ketu in the 12th|How is Ketu in the 12th read?|As a pull toward renunciation and liberation, a classic sign of a spiritual leaning.|
+Principles|Idea|House from house|What is bhāvāt bhāvam (भावात्भावम्)?|Read a house also from itself: the 9th from the 9th, the 5th, adds to fortune; the 3rd from the 3rd, the 5th, adds to courage.|
+Principles|Idea|Lord in its own house|What does a lord in its own house do?|It protects and strengthens that house's matters.|
+Principles|Idea|Lord in a dusthāna|What does a lord in the 6th, 8th or 12th do?|It tends to bring struggle, delay or loss to its house's matters, unless it is strong or its trouble is cancelled.|
+Principles|Idea|Exchange|What is parivartana (परिवर्तन) yoga?|Two lords sitting in each other's signs: a strong bond between those two houses, good between kendras and trikoṇas.|
+%Building blocks
+@Pañcāṅga
+Five limbs|Map|Pañcāṅga (पञ्चाङ्ग)|What are the five limbs of the almanac?|Tithi, lunar day; vāra, weekday; nakṣatra; yoga; and karaṇa, half a tithi.|
+Five limbs|Term|Tithi (तिथि)|How is a tithi found?|By the Moon's distance ahead of the Sun: every 12° is one tithi, 30 in a lunar month, 15 in the bright half and 15 in the dark.|
+Five limbs|Term|Vāra (वार)|How is the weekday ruled?|Each vāra runs from sunrise to sunrise and is ruled by a graha: Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Sunday to Saturday.|
+Five limbs|Term|Yoga (योग) in the almanac|How is the almanac yoga found?|Add the Sun's and Moon's longitudes and divide by 13°20′: 27 yogas, from Viṣkambha, Prīti and Āyuṣmān to Vaidhṛti.|
+Five limbs|Term|Karaṇa (करण)|What is a karaṇa?|Half a tithi. There are 11: seven that repeat, such as Bava and Viṣṭi, and four fixed ones near the new moon.|
+Worked numbers|Idea|Sidereal from tropical|How is a tropical position made sidereal?|Subtract the ayanāṃśa. Lahiri's is about 24°13′ in 2026, so a tropical Sun at 10° Capricorn sits at about 15°47′ Sagittarius.|
+Worked numbers|Idea|A worked tithi|The Sun is at 10° Aries, the Moon at 25° Gemini. Which tithi?|The Moon is 75° ahead; 75 ÷ 12 is 6 and a part, so the 7th tithi, Śukla Saptamī, the bright seventh.|
+Worked numbers|Idea|A worked nakṣatra|The Moon is at 25° Gemini, 85° of the zodiac. Which nakṣatra?|85 ÷ 13°20′ is 6 and a part, so the 7th, Punarvasu (80° to 93°20′), in its 2nd pāda.|
+Worked numbers|Idea|A worked daśā balance|With the Moon at 85°, how much Jupiter daśā is left at birth?|Punarvasu's lord is Jupiter, 16 years. The Moon has 8°20′ of 13°20′ still to go, so 5/8 of 16: 10 years.|
+Calendar|Idea|Saṅkrānti (सङ्क्रान्ति)|What is a saṅkrānti?|The Sun's entry into a new sidereal sign. Makara saṅkrānti, its entry into Capricorn, falls around January 14 today.|
+Calendar|Idea|Lunar months|How are lunar months named?|After the nakṣatra near the full moon: Caitra after Citrā, Vaiśākha after Viśākhā, Kārttika after Kṛttikā, and so on.|
+Calendar|Idea|Adhika māsa|What is an adhika māsa?|An extra lunar month, added about every 2½ years when no saṅkrānti falls in a month, to keep the lunar year in step with the Sun.|
+Calendar|Idea|Horā (होरा)|What is a horā?|A planetary hour. The day's first horā belongs to the vāra lord, and the rest follow Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon.|
+Worked numbers|Idea|Rising times|Does each sign rise in two hours?|Only on average. Away from the equator some signs rise faster and some slower, so the lagna is worked out from local sidereal time and latitude.|
+%Timing
+@Muhūrta
+Basics|Term|Muhūrta (मुहूर्त)|What is a muhūrta?|An auspicious time chosen for a rite or new start. Also a unit: 1/30 of a day, about 48 minutes, 15 by day and 15 by night.|
+Basics|Idea|Pañcāṅga śuddhi|What is checked first?|That all five limbs are clean: a good tithi, vāra, nakṣatra, yoga and karaṇa for the act.|
+Basics|Idea|Tithis to avoid|Which tithis are usually avoided?|The riktā (रिक्ता), "empty", tithis, the 4th, 9th and 14th, and amāvāsyā for most new starts.|
+Basics|Idea|Viṣṭi karaṇa|Which karaṇa is avoided?|Viṣṭi, also called Bhadrā, for beginnings.|
+Daily times|Idea|Rāhu kāla|What is Rāhu kāla?|A daily span of about 1½ hours avoided for new starts. With a 6 AM sunrise: Mon 7:30, Sat 9, Fri 10:30, Wed 12, Thu 1:30, Tue 3, Sun 4:30.|
+Daily times|Idea|Abhijit muhūrta|What is abhijit?|The 8th muhūrta of the day, around local noon, good for most acts. Many texts leave it out on Wednesdays.|
+Personal fit|Idea|Tārā bala|What is tārā bala?|Count from one's birth nakṣatra to the day's in nines: the 3rd, 5th and 7th, vipat, pratyari and vadha, are avoided.|
+Personal fit|Idea|Candra bala|What is candra bala?|The Moon's transit should not be 6th, 8th or 12th from the natal Moon on the chosen day.|
+Personal fit|Idea|Lagna for the act|What is checked in the muhūrta chart?|A strong lagna for the act, benefics in kendras and trikoṇas, and the 8th house empty.|
+Uses|Idea|Nakṣatras for marriage|Which nakṣatras are favoured for marriage?|Among them Rohiṇī, Mṛgaśira, Maghā, Uttara Phalgunī, Hasta, Svātī, Anurādhā, Mūla, Uttara Āṣāḍhā, Uttara Bhādrapadā and Revatī.|
+Uses|Idea|Gṛha praveśa|What is checked for entering a new home?|Fixed nakṣatras such as Rohiṇī and the three Uttaras, a fixed lagna, and Jupiter and Venus not combust.|
+Uses|Idea|Vidyārambha|What is checked to begin study?|A day of Mercury, Jupiter or Venus, a clear tithi, and nakṣatras such as Aśvinī, Punarvasu, Hasta, Citrā, Svātī or Śravaṇa.|
+Uses|Idea|Dharma first|What does the tradition put above muhūrta?|Devotion and right action. A muhūrta helps an act; it does not replace prayer or make a wrong act right.|
+@Matching
+Eight points|Map|Aṣṭakūṭa (अष्टकूट)|What is aṣṭakūṭa matching?|Eight factors compared from the couple's Moon nakṣatras, for 36 points in all.|
+Eight points|Map|The eight and their points|What are the eight kūṭas?|Varṇa 1, vaśya 2, tārā 3, yoni 4, graha maitrī 5, gaṇa 6, bhakūṭa 7 and nāḍī 8.|
+Eight points|Idea|The usual threshold|How many points are wanted?|18 of 36 is the usual minimum, with more held better. The points are one guide among many.|
+Factors|Term|Gaṇa (गण)|What is gaṇa?|Temperament by nakṣatra: deva, divine, manuṣya, human, or rākṣasa, fierce. Like or friendly gaṇas match best.|
+Factors|Term|Nāḍī (नाडी)|What is nāḍī?|Three groups, ādi, madhya and antya. The same nāḍī for both gives 0 points, nāḍī doṣa, the most weighed fault.|
+Factors|Idea|Bhakūṭa|What is bhakūṭa doṣa?|When the two Moon signs are 2-12, 5-9 or 6-8 from each other.|
+Factors|Idea|Yoni and graha maitrī|What do yoni and graha maitrī look at?|Yoni: nature by the nakṣatra's animal. Graha maitrī: friendship between the lords of the two Moon signs.|
+Kuja doṣa|Term|Maṅgala doṣa (मङ्गलदोष)|What is maṅgala doṣa?|Mars in certain houses: many South Indian texts count the 1st, 2nd, 4th, 7th, 8th and 12th; many North Indian ones leave out the 2nd.|
+Kuja doṣa|Idea|Cancellation|When is maṅgala doṣa cancelled?|Often when both charts have it, or Mars is in its own or exalted sign, among other rules the texts give.|
+Whole picture|Idea|Beyond the points|What else do families weigh?|Each chart's 7th house, Venus, the navāṃśa and the running daśās, and above all the two people themselves.|
