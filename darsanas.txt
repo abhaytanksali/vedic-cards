@@ -1,0 +1,54 @@
+# Line format: milestone|kind|title|question|answer|source|sanskrit|hindi. Title and answer make the learning card; question and answer the check card. A line starting with % names a section of texts.
+#Six Darśanas|eye
+%Sāṅkhya Yoga
+@Overview
+The six|Term|Darśana (दर्शन)|What is a darśana?|"A way of seeing": a school of philosophy with its own sūtra text, means of knowledge and goal.|
+The six|Map|Six āstika schools|What are the six schools?|Three pairs: Sāṅkhya and Yoga, Nyāya and Vaiśeṣika, Pūrva Mīmāṃsā and Vedānta. They accept the Veda's authority, so they are āstika (आस्तिक).|
+The six|Idea|The nāstika schools|Which schools reject the Veda?|The nāstika (नास्तिक) schools: Buddhist, Jaina and Cārvāka, the materialists.|
+The six|Term|Pramāṇa (प्रमाण)|What is a pramāṇa?|A means of valid knowledge. Schools differ on how many: perception, inference, word, comparison, presumption and non-perception.|
+The six|Dvaita|Madhva's three pramāṇas|How many does Madhva accept?|Three: pratyakṣa (प्रत्यक्ष), perception; anumāna (अनुमान), inference; and āgama (आगम), scripture. The others fit inside these.|
+@Sāṅkhya
+Two realities|Idea|Kapila's school|Who founded Sāṅkhya?|The sage Kapila (कपिल). Its oldest surviving text is Īśvarakṛṣṇa's Sāṅkhya Kārikā.|
+Two realities|Map|Puruṣa and prakṛti|What two realities does it teach?|Puruṣa (पुरुष), many pure conscious selves, and prakṛti (प्रकृति), one unconscious nature from which all else comes.|
+Two realities|Map|Three guṇas|What are the three guṇas?|Sattva (सत्त्व), light and clarity; rajas (रजस्), activity; tamas (तमस्), heaviness. Their balance is prakṛti at rest.|
+Twenty five|Map|Twenty five tattvas|What do the 25 tattvas list?|Puruṣa, prakṛti, intellect, ego, mind, ten senses, five subtle elements and five gross elements.|
+Twenty five|Idea|Effect is in the cause|What is satkāryavāda?|The effect already exists in its cause, as oil in the sesame seed. Nothing new comes from nothing.|
+Twenty five|Idea|Lame and blind|How do puruṣa and prakṛti work together?|Like a lame man riding a blind man: puruṣa sees but cannot move, prakṛti moves but cannot see.|
+Freedom|Term|Kaivalya (कैवल्य)|What is freedom in Sāṅkhya?|Kaivalya, aloneness: the self knows it was never prakṛti, and nature stops dancing for it, like a dancer once seen.|
+Freedom|Dvaita|Madhva on Sāṅkhya|What does Madhva take and reject?|He accepts real prakṛti and the guṇas, but rejects a world from unconscious nature alone. Prakṛti moves only by the Lord's will.|
+@Yoga
+The text|Idea|Patañjali's sūtras|What is the root text of Yoga?|Patañjali's (पतञ्जलि) Yoga Sūtra, 196 sūtras in four pādas, with Vyāsa's commentary.|
+The text|Line|What yoga is|योगश्चित्तवृत्तिनिरोधः\nWhat does it say?|Mann ki halchal ko rok dena hi yog hai.|Yoga Sūtra 1.2
+The text|Line|Then the seer|तदा द्रष्टुः स्वरूपेऽवस्थानम्\nWhat does it say?|Tab dekhne waala apne asli roop mein tik jaata hai.|Yoga Sūtra 1.3
+Eight limbs|Map|Aṣṭāṅga (अष्टाङ्ग)|What are the eight limbs?|Yama, niyama, āsana, prāṇāyāma, pratyāhāra, dhāraṇā, dhyāna and samādhi.|
+Eight limbs|Idea|Yama and niyama|What are the first two limbs?|Yama: non-violence, truth, not stealing, continence, not grasping. Niyama: cleanliness, contentment, austerity, study and surrender to Īśvara.|
+Eight limbs|Idea|Īśvara in Yoga|Who is Īśvara here?|A special puruṣa never touched by affliction or karma, the first teacher, named by Oṃ.|Yoga Sūtra 1.24
+Eight limbs|Dvaita|Madhva on Yoga|How does Madhva use yoga?|Meditation and its disciplines serve bhakti and knowledge of Viṣṇu. Īśvara is not one puruṣa among many but the Lord of all.|
+%Nyāya Vaiśeṣika
+@Nyāya
+Logic|Idea|Gautama's school|What is Nyāya?|The school of logic and debate, from Gautama's (गौतम) Nyāya Sūtra, with commentaries by Vātsyāyana and Uddyotakara.|
+Logic|Map|Four pramāṇas|What means of knowledge does Nyāya accept?|Four: perception, inference, comparison, upamāna (उपमान), and testimony, śabda (शब्द).|
+Logic|Map|Five step proof|What is the five step inference?|The hill has fire; because it has smoke; where there is smoke there is fire, as in a kitchen; the hill has such smoke; so the hill has fire.|
+Logic|Term|Vyāpti (व्याप्ति)|What is vyāpti?|The fixed link between the mark and what it shows, like smoke and fire. Inference stands on it.|
+God|Idea|Proving God|What does Nyāya argue about Īśvara?|The world is an effect, like a pot, so it needs a maker who knows all: Īśvara. Udayana's Nyāya Kusumāñjali sets this out.|
+Later|Idea|Navya Nyāya|What is Navya Nyāya?|New Logic, from Gaṅgeśa's 14th century Tattvacintāmaṇi, with exact technical language used by every later school.|
+@Vaiśeṣika
+Categories|Idea|Kaṇāda's school|What is Vaiśeṣika?|The school of categories and atoms, from Kaṇāda's (कणाद) Vaiśeṣika Sūtra.|
+Categories|Map|Seven padārthas|What are the categories?|Substance, quality, action, universal, particularity, inherence, and later absence.|
+Categories|Idea|Atoms|What is the world made of?|Eternal paramāṇu (परमाणु), atoms, of earth, water, fire and air, joined in pairs and triads at creation.|
+Categories|Term|Viśeṣa (विशेष)|What is viśeṣa?|The ultimate particularity that makes each atom or self distinct. The school is named for it.|
+Madhva|Dvaita|Madhva and the logicians|What does Madhva share with Nyāya?|A real world and real difference. He rejects that God can be proved by inference alone; only scripture shows him.|
+Madhva|Dvaita|Viśeṣa in Madhva|How does Madhva use viśeṣa?|Differently: viśeṣa lets one thing have aspects without being split, such as the Lord and his qualities, which are one with him.|
+%Mīmāṃsā
+@Pūrva Mīmāṃsā
+The school|Idea|Jaimini's school|What is Pūrva Mīmāṃsā?|"Prior enquiry" into the Veda's rites, from Jaimini's (जैमिनि) sūtras, with Śabara's commentary.|
+The school|Line|The first sūtra|अथातो धर्मजिज्ञासा\nWhat does it say?|Ab, isliye, dharm ko jaanne ki ichha karo.|Mīmāṃsā Sūtra 1.1.1
+The school|Idea|Dharma from the Veda|What is dharma for Mīmāṃsā?|What the Veda enjoins, codanā (चोदना), for a good result. Reason cannot find it alone.|
+The school|Idea|The Veda is eternal|What is the Veda for Mīmāṃsā?|Eternal and authorless, apauruṣeya (अपौरुषेय), and self-valid. Its sentences are chiefly commands to act.|
+Two lines|Idea|Kumārila and Prabhākara|What are its two schools?|Bhāṭṭa, from Kumārila Bhaṭṭa, with six pramāṇas; and Prābhākara, from Prabhākara, with five.|
+Two lines|Term|Apūrva (अपूर्व)|What is apūrva?|The unseen force a rite creates, which later gives its fruit, even heaven, without needing a god.|
+Madhva|Dvaita|What Madhva keeps|What does Madhva take from Mīmāṃsā?|The Veda is eternal, authorless and self-valid, and its rules of reading texts.|
+Madhva|Dvaita|What he rejects|What does Madhva reject in it?|That the Veda is mainly about rites and needs no God. Its rites point to Viṣṇu, who gives every fruit; apūrva is not needed.|
+@Vedānta in brief
+Uttara Mīmāṃsā|Idea|The last darśana|What is Vedānta among the six?|Uttara Mīmāṃsā, "later enquiry", into Brahman, from the Brahma Sūtra. Its schools include Advaita, Viśiṣṭādvaita and Dvaita.|
+Uttara Mīmāṃsā|Dvaita|Madhva's place|Where does Madhva stand?|Dvaita, or Tattvavāda: five real differences, the Lord supreme, souls in grades, and bhakti with knowledge as the way.|

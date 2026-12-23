@@ -1,0 +1,75 @@
+# Line format: milestone|kind|title|question|answer|source|sanskrit|hindi. Title and answer make the learning card; question and answer the check card. A line starting with % names a section of texts.
+#Itihāsa Purāṇa|crown
+%Itihāsa
+@Overview
+What they are|Term|Itihāsa (इतिहास)|What does itihāsa mean?|"So indeed it was": the two great epics, the Mahābhārata and the Rāmāyaṇa, told as what truly happened.|
+What they are|Line|The fifth Veda|इतिहासपुराणं पञ्चमं वेदानां वेदम्\nWhat does it say?|Itihaas aur Puraan Vedon mein paanchva Ved hain.|Chāndogya 7.1.2
+What they are|Dvaita|What counts as scripture|Which texts does Madhva count as true scripture?|The four Vedas, the Pañcarātra, the Mahābhārata, the original Rāmāyaṇa, and the Purāṇas that agree with them.|
+What they are|Line|The list Madhva quotes|ऋगादयश्च चत्वारः पञ्चरात्रं च भारतम् मूलरामायणं चैव\nWhat does it say?|Rigved aadi chaaron Ved, Panchraatra, Mahaabhaarat aur mool Raamaayan, yahi shaastra hain.|Skanda, quoted by Madhva
+What they are|Dvaita|Why the epics matter|Why read the epics after the Veda?|They open the Veda's meaning for all, in stories. For Madhva they teach the same Lord and the same order of souls as the Veda.|
+@Mahābhārata
+The text|Idea|The great epic|What is the Mahābhārata?|Vyāsa's epic of about 100,000 verses in eighteen parvan (पर्वन्), books, on the war of the Pāṇḍavas and Kauravas, and on dharma.|
+The text|Line|All is here|यदिहास्ति तदन्यत्र यन्नेहास्ति न तत्क्वचित्\nWhat does it say?|Jo yahaan hai, woh aur jagah bhi hai. Jo yahaan nahin hai, woh kaheen nahin hai.|Mahābhārata 1.56.33
+The text|Idea|Inside it|What famous texts are inside it?|The Bhagavad Gītā (Bhīṣma parvan), the Viṣṇu Sahasranāma (Anuśāsana parvan), Vidura nīti, and the Nala and Sāvitrī stories.|
+The text|Line|Where dharma is|यतो धर्मस्ततो जयः\nWhat does it say?|Jahaan dharm hai, wahaan jeet hai.|Mahābhārata 6.41.55
+Madhva's reading|Dvaita|Tātparya Nirṇaya|What did Madhva write on it?|The Mahābhārata Tātparya Nirṇaya (महाभारततात्पर्यनिर्णय), the epic's final meaning in 32 chapters, from Rāma's story through Kṛṣṇa's.|
+Madhva's reading|Dvaita|Three ways to read it|In how many ways is it read?|Three, as it starts in three places: as history (from Āstīka), as moral teaching (from Manu) and as the Lord's glory (from Uparicara).|
+Madhva's reading|Dvaita|Kṛṣṇa is the centre|What is its one aim, for Madhva?|To show Kṛṣṇa, Viṣṇu, as highest, with every hero and every event serving that end.|
+Madhva's reading|Dvaita|Bhīma is Vāyu|Who is the hero after Kṛṣṇa?|Bhīma (भीम), the second form of Vāyu, chief of souls, who kills Duryodhana and carries out the Lord's will.|
+Madhva's reading|Dvaita|The Pāṇḍavas as gods|Who are the Pāṇḍavas, for Madhva?|Gods come down: Yudhiṣṭhira is Yama, Bhīma Vāyu, Arjuna Indra, the twins the Aśvins; Draupadī holds several goddesses.|
+Madhva's reading|Dvaita|The Kauravas as demons|Who is Duryodhana, for Madhva?|Kali (कलि) himself, the demon of the age, with his brothers as asuras; hatred of Kṛṣṇa marks them.|
+Key people|Idea|Bhīṣma|Who is Bhīṣma?|The grandsire, who vowed never to marry or rule. On his bed of arrows he taught Yudhiṣṭhira dharma and the Thousand Names of Viṣṇu.|
+Key people|Idea|Vidura|Who is Vidura?|The wise half brother of Dhṛtarāṣṭra, Yama born on earth, whose counsel the blind king ignored.|
+Key people|Idea|Karṇa|Who is Karṇa?|Kuntī's first son, raised by a charioteer, generous and brave, but on the side of adharma (अधर्म) by his own choice.|
+@Rāmāyaṇa
+The text|Idea|Vālmīki's epic|What is the Rāmāyaṇa?|The ādi kāvya (आदिकाव्य), first poem, by Vālmīki: Rāma's life in seven kāṇḍa (काण्ड), books, in about 24,000 verses.|
+The text|Line|The first verse|मा निषाद प्रतिष्ठां त्वमगमः शाश्वतीः समाः\nWhat does it say?|Hey shikaari, tujhe kabhi bhi shaanti aur maan nahin milega.|Rāmāyaṇa 1.2.15
+The text|Idea|Born of grief|How was the first verse born?|Vālmīki saw a hunter kill one of a pair of birds. His śoka (शोक), grief, became śloka (श्लोक), verse.|
+The text|Map|Seven books|What are the seven kāṇḍas?|Bāla, Ayodhyā, Araṇya, Kiṣkindhā, Sundara, Yuddha and Uttara.|
+The text|Line|Dharma in a body|रामो विग्रहवान् धर्मः\nWhat does it say?|Raam dharm ka shareer roop hain.|Rāmāyaṇa 3.37.13
+Madhva's reading|Dvaita|Rāma is Viṣṇu himself|Who is Rāma, for Madhva?|Viṣṇu himself, full and flawless. His grief at losing Sītā is a show, to teach and to mislead the wicked.|
+Madhva's reading|Dvaita|Sītā is Lakṣmī|Who is Sītā?|Lakṣmī, never truly touched by Rāvaṇa. He carried off only a likeness, while the true Sītā stayed with Agni.|
+Madhva's reading|Dvaita|Hanumān is Vāyu|Who is Hanumān?|The first form of Vāyu (वायु), chief of souls and Rāma's greatest devotee. His bhakti is the model for every Mādhva.|
+Madhva's reading|Dvaita|Mūla Rāmāyaṇa|What is the "original Rāmāyaṇa"?|An original version Madhva names as scripture, now lost. The Vālmīki text is honoured where it agrees with it.|
+Key moments|Idea|Sundara kāṇḍa|Why is the Sundara kāṇḍa loved?|It tells Hanumān's leap to Laṅkā and his finding of Sītā. It is read for strength and in hard times.|
+%Purāṇa
+@Overview
+What they are|Term|Purāṇa (पुराण)|What is a Purāṇa?|"Ancient": a text of the Lord's deeds, creation and the ages, told so all can hear.|
+What they are|Map|Five marks|What five subjects does a Purāṇa cover?|Pañca lakṣaṇa (पञ्चलक्षण): sarga, creation; pratisarga, re-creation; vaṃśa, lineages; manvantara, the ages of Manus; and vaṃśānucarita, stories of the kings.|
+What they are|Map|Eighteen great Purāṇas|How many great Purāṇas are there?|Eighteen mahāpurāṇa (महापुराण), such as the Viṣṇu, Bhāgavata, Nārada, Garuḍa, Padma, Varāha, Śiva, Skanda, Liṅga and Brahmāṇḍa, with eighteen lesser upapurāṇas.|
+Three kinds|Map|Sāttvika, rājasa, tāmasa|How does the Padma Purāṇa sort them?|By guṇa: six sāttvika (Viṣṇu, Nārada, Bhāgavata, Garuḍa, Padma, Varāha), six rājasa and six tāmasa.|
+Three kinds|Dvaita|Which are fully reliable|Which Purāṇas does Madhva follow?|Chiefly the sāttvika ones, which praise Viṣṇu. Other passages are taken only where they agree with the Veda.|
+Three kinds|Dvaita|Puzzling passages|How are passages that praise other gods read?|As praise of those gods as servants of Viṣṇu, or as said to mislead the unworthy. They never undo the Veda.|
+@Bhāgavata
+The text|Idea|Śrīmad Bhāgavatam|What is the Bhāgavata?|The best loved Purāṇa: twelve skandha (स्कन्ध), cantos, of about 18,000 verses, told by Śuka to king Parīkṣit in his last seven days.|
+The text|Line|The first verse|जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्\nWhat does it say?|Jisse is sansaar ka janm aadi hota hai, jo sab jaanta hai aur apne aap mein swatantra hai.|Bhāgavata 1.1.1
+The text|Line|Kṛṣṇa is the Lord himself|कृष्णस्तु भगवान्स्वयम्\nWhat does it say?|Krishna toh khud Bhagwaan hain.|Bhāgavata 1.3.28
+The text|Idea|The tenth canto|What is in the tenth skandha?|Kṛṣṇa's life: his birth, childhood in Vraja, the rāsa, the killing of Kaṃsa and his life in Dvārakā.|
+The text|Idea|Uddhava Gītā|What is the Uddhava Gītā?|Kṛṣṇa's last teaching to Uddhava in the eleventh canto, on bhakti, renunciation and knowledge.|
+Madhva's reading|Dvaita|Bhāgavata Tātparya|What did Madhva write on it?|The Bhāgavata Tātparya Nirṇaya (भागवततात्पर्यनिर्णय), notes on hard verses, citing many lost texts to show the Lord's supremacy and difference.|
+Madhva's reading|Dvaita|Its gist|What is its gist, for Madhva?|That Hari is supreme, souls serve him, and bhakti with right knowledge wins his grace.|
+Stories|Idea|Prahlāda|What does Prahlāda's story teach?|A boy's steady devotion to Hari through his father Hiraṇyakaśipu's cruelty, until Narasiṃha (नरसिंह) came out of a pillar.|
+Stories|Idea|Gajendra|What is Gajendra mokṣa?|An elephant king caught by a crocodile cried to Hari, who came on Garuḍa and freed him.|
+Stories|Idea|Dhruva|What does Dhruva's story teach?|A five year old's tapas won him Viṣṇu's sight and the pole star's place.|
+@Other Purāṇas
+Viṣṇu Purāṇa|Idea|The Viṣṇu Purāṇa|What is the Viṣṇu Purāṇa?|Parāśara's teaching to Maitreya: creation, the ages, Dhruva and Prahlāda, and Kṛṣṇa's life, all as Viṣṇu's work.|
+Viṣṇu Purāṇa|Line|All is Viṣṇu's|विष्णोः सकाशादुद्भूतं जगत्तत्रैव च स्थितम्\nWhat does it say?|Yeh sansaar Vishnu se paida hua aur unhi mein tika hai.|Viṣṇu Purāṇa 1.1.31
+Other sāttvika|Idea|Garuḍa Purāṇa|What is the Garuḍa Purāṇa known for?|Viṣṇu's teaching to Garuḍa; its later part, the Preta kalpa, on death and the rites for the dead, read in the days after a death.|
+Other sāttvika|Idea|Nārada and Padma|What do the Nārada and Padma Purāṇas hold?|Devotion and vows, Ekādaśī's glory, holy places, and the Padma's sorting of Purāṇas by guṇa.|
+Other sāttvika|Idea|Varāha Purāṇa|What is the Varāha Purāṇa?|The Boar avatāra's teaching to Bhū Devī, on worship, vows and holy places.|
+Avatāras|Map|Ten avatāras|What are the ten main avatāras?|Daśāvatāra (दशावतार): Matsya, Kūrma, Varāha, Narasiṃha, Vāmana, Paraśurāma, Rāma, Kṛṣṇa, Buddha and Kalki.|
+Avatāras|Dvaita|Every avatāra is full|Are some avatāras partial, for Madhva?|No. Each is Viṣṇu himself, complete, with no difference between the forms.|
+%Pañcarātra
+@The Āgama
+What it is|Term|Pañcarātra (पञ्चरात्र)|What is the Pañcarātra?|The Vaiṣṇava āgama (आगम), sacred texts on worship, temples, images, mantras and meditation on Nārāyaṇa.|
+What it is|Idea|Why "five nights"|Why is it called Pañcarātra?|By tradition Nārāyaṇa taught it over five nights; others read "rātra" as knowledge, of five kinds.|
+What it is|Idea|Three gems|Which Saṃhitās are its three gems?|The Sātvata, Pauṣkara and Jayākhya Saṃhitās. The Ahirbudhnya and Lakṣmī Tantra are also well known.|
+What it is|Map|Four parts|What do its texts cover?|Jñāna, knowledge; yoga, meditation; kriyā, building temples and images; and caryā, daily worship and festivals.|
+Madhva's reading|Dvaita|Scripture like the Veda|Is the Pañcarātra scripture for Madhva?|Yes, with the Vedas and the epics, as Nārāyaṇa's own teaching. It is not to be doubted.|
+Madhva's reading|Dvaita|Vyūha forms|What are the vyūha forms?|Vāsudeva, Saṅkarṣaṇa, Pradyumna and Aniruddha: forms of the Lord in creation. For Madhva they are all the one full Lord.|
+Madhva's reading|Dvaita|Tantrasāra|How does Madhva use the Pañcarātra?|In his Tantrasāra Saṅgraha (तन्त्रसारसङ्ग्रह), on mantras, image worship and temples, drawn from it.|
+@In practice
+Worship|Idea|The image is his seat|How is the temple image worshipped?|As the Lord's seat after prāṇa pratiṣṭhā (प्राणप्रतिष्ठा). For Madhva, the Lord is present in it, but the image is not the Lord.|
+Worship|Idea|Udupi Kṛṣṇa|How is Kṛṣṇa worshipped at Udupi?|By the eight maṭhas in turn, through the paryāya (पर्याय), in the way Madhva set, rooted in Pañcarātra rites.|
+Worship|Idea|Mudrā and tapta|What is taptamudrā dhāraṇa?|Being marked with the heated conch and discus of Viṣṇu, a Pañcarātra rite Mādhvas take, often on Ekādaśī of Āṣāḍha.|
+Worship|Idea|Festivals|Which festivals come from these texts?|Kṛṣṇa Janmāṣṭamī, Rāma Navamī, Narasiṃha Jayantī and the Ekādaśīs, with their stories told in the Purāṇas.|

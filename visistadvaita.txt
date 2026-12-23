@@ -1,0 +1,48 @@
+# Line format: milestone|kind|title|question|answer|source|sanskrit|hindi. Title and answer make the learning card; question and answer the check card. A line starting with % names a section of texts.
+#Viśiṣṭādvaita|flower
+%Rāmānuja
+@Before him
+Āḻvārs|Term|Āḻvār (आऴ्वार्)|Who are the Āḻvārs?|Twelve Tamil saint poets, "those immersed" in Viṣṇu, whose 4,000 hymns form the Nālāyira Divya Prabandham.|
+Āḻvārs|Idea|Nammāḻvār|Who is the greatest Āḻvār?|Nammāḻvār (नम्माऴ्वार्), whose Tiruvāymoḻi is called the Tamil Veda, sung beside the Sanskrit one.|
+Teachers|Idea|Nāthamuni|What did Nāthamuni do?|In the 10th century he gathered the lost hymns of the Āḻvārs and set them to music for temple worship.|
+Teachers|Idea|Yāmuna|Who was Yāmunācārya?|Nāthamuni's grandson, also called Āḷavandār, whose Siddhitraya and Āgama Prāmāṇya laid the ground of the school.|
+@His life
+Early years|Idea|Born at Śrīperumbudūr|When and where was Rāmānuja born?|At Śrīperumbudūr near Kāñcī, by tradition in 1017, living some 120 years.|
+Early years|Idea|First teacher|Why did he leave his first teacher?|Yādavaprakāśa taught a form of Advaita and read Upaniṣad verses in ways Rāmānuja could not accept, such as calling the Lord's eyes like a monkey's rear.|
+Early years|Idea|Yāmuna's three fingers|What did Yāmuna's body show him?|Yāmuna died before they met; three fingers stayed bent, for three wishes. Rāmānuja vowed to fulfil them, and the fingers opened.|
+Śrīraṅgam|Idea|Head at Śrīraṅgam|Where did he lead from?|Śrīraṅgam (श्रीरङ्गम्), the great Raṅganātha temple, where he became a renunciant and ordered the temple's worship.|
+Śrīraṅgam|Idea|The secret mantra|What did he do with the mantra from Tirukkoṭṭiyūr?|His teacher told him to keep it secret. He shouted it from the temple tower so all could be saved, ready to suffer for it himself.|
+Śrīraṅgam|Idea|Exile in Melkote|Why did he go to Melkote?|A Cōḻa king who favoured Śiva persecuted him. He stayed years at Melkoṭe in Karnataka and won the Hoysaḷa king Viṣṇuvardhana.|
+@His works
+Commentaries|Idea|Śrī Bhāṣya|What is his chief work?|The Śrī Bhāṣya (श्रीभाष्य) on the Brahma Sūtra, the school's main text.|
+Commentaries|Idea|Gītā Bhāṣya|What did he write on the Gītā?|The Gītā Bhāṣya, showing the Gītā as teaching bhakti and surrender to Nārāyaṇa.|
+Other works|Idea|Vedārtha Saṅgraha|What is the Vedārtha Saṅgraha?|His summary of the Upaniṣads' meaning, and the best first text to read.|
+Other works|Idea|Three prose hymns|What are the Gadyatraya?|Three prose works of surrender: Śaraṇāgati, Śrīraṅga and Vaikuṇṭha Gadya.|
+%The teaching
+@Three realities
+Tattvatraya|Map|Three reals|What three realities does it teach?|Cit (चित्), conscious souls; acit (अचित्), matter; and Īśvara (ईश्वर), the Lord. All three are real and eternal.|
+Tattvatraya|Term|Viśiṣṭādvaita (विशिष्टाद्वैत)|What does the name mean?|"Oneness of the qualified": Brahman is one, but qualified by souls and matter, as their inner self.|
+Body and soul|Term|Śarīra śarīrī (शरीरशरीरी)|What is the body and soul bond?|The world and souls are the Lord's body; he is their soul. A body exists only for, is held by and serves its soul.|
+Body and soul|Line|He whose body is the soul|यस्यात्मा शरीरम्\nWhat does it say?|Jiska shareer aatma hai.|Bṛhadāraṇyaka 3.7.22
+Body and soul|Term|Apṛthak siddhi (अपृथक्सिद्धि)|What is apṛthak siddhi?|Inseparability: souls and matter can never exist apart from the Lord, as a quality cannot from what it qualifies.|
+Body and soul|Idea|Tat tvam asi read their way|How does Rāmānuja read "you are that"?|"That" is the Lord as cause; "you" is the Lord as the soul's inner self. The sentence names one Lord with two modes.|Chāndogya 6.8.7
+The Lord|Idea|Nārāyaṇa with Śrī|Who is the Lord?|Nārāyaṇa with Śrī, Lakṣmī, full of auspicious qualities, free of every flaw, the cause of all.|
+The Lord|Map|Five forms|In what forms does the Lord appear?|Para, the highest in Vaikuṇṭha; vyūha, four forms; vibhava, avatāras; antaryāmin, the one within; arcā (अर्चा), the temple image.|
+The Lord|Idea|Real change|How does Brahman become the world?|By real change, pariṇāma (परिणाम), of his body, from subtle to gross. He himself stays untouched by its flaws.|
+@The path
+Means|Term|Bhakti (भक्ति)|What is bhakti for Rāmānuja?|Loving meditation, unbroken like oil poured, upāsanā (उपासना), grown from knowledge and work.|
+Means|Term|Prapatti (प्रपत्ति)|What is prapatti?|Surrender, śaraṇāgati (शरणागति): taking the Lord alone as the means, for those who cannot do bhakti yoga.|
+Means|Line|The last verse|सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज\nWhat does it say?|Saare dharmon ko chhodkar sirf meri sharan mein aa jao.|Gītā 18.66
+Freedom|Idea|Mokṣa|What is freedom here?|The soul goes to Vaikuṇṭha and enjoys the Lord, like him in bliss, yet ever his servant, never one with him.|
+@Madhva's reply
+Agreement|Madhva|Where they agree|What do Madhva and Rāmānuja share?|The world and souls are real, Nārāyaṇa is highest and full of qualities, freedom is serving him, and Advaita is wrong.|
+Difference|Madhva|Not one with a body|Where does Madhva part from Rāmānuja?|Calling souls and matter the Lord's body makes them part of Brahman, so Brahman would share their change and sorrow. They are wholly other.|
+Difference|Madhva|No change in the Lord|How does Madhva answer real change?|The Lord does not change into the world, even through a body. Prakṛti, a separate reality, changes under his will.|
+Difference|Madhva|Grades in freedom|What else does Madhva add?|Freed souls differ forever in bliss, tāratamya (तारतम्य), and some souls are never freed. Rāmānuja holds all freed souls equal.|
+%After him
+@Two schools
+Split|Idea|Two schools|How did his followers divide?|Into Vaḍakalai, northern, and Teṅkalai, southern, in the 14th century.|
+Split|Idea|Monkey and cat|What is the famous image?|Vaḍakalai: the soul holds the Lord as a baby monkey holds its mother. Teṅkalai: the Lord carries the soul as a cat carries its kitten.|
+Teachers|Idea|Vedānta Deśika|Who led the Vaḍakalai?|Vedānta Deśika (वेदान्तदेशिक), poet and philosopher, author of the Rahasyatrayasāra and the Śatadūṣaṇī against Advaita.|
+Teachers|Idea|Piḷḷai Lokācārya|Who shaped the Teṅkalai?|Piḷḷai Lokācārya, whose Śrīvacana Bhūṣaṇa stresses grace, and later Maṇavāḷa Māmuni.|
+Today|Idea|Melkote and Śrīraṅgam|Where does the tradition live today?|In Śrīraṅgam, Tirupati, Kāñcī and Melkoṭe, in the Śrīvaiṣṇava families and in the Ahobila and other maṭhas.|
