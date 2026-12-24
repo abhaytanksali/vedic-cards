@@ -1,0 +1,53 @@
+# Line format: milestone|kind|title|question|answer|source|sanskrit|hindi. Title and answer make the learning card; question and answer the check card. A line starting with % names a section of texts.
+#Sanskrit basics|translate
+%Script
+@Devanagari
+How it works|Term|Devanāgarī (देवनागरी)|What kind of script is Devanāgarī?|An abugida: each consonant letter carries a built-in "a", changed by vowel signs. It is written left to right, hanging from a top line.|
+How it works|Idea|One sound, one letter|Why is Sanskrit spelling regular?|Each letter stands for one sound, so a word is read exactly as written.|
+How it works|Term|IAST|What is IAST?|The scheme used on these cards to write Sanskrit in Roman letters, with marks: ā, ṛ, ṭ, ṇ, ś, ṣ, ṃ, ḥ.|
+Vowels|Map|Short and long vowels|What are the simple vowels?|अ a, आ ā, इ i, ई ī, उ u, ऊ ū, ऋ ṛ, ॠ ṝ, ऌ ḷ. Long vowels last twice as long.|
+Vowels|Map|Compound vowels|What are the compound vowels?|ए e, ऐ ai, ओ o, औ au. In Sanskrit e and o are always long.|
+Vowels|Term|Mātrā (मात्रा)|What is a mātrā?|The vowel sign added to a consonant: का kā, कि ki, की kī, कु ku, के ke, को ko.|
+Consonants|Map|Five groups|How are the stop consonants arranged?|In five rows by place in the mouth: throat क, palate च, roof ट, teeth त, lips प, each with five sounds.|
+Consonants|Map|Inside a row|What are the five sounds in a row?|Plain, aspirated, voiced, voiced aspirated, and nasal: क ka, ख kha, ग ga, घ gha, ङ ṅa.|
+Consonants|Idea|Retroflex sounds|What are ṭ, ḍ, ṇ?|Sounds made with the tongue curled back to the roof: ट ṭa, ड ḍa, ण ṇa, unlike the dental त ta, द da, न na.|
+Consonants|Map|The rest|What are the other consonants?|Semivowels य ya, र ra, ल la, व va; sibilants श śa, ष ṣa, स sa; and ह ha.|
+Signs|Term|Anusvāra (अनुस्वार)|What is the anusvāra?|The dot above, ṃ, a nasal sound that takes the colour of the next consonant: संस्कृत saṃskṛta.|
+Signs|Term|Visarga (विसर्ग)|What is the visarga?|The two dots, ḥ, a breath after a vowel, echoing it: रामः rāmaḥ sounds "rāmaha".|
+Signs|Term|Virāma (विराम)|What is the virāma?|The small slash under a letter that removes its built-in a: क् k.|
+Signs|Idea|Conjuncts|What are conjunct letters?|Consonants joined with no vowel between, written as one shape: क्ष kṣa, ज्ञ jña, त्र tra, श्र śra.|
+Signs|Idea|Saying jña|How is ज्ञ jña said?|In the north often as "gya", in the south often as "jnya"; both are traditional.|
+%Sandhi
+@Joining sounds
+What it is|Term|Sandhi (सन्धि)|What is sandhi?|"Joining": sounds change where words meet, so verses flow. Undoing sandhi is the first step in reading a verse.|
+Vowels|Idea|Same vowels|What happens when like vowels meet?|They join into the long vowel: a + a = ā, as in देव + आलय = देवालय devālaya.|
+Vowels|Idea|a with i or u|What happens to a + i and a + u?|a + i = e, a + u = o: गण + ईश = गणेश gaṇeśa; सूर्य + उदय = सूर्योदय sūryodaya.|
+Vowels|Idea|a with e or o|What happens to a + e and a + o?|They become ai and au: सदा + एव = सदैव sadaiva.|
+Vowels|Idea|i and u before vowels|What happens to i and u before another vowel?|They turn into y and v: इति + आदि = इत्यादि ityādi; सु + आगत = स्वागत svāgata.|
+Consonants|Idea|t before c|What happens to t before c?|It becomes c: सत् + चित् = सच्चित् saccit, as in saccidānanda.|
+Consonants|Idea|Voicing|What happens to a final t before a voiced sound?|It becomes d: जगत् + ईश = जगदीश jagadīśa.|
+Visarga|Idea|aḥ before a voiced sound|What happens to aḥ before a voiced consonant?|It becomes o: रामः + गच्छति = रामो गच्छति rāmo gacchati.|
+Visarga|Idea|Visarga before vowels|What happens to aḥ before a vowel other than a?|The visarga drops: रामः + इति = राम इति rāma iti.|
+Reading|Idea|Splitting a verse|How do you read a verse with sandhi?|Find word ends by spotting long vowels, e and o, and changed consonants, then restore each word.|
+Reading|Idea|An example|Split "tattvamasi".|tat + tvam + asi: "that", "you", "are".|
+%Words
+@Nouns
+Basics|Map|Gender, number, case|What three things does a noun show?|Gender (masculine, feminine, neuter), number (one, two, many) and case, by its ending.|
+Basics|Map|Eight cases|What are the eight cases?|Nominative, accusative, instrumental, dative, ablative, genitive, locative and vocative: "who, whom, by, for, from, of, in, O!"|
+Basics|Idea|Rāma in cases|Give Rāma in a few cases.|रामः rāmaḥ (Rāma), रामम् rāmam (to Rāma), रामेण rāmeṇa (by Rāma), रामाय rāmāya (for Rāma), हे राम he rāma (O Rāma).|
+Basics|Idea|Why namaḥ takes the dative|Why "nārāyaṇāya namaḥ"?|Namaḥ, "bowing", takes the dative: "a bow to Nārāyaṇa".|
+Compounds|Term|Samāsa (समास)|What is a samāsa?|A compound: words joined without endings, like rājapuruṣa, "king's man". Verses are full of them.|
+Compounds|Idea|Kinds of compound|What are the main kinds?|Tatpuruṣa, "X's Y"; dvandva, "X and Y"; bahuvrīhi, "one who has X"; and karmadhāraya, "X that is Y".|
+Compounds|Idea|Bahuvrīhi example|What does padmanābha mean?|"He whose navel has a lotus": a bahuvrīhi naming Viṣṇu.|
+@Verbs
+Roots|Term|Dhātu (धातु)|What is a dhātu?|A verb root, such as gam, go, or vad, speak. About 2,000 are listed by Pāṇini.|
+Roots|Map|Three persons|How are verbs conjugated?|By person (he, you, I), number (one, two, many) and tense or mood: gacchati he goes, gacchasi you go, gacchāmi I go.|
+Roots|Idea|Imperatives in verses|Why so many "do this" forms?|Prayers and teaching use the imperative: bhaja, worship; vada, speak; kuru, do.|
+Roots|Term|Lakāra (लकार)|What are the lakāras?|Pāṇini's ten tenses and moods, named by codes like laṭ (present), laṅ (past) and loṭ (imperative).|
+@Verse words
+Common words|Idea|Small words|Which little words appear everywhere?|ca, and; eva, only; iti, thus; na, not; tu, but; api, also; hi, indeed.|
+Common words|Idea|Pronouns|Which pronouns recur?|aham I, tvam you, saḥ he, tat that, idam this, sarvam all, yaḥ who.|
+Common words|Idea|Names of the Lord|Why so many names for Viṣṇu?|Each name, Hari, Keśava, Mādhava, Govinda, is a quality; verses choose the one that fits their point.|
+Metre|Term|Śloka (श्लोक)|What is the śloka metre?|Anuṣṭubh: four quarters of eight syllables, two lines of sixteen. Most of the Gītā and epics are in it.|
+Metre|Idea|Light and heavy|How is metre counted?|By light and heavy syllables: a short vowel is light; a long vowel, or a short one before two consonants, is heavy.|
+Practice|Idea|How to begin|How should you start reading Sanskrit?|Learn the script, then read familiar verses slowly with a word-by-word meaning, like the Gītā verses in your widget.|
