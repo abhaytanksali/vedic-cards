@@ -1,0 +1,58 @@
+# Line format: milestone|kind|title|question|answer|source|sanskrit|hindi. Title and answer make the learning card; question and answer the check card. A line starting with % names a section of texts. Rites differ by Veda, sūtra and family custom.
+#Saṃskāras|flame
+%Saṃskāras
+@What they are
+Meaning|Term|Saṃskāra (संस्कार)|What is a saṃskāra?|A rite that refines and marks a stage of life, done with Vedic mantras, from before birth to after death.|
+Meaning|Map|Sixteen saṃskāras|How many saṃskāras are there?|Commonly sixteen, ṣoḍaśa saṃskāra, though the gṛhya sūtras list them a little differently.|
+Meaning|Dvaita|Done for Hari|Why does a Mādhva perform them?|As worship of Hari, who dwells in the person; the rite pleases him, and his grace purifies.|
+@Before and at birth
+Before birth|Idea|Garbhādhāna|What is garbhādhāna?|The first rite, praying for a worthy child at conception.|
+Before birth|Idea|Puṃsavana and sīmanta|What are puṃsavana and sīmantonnayana?|Rites in pregnancy for the child's health and the mother's protection; in sīmanta the husband parts her hair.|
+Birth|Idea|Jātakarma|What is jātakarma?|The birth rite: the father welcomes the child and touches its tongue with honey and ghee, praying for long life and wisdom.|
+Birth|Idea|Nāmakaraṇa|When is the child named?|On the 11th or 12th day, or as family custom holds, often with a name of Hari or from the birth nakṣatra.|
+@Childhood
+Early years|Idea|Niṣkramaṇa|What is niṣkramaṇa?|The child's first outing, often to a temple, in the third or fourth month.|
+Early years|Idea|Annaprāśana|What is annaprāśana?|The first solid food, usually rice offered to the Lord, around the sixth month.|
+Early years|Idea|Cūḍākarma|What is cūḍākarma?|The first haircut, often in the first or third year, leaving a tuft, śikhā.|
+Early years|Idea|Karṇavedha and akṣarābhyāsa|What are karṇavedha and akṣarābhyāsa?|Piercing the ears, and the first writing of letters, often on Vijayadaśamī.|
+@Upanayana
+The thread|Term|Upanayana (उपनयन)|What is upanayana?|The sacred thread rite that begins Vedic study and daily sandhyā, called the second birth; so one becomes dvija.|
+The thread|Idea|Brahmopadeśa|What is the heart of upanayana?|Brahmopadeśa: the father or guru teaches the Gāyatrī to the boy under a cloth, whispered in his right ear.|
+The thread|Term|Yajñopavīta (यज्ञोपवीत)|What is the yajñopavīta?|The sacred thread of three strands, worn over the left shoulder, renewed at Upākarma each year.|
+The thread|Idea|When it is done|At what age?|Classically at eight for brāhmaṇas, counted from conception; today often between seven and sixteen.|
+Student life|Idea|Brahmacarya|What follows upanayana?|Life as a brahmacārin: study with a guru, service, discipline and daily sandhyā and samidhādhāna, offering sticks to the fire.|
+@Vivāha
+Marriage|Term|Vivāha (विवाह)|What is vivāha?|Marriage, the entry into gṛhastha life, a sacred bond for dharma, offspring and the Lord's worship together.|
+Marriage|Idea|Kanyādāna|What is kanyādāna?|The bride's parents giving her hand to the groom, held a great act of giving.|
+Marriage|Idea|Pāṇigrahaṇa and saptapadī|Which steps make the marriage?|Taking the bride's hand, pāṇigrahaṇa, and the seven steps round the fire, saptapadī, after which the marriage is complete.|
+Marriage|Idea|Checks before marriage|What is checked before marriage?|Gotras must differ, and many families match horoscopes; customs on other checks differ.|
+%Family
+@Lineage
+Gotra|Term|Gotra (गोत्र)|What is a gotra?|A lineage traced in the male line to a ṛṣi, such as Bhāradvāja or Kāśyapa.|
+Gotra|Term|Pravara (प्रवर)|What is a pravara?|The list of three, five or seven ṛṣis of one's gotra, said in abhivādana.|
+Gotra|Idea|Sagotra marriage|Why may two of the same gotra not marry?|They count as brother and sister, of one ṛṣi's line.|
+Śākhā|Idea|Veda, sūtra and śākhā|What else defines a family's rites?|Its Veda, its śākhā (branch) and its sūtra, such as Āśvalāyana or Āpastamba, which set how each rite is done.|
+Abhivādana|Idea|Abhivādana|What is abhivādana?|The formal greeting to elders: stating one's pravara, gotra, sūtra, Veda and name, touching the ears and bowing.|
+@Āśramas and duties
+Four stages|Map|Four āśramas|What are the four stages of life?|Brahmacarya, student; gṛhastha, householder; vānaprastha, forest dweller; and saṃnyāsa, renunciant.|
+Four stages|Idea|The householder|Why is the gṛhastha called the support of all?|He feeds the students, renunciants, guests, ancestors and gods through his duties and giving.|
+Five duties|Map|Pañca mahāyajña|What are the five daily offerings?|To the ṛṣis by study, to the gods by homa, to the ancestors by tarpaṇa, to beings by bali, and to people by feeding guests.|
+Dharma|Map|Four aims|What are the puruṣārthas?|Dharma, artha (wealth), kāma (desire) and mokṣa. Wealth and desire are pursued within dharma, and mokṣa is the highest.|
+Dharma|Dvaita|Svadharma|What is svadharma for Madhva?|One's own duty by nature and station, done without craving and offered to Hari; it purifies the mind for knowledge and devotion.|
+%Dharma
+@Death rites
+At death|Term|Antyeṣṭi (अन्त्येष्टि)|What is antyeṣṭi?|The last saṃskāra, cremation with Vedic mantras, done by the son or nearest male relative.|
+At death|Idea|The days after|What follows cremation?|Rites for ten to thirteen days: piṇḍas for the departed's new body, ending with sapiṇḍīkaraṇa, joining the ancestors.|
+At death|Idea|Reading for the departed|What is read in those days?|By many, the Garuḍa Purāṇa's Preta kalpa, or the Bhagavad Gītā and Viṣṇu Sahasranāma.|
+@Śrāddha
+Śrāddha|Term|Śrāddha (श्राद्ध)|What is śrāddha?|Offerings made with śraddhā, faith, to one's ancestors each year on the tithi of their death.|
+Śrāddha|Idea|Who receives it|Who is fed at śrāddha?|Learned brāhmaṇas, who stand for the ancestors and the Lord; food offered through them reaches the pitṛs.|
+Śrāddha|Dvaita|Through the Lord|How does the offering reach them, for Madhva?|Hari within the brāhmaṇa and within the ancestor receives it and gives its fruit, wherever the ancestor now is.|
+Śrāddha|Idea|Tarpaṇa|What is tarpaṇa?|Water with sesame offered to the ancestors and ṛṣis, on new moons, eclipses, Mahālaya and other days.|
+Śrāddha|Idea|Mahālaya pakṣa|Why is Mahālaya special?|In the dark half of Bhādrapada the ancestors are held to come near; śrāddha in these days is especially valued.|
+@The texts
+Smṛtis|Term|Dharmaśāstra (धर्मशास्त्र)|What is Dharmaśāstra?|The body of texts on conduct, rites, law and penance, drawn from the Veda.|
+Smṛtis|Idea|Manu and Yājñavalkya|Which smṛtis are best known?|The Manu Smṛti and the Yājñavalkya Smṛti, with Mitākṣarā, its commentary, shaping practice across India.|
+Smṛtis|Idea|Parāśara for Kali|Which smṛti is held to suit this age?|The Parāśara Smṛti, said to be meant for the Kali yuga.|
+Madhva|Idea|Sadācāra Smṛti|Did Madhva write on conduct?|Yes, the short Sadācāra Smṛti on daily good conduct, and the Kṛṣṇāmṛta Mahārṇava on worship and Ekādaśī.|
+Madhva|Dvaita|Smṛti under Śruti|How does Madhva weigh a smṛti rule?|It holds where it agrees with the Veda and leads to Hari; a rule against them is set aside.|
