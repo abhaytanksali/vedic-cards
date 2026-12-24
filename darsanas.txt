@@ -39,7 +39,7 @@ Categories|Idea|Atoms|What is the world made of?|Eternal paramāṇu (परम�
 Categories|Term|Viśeṣa (विशेष)|What is viśeṣa?|The ultimate particularity that makes each atom or self distinct. The school is named for it.|
 Madhva|Dvaita|Madhva and the logicians|What does Madhva share with Nyāya?|A real world and real difference. He rejects that God can be proved by inference alone; only scripture shows him.|
 Madhva|Dvaita|Viśeṣa in Madhva|How does Madhva use viśeṣa?|Differently: viśeṣa lets one thing have aspects without being split, such as the Lord and his qualities, which are one with him.|
-%Mīmāṃsā
+%Mīmāṃsā, nāstika
 @Pūrva Mīmāṃsā
 The school|Idea|Jaimini's school|What is Pūrva Mīmāṃsā?|"Prior enquiry" into the Veda's rites, from Jaimini's (जैमिनि) sūtras, with Śabara's commentary.|
 The school|Line|The first sūtra|अथातो धर्मजिज्ञासा\nWhat does it say?|Ab, isliye, dharm ko jaanne ki ichha karo.|Mīmāṃsā Sūtra 1.1.1
@@ -52,3 +52,25 @@ Madhva|Dvaita|What he rejects|What does Madhva reject in it?|That the Veda is ma
 @Vedānta in brief
 Uttara Mīmāṃsā|Idea|The last darśana|What is Vedānta among the six?|Uttara Mīmāṃsā, "later enquiry", into Brahman, from the Brahma Sūtra. Its schools include Advaita, Viśiṣṭādvaita and Dvaita.|
 Uttara Mīmāṃsā|Dvaita|Madhva's place|Where does Madhva stand?|Dvaita, or Tattvavāda: five real differences, the Lord supreme, souls in grades, and bhakti with knowledge as the way.|
+%Sāṅkhya Yoga
+@Yoga sūtras
+Practice|Line|Practice and dispassion|अभ्यासवैराग्याभ्यां तन्निरोधः\nWhat does it say?|Abhyaas aur vairaagya se mann ki halchal rukti hai.|Yoga Sūtra 1.12
+Practice|Line|Or by devotion to Īśvara|ईश्वरप्रणिधानाद्वा\nWhat does it say?|Ya Ishvar mein poori lagan se.|Yoga Sūtra 1.23
+Practice|Line|Steady and easy|स्थिरसुखमासनम्\nWhat does it say?|Aasan woh hai jo sthir aur sukhad ho.|Yoga Sūtra 2.46
+Practice|Idea|Five afflictions|What are the kleśas?|Ignorance, I-ness, attachment, aversion and clinging to life: avidyā, asmitā, rāga, dveṣa and abhiniveśa.|Yoga Sūtra 2.3
+%Nyāya Vaiśeṣika
+@Key sūtras
+Nyāya|Line|The four pramāṇas|प्रत्यक्षानुमानोपमानशब्दाः प्रमाणानि\nWhat does it say?|Pratyaksh, anumaan, upmaan aur shabd, yeh jaanne ke saadhan hain.|Nyāya Sūtra 1.1.3
+Nyāya|Idea|Sixteen topics|What does Nyāya Sūtra 1.1.1 list?|Sixteen padārthas, from pramāṇa and prameya to doubt, debate, fallacies and defeat; knowing them leads to the highest good.|Nyāya Sūtra 1.1.1
+Vaiśeṣika|Line|What dharma is|यतोऽभ्युदयनिःश्रेयससिद्धिः स धर्मः\nWhat does it say?|Jisse is jeevan mein bhalaai aur aakhir mein moksh mile, woh dharm hai.|Vaiśeṣika Sūtra 1.1.2
+%Mīmāṃsā, nāstika
+@Nāstika schools
+Buddhist|Map|Four noble truths|What are the Buddha's four truths?|Suffering, its cause in craving, its ending, and the eightfold path to that end.|
+Buddhist|Idea|No lasting self|What is anātman?|The teaching that there is no lasting self; a person is a flow of changing parts.|
+Buddhist|Map|Four schools|What four Buddhist schools did Vedāntins answer?|Vaibhāṣika and Sautrāntika, who held outer objects real; Yogācāra, mind only; and Mādhyamika, emptiness, śūnyatā.|
+Buddhist|Madhva|Madhva's answer|How does Madhva answer Buddhism?|Memory and recognition show a lasting self; the Veda, not the Buddha, is the authority; and emptiness cannot be proved without a knower.|
+Jaina|Idea|Many-sidedness|What is anekāntavāda?|The Jaina view that reality has many sides, so every statement is true only in some respect, syāt.|
+Jaina|Idea|Ahiṃsā and the soul|What do the Jainas teach on the soul?|Countless souls bound by karma as fine matter, freed by non-violence, austerity and right knowledge, without a creator God.|
+Jaina|Madhva|The sūtras' reply|How do the Brahma Sūtras answer the Jainas?|Naikasminn asambhavāt: one thing cannot have opposite natures at once in the same respect.|Brahma Sūtra 2.2.33
+Cārvāka|Idea|Only perception|What did the Cārvākas hold?|Only perception gives knowledge; there is no soul beyond the body, no rebirth and no heaven. Their own books are lost; we know them from opponents.|
+Cārvāka|Madhva|The Vedāntin reply|How do Vedāntins answer the Cārvāka?|Denying inference uses inference; and the self that remembers is not the changing body.|
