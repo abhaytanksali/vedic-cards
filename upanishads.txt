@@ -341,3 +341,34 @@ Three readings|Dvaita|Madhva's reading|How does Madhva read the mahāvākyas?|Th
 Three readings|Dvaita|"Tasya tvam asi"|What is the second Dvaita reading of "tat tvam asi"?|Read "tat" as "his": you are his. You belong to the Lord, as a servant to his master.|
 Three readings|Dvaita|One voice again|Why must the mahāvākyas agree with the two birds?|Śruti (श्रुति) cannot contradict itself. Since the two birds and the inner ruler teach difference, the great sayings must too.|
 In one line|Essence|The Upaniṣads in one line|The Upaniṣads in one line?|The Lord dwells in all and rules all; the soul is his, distinct and dependent, and reaches him by knowledge, devotion and his grace.|
+%Madhva's ten
+@In depth
+Īśa|Idea|Knowledge and ignorance|How does Madhva read Īśa 9 to 11 on vidyā and avidyā?|Avidyā is wrong knowledge of the Lord, and those who hold it fall into darkness; right knowledge of him, with duty, crosses death.|Īśa 9 to 11
+Īśa|Idea|The seer is the Lord|Who is the seer in Īśa 8, "sa paryagāt"?|The Lord, bright, bodiless and pure, who has set all things right for all time.|Īśa 8
+Kena|Idea|The yakṣa story|What happens in the Kena's story?|Brahman appears as a yakṣa. Agni cannot burn a straw and Vāyu cannot move it; then Umā Haimavatī tells Indra it was Brahman.|Kena 3 to 4
+Kena|Line|Known by those who know they do not|यस्यामतं तस्य मतं मतं यस्य न वेद सः\nWhat does it say?|Jo maanta hai ki usne nahin jaana, usne jaana. Jo maanta hai ki jaan liya, woh nahin jaanta.|Kena 2.3
+Kena|Dvaita|Why the gods failed|What does Madhva draw from the yakṣa?|That even the gods' powers are lent by Hari; their pride is set right so they know him as the source.|
+Kaṭha|Idea|Three boons|What boons does Naciketas ask of Yama?|His father's peace, the fire rite to heaven, and the truth of what lies beyond death.|Kaṭha 1.1
+Kaṭha|Line|Smaller than the small|अणोरणीयान्महतो महीयान्\nWhat does it say?|Woh chhote se bhi chhota aur bade se bhi bada hai.|Kaṭha 1.2.20
+Kaṭha|Line|Senses turned outward|पराञ्चि खानि व्यतृणत्स्वयम्भूः\nWhat does it say?|Bhagwaan ne indriyon ko baahar ki taraf banaaya hai.|Kaṭha 2.1.1
+Kaṭha|Dvaita|Chosen by him|How does Madhva read "yam evaiṣa vṛṇute"?|The Lord is won by the one he chooses: grace, not mere learning, gives his vision.|Kaṭha 1.2.23
+Praśna|Idea|Six questions|What is the Praśna Upaniṣad?|Six seekers put six questions to Pippalāda: on the source of beings, the powers in the body, breath, sleep, Oṃ and the person of sixteen parts.|
+Praśna|Idea|Oṃ as both|What does Praśna 5 teach on Oṃ?|Meditation on Oṃ leads to the higher or the lower Brahman by its measure.|Praśna 5.2
+Muṇḍaka|Idea|Śaunaka's question|What does Śaunaka ask Aṅgiras?|"Knowing what is everything known?" The answer is Brahman, the source of all.|Muṇḍaka 1.1.3
+Muṇḍaka|Line|The knot is cut|भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः\nWhat does it say?|Dil ki gaanth khul jaati hai aur saare shak mit jaate hain.|Muṇḍaka 2.2.8
+Muṇḍaka|Dvaita|Likeness, not sameness|How does Madhva read "paramaṃ sāmyam upaiti"?|The freed soul attains the highest likeness to the Lord, in bliss and freedom from flaws, never identity.|Muṇḍaka 3.1.3
+Māṇḍūkya|Map|Four forms|How does Madhva read the four states?|As four forms of Viṣṇu who rule them: Viśva in waking, Taijasa in dream, Prājña in deep sleep, and Turīya beyond.|Māṇḍūkya 3 to 7
+Māṇḍūkya|Dvaita|"All this is Brahman"|How does Madhva read "sarvaṃ hy etad brahma"?|"Brahman" names the Lord who rules and fills all, not a sameness of all things with him.|Māṇḍūkya 2
+Taittirīya|Dvaita|Five sheaths as his forms|How does Madhva read the five kośas?|As five forms of the Lord dwelling in the five layers, the innermost ānandamaya being the Lord himself.|Taittirīya 2
+Taittirīya|Idea|Bhṛgu's search|What does Bhṛgu learn from Varuṇa?|Step by step, through food, breath, mind and understanding, he comes to bliss as Brahman.|Taittirīya 3
+Aitareya|Idea|Creation of the person|What does the Aitareya tell?|The Lord creates the worlds, then the person, and enters through the crown of the head.|Aitareya 1
+Aitareya|Dvaita|Mahidāsa|Who taught the Aitareya, for Madhva?|Mahidāsa Aitareya, held by Madhva to be a form of Viṣṇu himself.|
+Chāndogya|Idea|Nine teachings|How does Uddālaka teach Śvetaketu?|With nine examples, salt in water, the banyan seed, the bees' honey and others, each ending "tat tvam asi".|Chāndogya 6
+Chāndogya|Line|All this is Brahman|सर्वं खल्विदं ब्रह्म\nWhat does it say?|Yeh sab sach mein Brahman hi hai.|Chāndogya 3.14.1
+Chāndogya|Dvaita|Read as his rule|How does Madhva read "sarvaṃ khalv idam brahma"?|All this is ruled and filled by Brahman and depends on him; "Brahman" names the one who is full.|Chāndogya 3.14.1
+Chāndogya|Idea|Satyakāma|What does Satyakāma Jābāla's story teach?|The boy told his teacher the plain truth of his birth, and was accepted for his truthfulness.|Chāndogya 4.4
+Bṛhadāraṇyaka|Idea|Yājñavalkya and Maitreyī|What did Maitreyī ask?|Whether wealth could make her immortal. Yājñavalkya taught her the Self for whose sake all is dear.|Bṛhadāraṇyaka 2.4
+Bṛhadāraṇyaka|Idea|Gārgī's questions|What did Gārgī ask at Janaka's court?|On what all is woven, until Yājñavalkya named the akṣara, the imperishable, that holds sun and moon apart.|Bṛhadāraṇyaka 3.8
+Bṛhadāraṇyaka|Line|No plurality here|नेह नानास्ति किञ्चन\nWhat does it say?|Yahaan kuch bhi alag alag nahin hai.|Bṛhadāraṇyaka 4.4.19
+Bṛhadāraṇyaka|Dvaita|No plurality in him|How does Madhva read "neha nānāsti"?|There is no difference within the Lord: his forms and qualities are not many separate things.|Bṛhadāraṇyaka 4.4.19
+Bṛhadāraṇyaka|Dvaita|"Not this, not this"|How does Madhva read "neti neti"?|The Lord is not limited to anything named; he is more than all of it, not empty of qualities.|Bṛhadāraṇyaka 2.3.6
