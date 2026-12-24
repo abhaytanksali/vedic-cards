@@ -98,3 +98,42 @@ The three schools|Map|The three in brief|What does each school hold, in a line?|
 3.2.11 Two marks|Idea|3.2.11, two natures?|Does Brahman have "two marks"?|Śaṅkara: no, Brahman is without qualities. Rāmānuja and Madhva: yes, free from every flaw and full of every good quality, wherever he dwells.|Brahma Sūtra 3.2.11
 4.4.17 Freed soul|Idea|4.4.17, the freed soul|What does "all but the world's work" show about mukti?|Rāmānuja and Madhva: even freed, the soul stays distinct from the Lord. Śaṅkara: this is for those who worship the Lord with qualities; final freedom is oneness.|Brahma Sūtra 4.4.17
 In one line|Essence|The Brahma Sūtra in one line|The Brahma Sūtra in one line?|All scripture speaks of the Lord; nothing refutes it; devotion and knowledge are the means; and the freed soul enjoys its own bliss near him, never becoming him.|
+%Four chapters
+@Topic by topic
+1.1|Map|The eleven topics of 1.1|What does the first pāda settle?|Enquiry, the cause, scripture as source, harmony, the "he thought" topic, the blissful one, the one within the sun, and the names space, breath and light, all meaning Brahman.|
+1.1|Idea|Pratardana|What is the last topic of 1.1?|Indra telling Pratardana "I am prāṇa": the speaker is the Lord within Indra, not Indra himself.|Brahma Sūtra 1.1.28 to 31
+1.1|Dvaita|Names are his first|What runs through 1.1 for Madhva?|Each word, ākāśa, prāṇa, jyoti, names Viṣṇu first, as the one in whom its sense is complete.|
+1.2|Map|What 1.2 settles|What is the theme of the second pāda?|Unclear passages about one within the body: the one made of mind, the eater, the two in the cave, the person in the eye, the inner ruler, the unseen and Vaiśvānara are all Brahman.|
+1.2|Idea|The person in the eye|Who is the person seen in the eye?|Brahman, since immortality and fearlessness are said of him.|Brahma Sūtra 1.2.13
+1.2|Idea|The unseen source|Who is the "unseen" source of all in the Muṇḍaka?|Brahman, the omniscient, not prakṛti or the soul.|Brahma Sūtra 1.2.21
+1.3|Map|What 1.3 settles|What is the theme of the third pāda?|Unclear passages about the highest: the support of heaven and earth, the bhūmā, the akṣara, the small space in the heart, the thumb-sized one, and light.|
+1.3|Idea|Akṣara|What is the akṣara, imperishable, Gārgī heard of?|Brahman, which holds even space; not prakṛti.|Brahma Sūtra 1.3.10
+1.3|Idea|Who may learn|What does the apaśūdra topic discuss?|Who is fit for Vedic study. Madhva also reads the gods' fitness for Brahman knowledge here.|Brahma Sūtra 1.3.26 to 38
+1.4|Map|What 1.4 settles|What is the theme of the fourth pāda?|Words that seem to name Sāṅkhya's pradhāna, such as avyakta and ajā, are shown to name what depends on Brahman.|
+1.4|Idea|Brahman as cause|Is Brahman the material cause too?|The sūtras call Brahman prakṛti, the source. Madhva reads this as the Lord being the cause who rules prakṛti, not changing into it.|Brahma Sūtra 1.4.23
+2.1|Map|What 2.1 settles|What does the first pāda of chapter 2 do?|Answers objections from smṛti and reason: Sāṅkhya smṛti, Yoga, the unlikeness of cause and effect, and cruelty in God.|
+2.1|Idea|Not unjust|Is God unjust for making some happy and some sad?|No: vaiṣamya nairghṛṇye na, he gives fruit by each soul's own karma and nature.|Brahma Sūtra 2.1.34
+2.1|Idea|Play, not need|Why does God create?|Lokavat tu līlā kaivalyam: as play, not out of any want.|Brahma Sūtra 2.1.33
+2.2|Map|What 2.2 refutes|Which systems does 2.2 answer?|Sāṅkhya, Vaiśeṣika atomism, the Buddhist schools, the Jainas, and those who make God only a maker apart from scripture.|
+2.2|Idea|Against momentariness|How are the Buddhists answered?|If all is momentary, nothing lasts to remember, act or receive fruit; memory itself refutes it.|Brahma Sūtra 2.2.25
+2.2|Dvaita|The Pañcarātra topic|How does Madhva read the last topic of 2.2?|As upholding the Pañcarātra as scripture; Śaṅkara reads parts of it as a refutation.|Brahma Sūtra 2.2.42 to 45
+2.3|Map|What 2.3 settles|What does 2.3 discuss?|The order of creation of the elements, and the soul: not born, a knower, atomic in size, a doer, and a part.|
+2.3|Idea|The soul is not born|Is the soul created?|No: nātmā'śruteḥ, the soul is eternal; only its bodies come and go.|Brahma Sūtra 2.3.17
+2.3|Dvaita|A part as reflection|How does Madhva read "aṃśo nānāvyapadeśāt"?|The soul is an aṃśa as a reflection and servant, called both different and like, never a piece of God.|Brahma Sūtra 2.3.43
+2.4|Idea|The senses and breath|What does 2.4 discuss?|The origin, number and size of the senses and the chief breath, mukhya prāṇa, ruled by the Lord.|
+2.4|Dvaita|Mukhya prāṇa|Who is the chief prāṇa for Madhva?|Vāyu, highest of souls, who rules the senses under Hari.|
+3.1|Idea|After death|What does 3.1 describe?|The soul's going after death with subtle elements, its stay in the moon world, and its return by rain, food and birth.|
+3.1|Idea|Karma brings it back|Why does the soul return?|By the rest of its karma, anuśaya, which shapes its next birth.|Brahma Sūtra 3.1.8
+3.2|Idea|Dreams|What does 3.2 say about dreams?|Dream objects are made by the Lord for the soul; dreams can foretell.|Brahma Sūtra 3.2.1 to 6
+3.2|Dvaita|Full of qualities|What does Madhva draw from 3.2?|That Brahman has two marks, free of every flaw and full of every good, in all his forms, which are the same.|Brahma Sūtra 3.2.11
+3.3|Idea|Combining meditations|What does 3.3 discuss?|Which qualities of Brahman named in different Upaniṣads are to be joined in meditation, guṇopasaṃhāra.|
+3.3|Dvaita|All qualities everywhere|How does Madhva read it?|Every quality of the Lord is present in every form; each seeker meditates as fits their nature.|
+3.4|Idea|Knowledge and works|What does 3.4 settle?|That knowledge, not works alone, gives the highest good, while works and āśrama duties help it.|
+3.4|Idea|Āśramas|Does 3.4 accept renunciation?|Yes: the sūtras defend saṃnyāsa as a valid āśrama taught in the Veda.|Brahma Sūtra 3.4.18 to 20
+4.1|Idea|Repeated meditation|What does 4.1 teach?|Meditation must be repeated till death, sitting, facing the Lord, and with the Self as the Lord within.|Brahma Sūtra 4.1.1
+4.1|Idea|Karma burnt|What happens to karma on knowing?|Past karma not yet begun is burnt, future karma does not cling; begun karma runs its course.|Brahma Sūtra 4.1.13 to 15
+4.2|Idea|The knower's death|What does 4.2 describe?|How speech merges into mind, mind into breath, and breath into the soul at death, and the knower leaves by the crown.|
+4.3|Idea|The path of light|What is the arcirādi mārga?|The path of light, through day, the bright fortnight and the sun, by which knowers go to Brahman.|Brahma Sūtra 4.3.1
+4.4|Idea|Freed soul's powers|Can a freed soul create worlds?|No: jagadvyāpāravarjam, it has every power but ruling the world, which is the Lord's alone.|Brahma Sūtra 4.4.17
+4.4|Dvaita|Likeness in bliss only|What does 4.4.21 say for Madhva?|"Bhogamātrasāmya": the freed soul is like the Lord in enjoying bliss only, never in power or independence.|Brahma Sūtra 4.4.21
+4.4|Idea|No return|How do the sūtras end?|"Anāvṛttiḥ śabdāt", there is no return, by scripture's word: the freed soul never comes back to bondage.|Brahma Sūtra 4.4.22
