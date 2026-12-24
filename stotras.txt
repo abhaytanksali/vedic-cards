@@ -1,0 +1,49 @@
+# Line format: milestone|kind|title|question|answer|source|sanskrit|hindi. Title and answer make the learning card; question and answer the check card. A line starting with % names a section of texts.
+#Stotras|music-notes
+%Madhva's hymns
+@Dvādaśa Stotra
+About it|Idea|Twelve hymns|What is the Dvādaśa Stotra?|Madhva's twelve hymns to Viṣṇu, sung daily in Mādhva homes and at Udupi, especially during pūjā and naivedya.|
+About it|Idea|Sung at Udupi|Where is it sung most?|Before Udupi Kṛṣṇa at every pūjā. Tradition holds Madhva composed it at the Kṛṣṇa image's installation.|
+About it|Idea|What it teaches|What do the hymns praise?|Viṣṇu's full qualities, his difference from all, Lakṣmī as his consort, and bhakti with right knowledge as the way.|
+First hymn|Line|The opening line|वन्दे वन्द्यं सदानन्दं वासुदेवं निरञ्जनम्\nWhat does it say?|Main un Vaasudev ko pranaam karta hoon, jo pranaam ke yogya hain, hamesha aanand mein hain aur bina kisi daag ke hain.|Dvādaśa Stotra 1.1
+First hymn|Idea|Lakṣmī's husband|What follows in the first hymn?|Praise of Hari as Indirā's husband, the first of all, who grants every boon, and whose feet even Brahmā and Rudra worship.|
+Third hymn|Line|Do your own work|कुरु भुङ्क्ष्व च कर्म निजं नियतं हरिपादविनम्रधिया सततम्\nWhat does it say?|Apna tay kiya hua kaam karo aur uska fal lo, par mann ko hamesha Hari ke charnon mein jhukaaye rakho.|Dvādaśa Stotra 3.1
+Third hymn|Dvaita|Hari is highest|What is the refrain of the third hymn?|Harir eva paro, harir eva guruḥ: Hari alone is highest, Hari alone is the guru, and he is the world's father, mother and refuge.|
+@Nakha Stuti
+About it|Idea|Praise of the nails|What is the Nakha Stuti?|Two verses praising Narasiṃha's claws, chanted before and after the Hari Vāyu Stuti. Accounts differ on who wrote them.|
+About it|Idea|Why recited|Why are they recited?|For protection: the claws that tore Hiraṇyakaśipu guard the devotee.|
+%Vāyu and the gurus
+@Hari Vāyu Stuti
+About it|Idea|Trivikrama's hymn|Who wrote the Hari Vāyu Stuti?|Trivikrama Paṇḍitācārya, once an Advaitin, who became Madhva's disciple after debating him for fifteen days.|
+About it|Idea|Its subject|Whom does it praise?|Vāyu in his three forms, Hanumān, Bhīma and Madhva, and through him Hari. It has 41 verses in a long, flowing metre.|
+About it|Idea|Daily recitation|When is it chanted?|Daily by many Mādhvas, morning and evening, with the Nakha Stuti before and after. It is among the most sacred texts of the tradition.|
+About it|Dvaita|Why Vāyu|Why praise Vāyu so much?|He is jīvottama, highest of souls, the guru through whom Hari's grace flows; devotion to Vāyu is the door to Hari.|
+@Rāghavendra stotra
+About it|Idea|Appaṇṇācārya's hymn|Who wrote the Rāghavendra stotra?|Appaṇṇācārya, Rāghavendra Tīrtha's disciple, said to have composed it as the saint entered his tomb at Mantrālaya.|
+About it|Line|Its best known verse|पूज्याय राघवेन्द्राय सत्यधर्मरताय च भजतां कल्पवृक्षाय नमतां कामधेनवे\nWhat does it say?|Poojya Raaghavendra ko pranaam, jo sach aur dharm mein lage hain, bhakton ke liye kalpvriksh aur jhukne waalon ke liye kaamdhenu hain.|Rāghavendra Stotra
+About it|Idea|Who Rāghavendra was|Who was Rāghavendra Tīrtha?|A 17th century head of the Kumbakonam line, author of the Parimala and many works, whose tomb at Mantrālaya draws millions.|
+@Poems on Madhva
+Sumadhva Vijaya|Idea|Sumadhva Vijaya|What is the Sumadhva Vijaya?|Nārāyaṇa Paṇḍitācārya's poem in sixteen cantos on Madhva's life, the main source for it, read especially on Madhva Navamī.|
+Sumadhva Vijaya|Idea|Its author|Who was Nārāyaṇa Paṇḍitācārya?|Son of Trivikrama Paṇḍitācārya, writing within a generation of Madhva; he also wrote the shorter Maṇimañjarī.|
+@Vyāsatīrtha's hymns
+Hymns|Idea|Yantroddhāraka Hanumān|What is the Yantroddhāraka stotra?|Vyāsatīrtha's hymn to Hanumān, who is worshipped in a yantra at Hampi, where Vyāsatīrtha installed him.|
+Hymns|Idea|Kṛṣṇā nī begane bāro|Which Kannada song of his is famous?|"Kṛṣṇā nī begane bāro", calling child Kṛṣṇa to come quickly, sung across South India.|
+@Vādirāja's hymns
+Hymns|Idea|Vādirāja Tīrtha|Who was Vādirāja?|A 16th century head of the Sode maṭha, poet and philosopher, who set up the two-year paryāya at Udupi.|
+Hymns|Idea|Daśāvatāra Stuti|What is his Daśāvatāra Stuti?|A lively hymn on the ten avatāras, set in a dancing metre.|
+Hymns|Idea|Hayagrīva|Which form of Viṣṇu did he worship?|Hayagrīva, the horse-headed giver of knowledge, whose name is his mudrā, "Hayavadana".|
+%Sahasranāma and more
+@Viṣṇu Sahasranāma
+About it|Idea|Thousand names|What is the Viṣṇu Sahasranāma?|A thousand names of Viṣṇu told by Bhīṣma to Yudhiṣṭhira in the Anuśāsana parvan of the Mahābhārata.|
+About it|Line|The opening prayer|शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम्\nWhat does it say?|Safed kapde pehne, chaand jaise rang waale, chaar haathon waale Vishnu ka dhyaan karo.|
+About it|Line|The first names|विश्वं विष्णुर्वषट्कारो भूतभव्यभवत्प्रभुः\nWhat does it say?|Woh poora vishv hain, Vishnu hain, yagya ka mantra hain, aur beete, aane waale aur abhi ke sab ke prabhu hain.|Viṣṇu Sahasranāma 1
+About it|Idea|Yudhiṣṭhira's questions|What did Yudhiṣṭhira ask before the names?|Who is the one God, the highest refuge, whom to praise and worship for welfare and freedom. Bhīṣma answered with the thousand names.|
+Reading it|Dvaita|Madhva's view of the names|How does Madhva read the names?|Each name is a full quality of Viṣṇu; no name is empty, and every name in the Veda finally names him.|
+Reading it|Idea|Commentaries|Who wrote on it?|Śaṅkara wrote a famous commentary; in the Mādhva line, Vādirāja and others explained it.|
+Rāma nāma|Line|Equal to the thousand|श्रीराम राम रामेति रमे रामे मनोरमे सहस्रनाम तत्तुल्यं रामनाम वरानने\nWhat does it say?|Shri Raam, Raam, Raam kehkar main Raam mein ramta hoon. Hey sundar mukh waali, Raam ka naam hazaar naamon ke baraabar hai.|Viṣṇu Sahasranāma, phalaśruti
+Rāma nāma|Idea|Who says it|Who speaks the Rāma nāma verse?|Śiva, to Pārvatī, in the closing part of the Sahasranāma as it is recited.|
+@More hymns
+Kṛṣṇa|Idea|Hymns at Udupi|What hymns are sung to Udupi Kṛṣṇa?|Besides the Dvādaśa Stotra, many Kannada songs of the Haridāsas and short Sanskrit hymns at each pūjā.|
+Narasiṃha|Idea|Narasiṃha prayers|Why is Narasiṃha prayed to?|For protection and to remove fear; his jayantī in Vaiśākha is kept with fasting till dusk.|
+Lakṣmī|Idea|Śrī Sūkta and more|Which hymns are sung to Lakṣmī?|The Vedic Śrī Sūkta and, on Varamahālakṣmī and Fridays, Kannada songs like Purandara Dāsa's "Bhāgyada Lakṣmī Bāramma".|
+How to chant|Idea|Pronounce with care|How should stotras be chanted?|Clearly and slowly, with right sounds; a stotra said with meaning in mind pleases the Lord more than speed.|
