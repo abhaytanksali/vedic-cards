@@ -1,0 +1,61 @@
+# Line format: milestone|kind|title|question|answer|source|sanskrit|hindi. Title and answer make the learning card; question and answer the check card. A line starting with % names a section of texts. Practice differs between maṭhas and families; cards say so where it matters.
+#Daily practice|sun-horizon
+%Morning
+@Waking
+First thoughts|Idea|Brāhma muhūrta (ब्राह्ममुहूर्त)|When should the day begin?|In brāhma muhūrta, about 1½ hours before sunrise, the time held best for remembering the Lord and study.|
+First thoughts|Idea|Prātaḥ smaraṇa (प्रातःस्मरण)|What is the first act on waking?|Remembering Hari, the guru and the holy names before anything else, with verses of praise.|
+First thoughts|Dvaita|The day as service|How does a Mādhva see the day?|Every act, from waking to sleep, is worship offered to Hari through Vāyu and the guru; the day is his, not one's own.|
+Purity|Term|Śauca (शौच)|What is śauca?|Purity of body and mind: washing, clean clothes and a calm mind before any rite.|
+Purity|Term|Snāna (स्नान)|Why bathe before worship?|Bathing makes one fit for rites. Water is offered while remembering the holy rivers and the Lord's feet.|
+Purity|Term|Madi (ಮಡಿ)|What is madi?|The Kannada word for ritual purity: freshly washed, dried clothes untouched by the impure, worn for pūjā and cooking for the Lord. Family custom varies.|
+@Marks
+Tilaka|Term|Ūrdhvapuṇḍra (ऊर्ध्वपुण्ड्र)|What is the ūrdhvapuṇḍra?|The upright mark of gopīcandana (गोपीचन्दन), clay, on the forehead, showing the body as the Lord's temple.|
+Tilaka|Idea|The Mādhva mark|What does the Mādhva forehead mark look like?|Two upright lines of gopīcandana with a dark line between them of charcoal from the sacred fire, and a dot of turmeric. Details differ between maṭhas.|
+Tilaka|Idea|Twelve places|Where else is the mark worn?|By many, on twelve places of the body, each with a name of Viṣṇu from Keśava to Dāmodara.|
+Mudrā|Term|Mudrā dhāraṇa (मुद्राधारण)|What is mudrā dhāraṇa?|Stamping the Lord's emblems, the conch, discus and others, in gopīcandana on the arms and body each day.|
+Mudrā|Idea|Pañcamudrā|Which emblems are stamped?|Commonly five: śaṅkha, cakra, gadā, padma and Nārāyaṇa, the conch, discus, mace, lotus and the name.|
+Mudrā|Idea|Taptamudrā|How is the daily mark different from taptamudrā?|Taptamudrā is the heated conch and discus given by a maṭha head once a year; the daily stamps renew that mark in clay.|
+@Sandhyāvandana
+Why|Term|Sandhyāvandana (सन्ध्यावन्दन)|What is sandhyāvandana?|The daily rite at the meeting points of the day, dawn, noon and dusk, owed by everyone who has had upanayana.|
+Why|Dvaita|To whom it is offered|Whom does a Mādhva worship in sandhyā?|Nārāyaṇa dwelling in the sun's disc, not the sun alone. The Gāyatrī is meditated on as his praise.|
+Steps|Map|The order of the rite|What are the main steps?|Ācamana, prāṇāyāma, saṅkalpa, mārjana, arghya, Gāyatrī japa, upasthāna to the sun and abhivādana, the greeting naming one's lineage. Each Veda's texts differ a little.|
+Steps|Term|Ācamana (आचमन)|What is ācamana?|Sipping water three times from the right palm with the names Keśava, Nārāyaṇa and Mādhava, then touching the body with the other names.|
+Steps|Term|Prāṇāyāma (प्राणायाम)|What is prāṇāyāma in sandhyā?|Breath held while silently saying the Gāyatrī with the vyāhṛtis, to steady the mind.|
+Steps|Term|Saṅkalpa (सङ्कल्प)|What is saṅkalpa?|Stating the time, place and purpose of the rite: this act, for the Lord's pleasure.|
+Steps|Term|Arghya (अर्घ्य)|What is arghya?|Water offered from cupped hands to the sun with the Gāyatrī: three times at dawn and dusk, and by custom at noon.|
+Steps|Idea|Gāyatrī japa|How many Gāyatrīs are said?|Often 108, or 28, or at least 10, counted on the fingers or a mālā; more brings more merit.|
+Steps|Idea|At the right time|When should sandhyā be done?|At dawn before sunrise ends, at noon, and at dusk before the stars are clear. A rite missed is made up with a penance, prāyaścitta.|
+%Worship
+@Devapūjā
+The shrine|Idea|Home shrine|What is in a Mādhva home shrine?|Usually Śālagrāma stones, an image of Kṛṣṇa or Rāma, a Tulasī plant nearby, and pictures of Madhva and the gurus.|
+The shrine|Term|Śālagrāma (शालग्राम)|What is a Śālagrāma?|A black stone from the Gaṇḍakī river, worshipped as Viṣṇu's own presence, needing no installation rite.|
+The shrine|Term|Tulasī (तुलसी)|Why is Tulasī essential?|She is dear to Hari; no offering to him is complete without a Tulasī leaf. Rules on when to pick leaves vary by custom.|
+Steps|Map|Ṣoḍaśopacāra (षोडशोपचार)|What are the sixteen offerings?|Invocation, seat, water for feet, arghya, sipping water, bath, cloth, sacred thread, sandal, flowers, incense, lamp, food, betel, ārati and namaskāra. Lists vary slightly.|
+Steps|Idea|Abhiṣeka|How is the bath offered?|With water, then milk, curd, ghee, honey and sugar, the pañcāmṛta (पञ्चामृत), often with the Puruṣa sūkta.|
+Steps|Term|Naivedya (नैवेद्य)|What is naivedya?|Food offered to the Lord before anyone eats. What remains is prasāda, his grace.|
+Steps|Term|Tīrtha (तीर्थ)|What is tīrtha after pūjā?|Water from the Lord's bath, taken in the palm by all present as his blessing.|
+Steps|Idea|Ārati|What is ārati?|Waving lit lamps before the Lord at the end of pūjā, with bells and songs.|
+The offering|Dvaita|Through Vāyu|How does a Mādhva offer pūjā?|Remembering that it rises through the guru and Vāyu to Hari: the guru within, Vāyu as chief of souls, and Hari who receives all.|
+The offering|Idea|Ending every rite|How is every rite closed?|With "kāyena vācā manasendriyair vā ... nārāyaṇāyeti samarpayāmi", giving all done by body, speech and mind to Nārāyaṇa, and "Śrī Kṛṣṇārpaṇamastu".|
+@Food as worship
+Before eating|Idea|Offered first|Why is food offered before eating?|All food is the Lord's. Eating what was not offered is eating sin, says the Gītā; eating prasāda is eating grace.|Gītā 3.13
+Before eating|Line|Food as offering|यज्ञशिष्टाशिनः सन्तो मुच्यन्ते सर्वकिल्बिषैः\nWhat does it say?|Jo yagya se bacha hua khaate hain, woh achhe log saare paapon se chhoot jaate hain.|Gītā 3.13
+Before eating|Idea|Pariṣecana|What is done at the start of a meal?|Water is sprinkled around the leaf, a little is sipped, and small portions are offered to the five breaths, prāṇāhuti.|
+Before eating|Idea|Sāttvika food|What food is preferred?|Sāttvika: fresh, simple, vegetarian. Many Mādhva homes avoid onion and garlic.|
+@Evening
+Dusk|Idea|Lamp at dusk|What is done at sunset?|A lamp is lit before the Lord and Tulasī, and evening sandhyā is done.|
+Dusk|Idea|Songs of the dāsas|What fills the evening?|Bhajans, often the Kannada songs of the Haridāsas, and reading a little of the Bhāgavata, Gītā or Harikathāmṛtasāra.|
+Night|Idea|Before sleep|How does the day end?|With remembering Hari, offering the day's acts to him, and a short prayer before sleep.|
+Night|Dvaita|Sleep too is his|How does a Mādhva see sleep?|As rest given by the Lord, who keeps the soul even in deep sleep; so it too is offered to him.|
+%Through the year
+@Ekādaśī
+Why fast|Idea|Hari's day|What is Ekādaśī?|The eleventh lunar day of each fortnight, the Lord's own day, kept with fasting, prayer and staying awake in his remembrance.|
+Why fast|Dvaita|Madhva's insistence|How strictly do Mādhvas keep it?|As a full fast, with no grain at all, and by many with no food or water. Madhva's Kṛṣṇāmṛta Mahārṇava teaches that no one should eat grain on Ekādaśī.|
+Why fast|Idea|Which day|How is the Ekādaśī day chosen?|Mādhva calendars set it with their own rule, avoiding an Ekādaśī touched by daśamī; so it can differ by a day from other calendars. Follow your maṭha's pañcāṅga.|
+Breaking|Term|Pāraṇa (पारण)|What is pāraṇa?|Breaking the fast on Dvādaśī morning within the set time, after offering food to the Lord.|
+Breaking|Idea|Dvādaśī|Why is Dvādaśī kept early?|The fast must be broken within the early part of Dvādaśī; missing it is held to spoil the vrata.|
+Breaking|Idea|Jāgaraṇa|What is done on Ekādaśī night?|Jāgaraṇa: staying awake with bhajans, reading the Bhāgavata or the Gītā.|
+@Cāturmāsya
+Four months|Term|Cāturmāsya (चातुर्मास्य)|What is Cāturmāsya?|Four months from Śayanī Ekādaśī in Āṣāḍha to Prabodhinī Ekādaśī in Kārttika, when the Lord rests, kept with vows.|
+Four months|Map|Four food vows|Which foods are given up each month?|By Mādhva custom: vegetables in the first, śāka vrata; curd in the second, dadhi; milk in the third, kṣīra; and pulses in the fourth, dvidala.|
+Four months|Idea|Sannyāsins stay put|What do renunciants do then?|Maṭha heads stay in one place for Cāturmāsya, teaching, as their vow of the rains.|
