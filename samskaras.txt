@@ -33,7 +33,7 @@ Gotra|Term|Pravara (प्रवर)|What is a pravara?|The list of three, five 
 Gotra|Idea|Sagotra marriage|Why may two of the same gotra not marry?|They count as brother and sister, of one ṛṣi's line.|
 Śākhā|Idea|Veda, sūtra and śākhā|What else defines a family's rites?|Its Veda, its śākhā (branch) and its sūtra, such as Āśvalāyana or Āpastamba, which set how each rite is done.|
 Abhivādana|Idea|Abhivādana|What is abhivādana?|The formal greeting to elders: stating one's pravara, gotra, sūtra, Veda and name, touching the ears and bowing.|
-@Āśramas and duties
+@Āśramas
 Four stages|Map|Four āśramas|What are the four stages of life?|Brahmacarya, student; gṛhastha, householder; vānaprastha, forest dweller; and saṃnyāsa, renunciant.|
 Four stages|Idea|The householder|Why is the gṛhastha called the support of all?|He feeds the students, renunciants, guests, ancestors and gods through his duties and giving.|
 Five duties|Map|Pañca mahāyajña|What are the five daily offerings?|To the ṛṣis by study, to the gods by homa, to the ancestors by tarpaṇa, to beings by bali, and to people by feeding guests.|
