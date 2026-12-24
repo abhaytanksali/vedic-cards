@@ -1,0 +1,42 @@
+# Line format: milestone|kind|title|question|answer|source|sanskrit|hindi. Title and answer make the learning card; question and answer the check card. A line starting with % names a section of texts.
+#Haridāsas|music-note
+%The movement
+@Overview
+What it is|Term|Haridāsa (हरिदास)|Who are the Haridāsas?|"Servants of Hari": saint poets of Karnataka in the Mādhva line who sang Tattvavāda in simple Kannada songs for everyone.|
+What it is|Idea|Two streams|What are vyāsakūṭa and dāsakūṭa?|Vyāsakūṭa, the scholars who wrote in Sanskrit, and dāsakūṭa, the singers who taught the same truths in Kannada.|
+What it is|Term|Aṅkita (ಅಂಕಿತ)|What is a dāsa's aṅkita?|A signature name of the Lord at the end of each song, given by the guru, such as "Purandara Viṭhala".|
+What it is|Idea|Song forms|What forms did they use?|Kīrtanas and padas to sing, ugābhogas without set rhythm, and suḷādis in many rhythms.|
+Beginnings|Idea|Narahari Tīrtha|Who is held the first Haridāsa?|Narahari Tīrtha, Madhva's direct disciple, whose few Kannada songs began the stream.|
+Beginnings|Idea|Śrīpādarāja|Who made it a movement?|Śrīpādarāja of Mulbagal in the 15th century, who wrote many Kannada songs; his aṅkita is "Raṅga Viṭhala".|
+Beginnings|Idea|Vyāsatīrtha|Whose disciples were Purandara and Kanaka?|Vyāsatīrtha's, the great scholar and rājaguru at Vijayanagara, whose aṅkita is "Śrī Kṛṣṇa".|
+Beginnings|Idea|Vādirāja|Which saint linked both streams?|Vādirāja Tīrtha, scholar and poet, who wrote Kannada songs with the aṅkita "Hayavadana".|
+%Purandara, Kanaka
+@Purandara Dāsa
+Life|Idea|The miser turned saint|Who was Purandara Dāsa before?|Śrīnivāsa Nāyaka, a rich, miserly pawnbroker. Tradition says the Lord came as a poor brāhmaṇa and turned his heart through his wife's nose ring.|
+Life|Idea|His guru|Who initiated him?|Vyāsatīrtha, who called him the best of dāsas: "dāsarendare Purandara dāsarayya".|
+Life|Idea|His aṅkita|What is his aṅkita?|"Purandara Viṭhala". Tradition says he wrote 475,000 songs; a few thousand survive.|
+Music|Idea|Father of Carnatic music|Why is he called the pitāmaha of Carnatic music?|He set the first lessons used to this day: sarali, jaṇṭi and alaṅkāra exercises and simple songs, the piḷḷāri gītas, in rāga Māyāmāḷavagauḷa.|
+Songs|Idea|Bhāgyada Lakṣmī Bāramma|What is "Bhāgyada Lakṣmī Bāramma"?|His song inviting Lakṣmī, goddess of fortune, into the home, sung in nearly every Kannada home.|
+Songs|Idea|What he sang about|What themes fill his songs?|Hari's glory, the dangers of pride and greed, the worth of the human birth, and plain Tattvavāda for ordinary people.|
+@Kanaka Dāsa
+Life|Idea|A warrior turned saint|Who was Kanaka Dāsa?|Born Timmappa Nāyaka in a Kuruba family, a chief and warrior who turned to Hari and became Vyāsatīrtha's disciple.|
+Life|Idea|His aṅkita|What is his aṅkita?|"Kāginele Ādikeśava", after the Lord at Kāginele, his home town.|
+Udupi|Idea|Kanakana kiṇḍi|What is Kanakana kiṇḍi?|The window at Udupi through which Kṛṣṇa is seen. Tradition says when Kanaka was kept outside, the image turned and the wall broke so he could see.|
+Works|Idea|His long poems|What else did Kanaka write?|Long poems: Mohanataraṅgiṇī, Nalacaritre, Haribhaktisāra and Rāmadhānya Caritre, where the poor man's grain wins a debate with rice.|
+Songs|Idea|Equal before Hari|What did Kanaka teach about birth?|That devotion, not caste, wins the Lord, and that every soul stands before Hari on its own merit.|
+%Later dāsas
+@Vijaya Dāsa
+Vijaya Dāsa|Idea|Vijaya Dāsa|Who revived the movement?|Vijaya Dāsa (1682 to 1755), aṅkita "Vijaya Viṭhala", after it had faded for a century.|
+Vijaya Dāsa|Idea|His disciples|Who followed him?|Gopāla Dāsa, Helevanakatte Giriyamma and others, and through them Jagannātha Dāsa.|
+Vijaya Dāsa|Idea|Suḷādis|What is he known for?|His suḷādis, long songs in seven rhythms that teach Tattvavāda point by point.|
+@Jagannātha Dāsa
+Life|Idea|Jagannātha Dāsa|Who was Jagannātha Dāsa?|A scholar of Mānvi (1728 to 1809) who first scorned the dāsas, fell ill, and was healed through Gopāla Dāsa's grace.|
+Life|Idea|His aṅkita|What is his aṅkita?|"Jagannātha Viṭhala".|
+Harikathāmṛtasāra|Idea|Harikathāmṛtasāra|What is the Harikathāmṛtasāra?|His great Kannada work in 32 sandhis, chapters, in ṣaṭpadī metre, setting out Tattvavāda for all.|
+Harikathāmṛtasāra|Idea|What it covers|What does it teach?|The Lord's qualities, tāratamya, how the Lord acts in body and world, how to worship, and the path to freedom.|
+Harikathāmṛtasāra|Idea|Why it matters|Why do Mādhvas study it?|It is the dāsas' summary of Madhva's teaching in Kannada, read daily by many and taught in maṭhas.|
+@Others
+Others|Idea|Gopāla Dāsa|Who was Gopāla Dāsa?|Vijaya Dāsa's disciple, aṅkita "Gopāla Viṭhala", known for healing and blessing many.|
+Others|Idea|Women dāsas|Were there women among the dāsas?|Yes, such as Helevanakatte Giriyamma and Harapanahalli Bhīmavva.|
+Others|Idea|Prasanna Veṅkaṭa Dāsa|Who was Prasanna Veṅkaṭa Dāsa?|A 17th to 18th century dāsa of Bagalkot, aṅkita "Prasanna Veṅkaṭa", known for his songs to Veṅkaṭeśa.|
+Today|Idea|Living tradition|How are the dāsas honoured today?|Through bhajanas in homes and maṭhas, the Dāsa Sāhitya Project, and their songs in Carnatic concerts.|
