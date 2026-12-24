@@ -46,3 +46,11 @@ Split|Idea|Monkey and cat|What is the famous image?|Vaḍakalai: the soul holds 
 Teachers|Idea|Vedānta Deśika|Who led the Vaḍakalai?|Vedānta Deśika (वेदान्तदेशिक), poet and philosopher, author of the Rahasyatrayasāra and the Śatadūṣaṇī against Advaita.|
 Teachers|Idea|Piḷḷai Lokācārya|Who shaped the Teṅkalai?|Piḷḷai Lokācārya, whose Śrīvacana Bhūṣaṇa stresses grace, and later Maṇavāḷa Māmuni.|
 Today|Idea|Melkote and Śrīraṅgam|Where does the tradition live today?|In Śrīraṅgam, Tirupati, Kāñcī and Melkoṭe, in the Śrīvaiṣṇava families and in the Ahobila and other maṭhas.|
+%The teaching
+@Arguments
+Against avidyā|Idea|Seven objections|What are Rāmānuja's seven objections to avidyā?|The saptavidha anupapatti: avidyā has no seat, cannot hide pure light, has no nature, cannot be indescribable, has no proof, cannot be removed by bare knowledge, and has no remover.|Śrī Bhāṣya 1.1.1
+Against avidyā|Idea|All knowledge is of the real|What is satkhyāti?|Rāmānuja's view that every knowing grasps something real; even error picks out real parts wrongly.|
+Against avidyā|Idea|Words name the qualified|Why can Brahman not be without qualities?|Every word and pramāṇa shows something with qualities; a quality-less Brahman cannot be known or named.|
+Teachers|Idea|Tattvamuktākalāpa|What is Vedānta Deśika's Tattvamuktākalāpa?|A poem with commentary setting out the whole system: matter, souls, God and their relations.|
+Teachers|Idea|Śaraṇāgati theology|How do the schools differ on surrender?|Vaḍakalai: surrender is a means the soul performs. Teṅkalai: the Lord alone is the means; surrender is recognising this.|
+Madhva|Madhva|Seven objections, shared|How do Madhva's arguments relate to Rāmānuja's?|Many points against avidyā are shared; Madhva also denies that the world is the Lord's body or that he changes.|
