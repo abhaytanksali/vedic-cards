@@ -173,3 +173,27 @@ Factors|Idea|Yoni and graha maitrī|What do yoni and graha maitrī look at?|Yoni
 Kuja doṣa|Term|Maṅgala doṣa (मङ्गलदोष)|What is maṅgala doṣa?|Mars in certain houses: many South Indian texts count the 1st, 2nd, 4th, 7th, 8th and 12th; many North Indian ones leave out the 2nd.|
 Kuja doṣa|Idea|Cancellation|When is maṅgala doṣa cancelled?|Often when both charts have it, or Mars is in its own or exalted sign, among other rules the texts give.|
 Whole picture|Idea|Beyond the points|What else do families weigh?|Each chart's 7th house, Venus, the navāṃśa and the running daśās, and above all the two people themselves.|
+%Reading tools
+@Advanced
+Vargas|Map|Ṣoḍaśavarga|How many divisional charts does Parāśara give?|Sixteen, from D1, the rāśi, to D60, each for one area of life. Most readers use D1, D9 and D10 most.|
+Vargas|Idea|Making the navāṃśa|How is a graha's navāṃśa found?|Each sign is cut into nine parts of 3°20′. Counting starts from the sign itself for movable signs, the 9th for fixed, and the 5th for dual.|
+Vargas|Idea|A worked navāṃśa|The Sun is at 10° Taurus. Which navāṃśa?|Taurus is fixed, so count from its 9th, Capricorn. 10° is the 4th part, so Capricorn, Aquarius, Pisces, Aries: Aries navāṃśa.|
+Vargas|Idea|Vargottama|What is vargottama?|A graha in the same sign in D1 and D9, held strong and true to its sign.|
+Vargas|Idea|Making the daśāṃśa|How is the D10 made?|Each sign is cut into ten parts of 3°; odd signs count from themselves, even signs from the 9th.|
+Aṣṭakavarga|Idea|Bhinnāṣṭakavarga|What is a bhinnāṣṭakavarga?|Each graha's own table: up to 8 points in each sign, given by the seven grahas and the lagna.|
+Aṣṭakavarga|Idea|Sarvāṣṭakavarga|What is the sarvāṣṭakavarga?|The seven tables added: 337 points in all, about 28 per sign on average. Signs above 28 are held strong.|
+Aṣṭakavarga|Idea|Using the points|How are the points used?|A house with many points does well; a transit through a sign where that graha has 5 or more points is read as favourable.|
+Jaimini|Term|Argala (अर्गल)|What is argala?|Jaimini's intervention: grahas in the 2nd, 4th and 11th from a sign influence it, blocked by grahas in the 12th, 10th and 3rd.|
+Jaimini|Idea|Upapada|What is the upapada lagna?|The ārūḍha of the 12th house, read in Jaimini for marriage and the spouse.|
+%Timing
+@Daśā practice
+Viṃśottarī|Idea|Sub-period length|How long is an antardaśā?|Daśā years × antardaśā lord's years ÷ 120. Jupiter's daśā, Saturn's antardaśā: 16 × 19 ÷ 120 = 2.53 years, about 2 years 6 months 12 days.|
+Viṃśottarī|Idea|Pratyantardaśā|What is a pratyantardaśā?|A third level inside the antardaśā, worked out the same way, for finer timing.|
+Viṃśottarī|Idea|Reading a sub-period|How is a sub-period judged?|By the link between the daśā lord and the sub-lord: friends, their houses from each other, and the houses each rules.|
+Other daśās|Idea|Yoginī daśā|What is yoginī daśā?|A 36 year cycle of eight yoginīs, from Maṅgalā (1 year) to Saṅkaṭā (8 years), started from the Moon's nakṣatra.|
+Other daśās|Idea|Which daśā to use|Why use more than one daśā?|Parāśara gives many; readers check that viṃśottarī and another daśā agree before trusting a timing.|
+Yearly|Idea|Varṣaphala|What is varṣaphala?|The Tājika annual chart, cast for the moment the Sun returns to its birth position each year.|
+Yearly|Idea|Muntha|What is the muntha?|A point that moves one sign a year from the birth lagna, read in the annual chart.|
+Questions|Idea|Praśna|What is praśna?|Horary: a chart cast for the moment a question is asked, read to answer it.|
+Care|Idea|Remedies|What remedies does the tradition give?|Prayer and japa to the Lord, charity, fasting and service; for Mādhvas, worship of Hari through Vāyu is the root remedy.|
+Care|Idea|Limits of prediction|How should timings be held?|As tendencies within karma and grace, never as fixed fate; effort and the Lord's will shape what comes.|
