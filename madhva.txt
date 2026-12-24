@@ -149,7 +149,7 @@ Souls|Idea|Svarūpa yogyatā|Why are souls graded?|Each soul has its own nature,
 Souls|Idea|Three destinies|What three groups do souls fall into?|Mukti yogya, fit for freedom; nitya saṃsārin, ever in rebirth; and tamo yogya, bound for darkness.|
 Souls|Idea|Bliss in grades|Is bliss equal in freedom?|No. Each freed soul enjoys its own innate bliss fully, but bliss differs by nature, ānanda tāratamya, and none envies another.|
 Path|Idea|Knowledge and bhakti|What wins freedom?|Direct knowledge of Hari, aparokṣa jñāna, born of study and bhakti, and finally his grace, prasāda.|
-Path|Idea|Bhakti defined|How does Madhva define bhakti?|Firm love for Hari, greater than for anything else, with knowledge of his greatness: "māhātmya jñāna pūrvakaḥ sudṛḍhaḥ sarvato'dhikaḥ snehaḥ".|
+Path|Idea|Bhakti defined|How does Madhva define bhakti?|Firm love for Hari, greater than for anything else, with knowledge of his greatness: "māhātmya jñāna pūrvas tu sudṛḍhaḥ sarvato'dhikaḥ sneho bhaktiḥ" (Mahābhārata Tātparya Nirṇaya 1).|
 Path|Idea|Karma's place|Can karma alone free?|No. Duty done without craving purifies and pleases Hari, but freedom comes by knowledge and grace.|
 %After him
 @Commentators
@@ -165,3 +165,4 @@ Vyāsatīrtha|Idea|At Vijayanagara|What was his role at court?|Rājaguru to Kṛ
 Later|Idea|Rāghavendra Tīrtha|What did Rāghavendra write?|The Parimala on the Nyāya Sudhā, the Tantradīpikā on the Brahma Sūtra, and notes on many works.|
 Later|Idea|Vādirāja Tīrtha|What did Vādirāja write?|Yuktimallikā, a poem of reasoning for Tattvavāda, and the Tīrtha Prabandha on holy places.|
 Later|Idea|Satyadharma and others|Who carried the study on?|Teachers of the Uttarādi, Rāyara, Vyāsarāja and Udupi maṭhas, with modern scholars like Bannañje Govindācārya.|
+
