@@ -195,3 +195,32 @@ Canto 11|Idea|Uddhava Gītā|What is Kṛṣṇa's last teaching?|To Uddhava: bh
 Canto 12|Idea|Kali yuga foretold|What does canto 12 foretell?|The kings and troubles of Kali yuga, and that chanting the Lord's name is the way in this age.|
 Canto 12|Idea|Parīkṣit's end|How does Parīkṣit die?|Having heard the Bhāgavata, he meets Takṣaka's bite in peace, his mind on the Lord.|
 Canto 12|Dvaita|Madhva's Tātparya|What does Madhva add on the Bhāgavata?|In his Bhāgavata Tātparya Nirṇaya he reads each story as proof that Hari alone is independent and all others serve him.|
+%Purāṇa
+@More Purāṇas
+Brahma|Idea|Brahma Purāṇa|What is the Brahma Purāṇa?|Called the ādi purāṇa, first of the list: creation, the solar and lunar kings, and holy places, especially in Odisha and the Godāvarī region.|
+Śiva and Vāyu|Idea|Śiva or Vāyu Purāṇa|Which is the fourth Purāṇa?|Some lists name the Śiva Purāṇa, others the Vāyu Purāṇa. The Vāyu is among the oldest; the Śiva tells Śiva's deeds and worship.|
+Mārkaṇḍeya|Idea|Mārkaṇḍeya Purāṇa|What is the Mārkaṇḍeya Purāṇa known for?|The sage Mārkaṇḍeya's teaching, and inside it the Devī Māhātmya, 700 verses on the Goddess's victory over Mahiṣa and other demons.|
+Agni|Idea|Agni Purāṇa|What does the Agni Purāṇa cover?|An encyclopaedia told by Agni: avatāras, rites, temple building, medicine, grammar, poetics, warfare and law.|
+Bhaviṣya|Idea|Bhaviṣya Purāṇa|What is the Bhaviṣya Purāṇa?|"The future": vows, rites and prophecies of later ages; its text changed much over time.|
+Brahmavaivarta|Idea|Brahmavaivarta Purāṇa|What does it centre on?|Kṛṣṇa as the source of all, with Rādhā; it shaped later Kṛṣṇa devotion in the north and east.|
+Liṅga|Idea|Liṅga Purāṇa|What is the Liṅga Purāṇa?|On Śiva and the liṅga, the pillar of light whose ends Brahmā and Viṣṇu could not find.|
+Skanda|Idea|Skanda Purāṇa|What is the Skanda Purāṇa?|The longest Purāṇa, in many parts, rich in holy places, tīrthas, and the stories behind them. Madhva quotes it often.|
+Vāmana|Idea|Vāmana Purāṇa|What does the Vāmana Purāṇa tell?|Vāmana's three steps, and stories of Śiva and of holy places such as Kurukṣetra.|
+Kūrma|Idea|Kūrma Purāṇa|What is the Kūrma Purāṇa?|Taught by Viṣṇu as the tortoise; it includes the Īśvara Gītā and stories of Sītā's likeness taken by Rāvaṇa.|
+Matsya|Idea|Matsya Purāṇa|What is the Matsya Purāṇa?|Taught by Viṣṇu as the fish to Manu during the flood: creation, kings, vows and temple building.|
+Brahmāṇḍa|Idea|Brahmāṇḍa Purāṇa|What is inside the Brahmāṇḍa Purāṇa?|The cosmic egg and worlds; it holds the Lalitā Sahasranāma and the Adhyātma Rāmāyaṇa.|
+Madhva's view|Dvaita|Reading the rest|How does Madhva use these Purāṇas?|He quotes from all of them, but the sāttvika ones rule; a passage raising another god over Viṣṇu is read as praise of a servant or as said to test the unworthy.|
+Harivaṃśa|Idea|Harivaṃśa|What is the Harivaṃśa?|The supplement, khila, to the Mahābhārata, telling Kṛṣṇa's family and life in detail.|
+Upapurāṇas|Idea|Upapurāṇas|What are the upapurāṇas?|Eighteen lesser Purāṇas, such as the Narasiṃha, Kalki and Devī Bhāgavata, with lists that differ.|
+%Pañcarātra
+@Āgama in depth
+Texts|Idea|108 Saṃhitās|How many Pañcarātra texts are there?|By tradition 108 Saṃhitās; far fewer survive. Lists differ.|
+Texts|Idea|Temple Saṃhitās|Which Saṃhitās guide great temples?|The Īśvara Saṃhitā at Melkoṭe, the Pārameśvara at Śrīraṅgam, and the Pādma for many South Indian temples.|
+Texts|Idea|Ahirbudhnya Saṃhitā|What is the Ahirbudhnya Saṃhitā known for?|Its teaching on Sudarśana, the discus, and on creation through the Lord's powers.|
+Mantras|Line|The eight syllables|ओं नमो नारायणाय\nWhat does it say?|Om, Naaraayan ko pranaam.|Aṣṭākṣara
+Mantras|Line|The twelve syllables|ओं नमो भगवते वासुदेवाय\nWhat does it say?|Om, Bhagwaan Vaasudev ko pranaam.|Dvādaśākṣara
+Mantras|Idea|Dīkṣā|What is dīkṣā in the Āgama?|Initiation by a guru into a mantra and its worship, after which one may worship the Lord in the Āgama way.|
+Theology|Map|Six qualities|What six qualities define Bhagavān here?|Jñāna, knowledge; aiśvarya, lordship; śakti, power; bala, strength; vīrya, unchanging vigour; and tejas, splendour.|
+Theology|Idea|Vyūhas and their tasks|What does each vyūha do?|Saṅkarṣaṇa, Pradyumna and Aniruddha govern the dissolution, creation and keeping of the world, each showing two of the six qualities.|
+Madhva|Dvaita|Tantrasāra in brief|What does Madhva's Tantrasāra Saṅgraha cover?|In four chapters: mantras and their meaning, the worship of the Lord, installing images, and building temples.|
+Madhva|Dvaita|One Lord in all forms|How does Madhva read the vyūhas and avatāras?|All are the one full Lord, without any difference in power or bliss between the forms.|
