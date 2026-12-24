@@ -77,3 +77,15 @@ The debate|Madhva|Full of qualities|How does he answer nirguṇa?|"Without quali
 The debate|Madhva|Freedom stays two|What is freedom for Madhva?|Not merging, but each soul's own bliss in the Lord's presence, forever distinct and dependent.|
 Later rounds|Madhva|His works against it|Which of Madhva's works answer Advaita?|The Māyāvāda Khaṇḍana (मायावादखण्डन), Upādhi Khaṇḍana, Mithyātvānumāna Khaṇḍana and the Tattvoddyota (तत्त्वोद्द्योत).|
 Later rounds|Madhva|The great later debate|How did the debate go on?|Vyāsatīrtha's (व्यासतीर्थ) Nyāyāmṛta (न्यायामृत) attacked Advaita, Madhusūdana answered in the Advaita Siddhi, and Rāmācārya's Taraṅgiṇī replied for Dvaita.|
+%The teaching
+@Arguments
+Adhyāsa|Idea|The preface on adhyāsa|How does Śaṅkara open his Brahma Sūtra Bhāṣya?|By showing that the self and not-self are opposite as light and dark, yet we mix them in every act; this mixing, adhyāsa, is avidyā.|
+Mithyā|Idea|Five definitions of false|How does Advaita define mithyā?|The Advaita Siddhi defends five definitions, the first being "not the object of real or unreal": what is neither sat nor asat.|
+Mithyā|Idea|The world is negated|Why call the world false?|Because knowledge of Brahman sublates it, as waking sublates a dream; what is sublated is not ultimately real.|
+Avidyā|Idea|Proving ignorance|How does Advaita show that avidyā exists?|By experience such as "I do not know", and by its effects; it is positive, bhāva rūpa, though not real.|
+Avidyā|Idea|Two powers|What are avidyā's two powers?|Āvaraṇa, veiling the truth, and vikṣepa, projecting the world.|
+Schools|Idea|Dṛṣṭi-sṛṣṭi vāda|What is dṛṣṭi-sṛṣṭi vāda?|A later Advaita view that the world exists only as it is seen, like a dream.|
+Schools|Idea|Eka-jīva vāda|What is eka-jīva vāda?|The view, held by some, that there is only one jīva whose ignorance projects all else.|
+Freedom|Idea|Jīvanmukti debated|Do all Advaitins accept freedom while living?|Most do, citing the Gītā's sthitaprajña; some say a trace of ignorance remains till death.|
+Madhva|Madhva|Sublation is no proof|How does Madhva answer the dream argument?|Dreams are sublated by waking because waking perception is stronger; nothing stronger sublates the waking world, so it stands real.|
+Madhva|Madhva|"I do not know" shows a knower|How does Madhva answer the proof of avidyā?|"I do not know" is known by the sākṣin as lack of knowledge of some object, not as a positive cosmic ignorance.|
