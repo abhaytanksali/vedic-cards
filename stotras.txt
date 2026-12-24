@@ -12,7 +12,7 @@ Third hymn|Dvaita|Hari is highest|What is the refrain of the third hymn?|Harir e
 @Nakha Stuti
 About it|Idea|Praise of the nails|What is the Nakha Stuti?|Two verses praising Narasiṃha's claws, chanted before and after the Hari Vāyu Stuti. Accounts differ on who wrote them.|
 About it|Idea|Why recited|Why are they recited?|For protection: the claws that tore Hiraṇyakaśipu guard the devotee.|
-%Vāyu and the gurus
+%Vāyu, gurus
 @Hari Vāyu Stuti
 About it|Idea|Trivikrama's hymn|Who wrote the Hari Vāyu Stuti?|Trivikrama Paṇḍitācārya, once an Advaitin, who became Madhva's disciple after debating him for fifteen days.|
 About it|Idea|Its subject|Whom does it praise?|Vāyu in his three forms, Hanumān, Bhīma and Madhva, and through him Hari. It has 41 verses in a long, flowing metre.|
@@ -32,7 +32,7 @@ Hymns|Idea|Kṛṣṇā nī begane bāro|Which Kannada song of his is famous?|"K
 Hymns|Idea|Vādirāja Tīrtha|Who was Vādirāja?|A 16th century head of the Sode maṭha, poet and philosopher, who set up the two-year paryāya at Udupi.|
 Hymns|Idea|Daśāvatāra Stuti|What is his Daśāvatāra Stuti?|A lively hymn on the ten avatāras, set in a dancing metre.|
 Hymns|Idea|Hayagrīva|Which form of Viṣṇu did he worship?|Hayagrīva, the horse-headed giver of knowledge, whose name is his mudrā, "Hayavadana".|
-%Sahasranāma and more
+%Sahasranāma
 @Viṣṇu Sahasranāma
 About it|Idea|Thousand names|What is the Viṣṇu Sahasranāma?|A thousand names of Viṣṇu told by Bhīṣma to Yudhiṣṭhira in the Anuśāsana parvan of the Mahābhārata.|
 About it|Line|The opening prayer|शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम्\nWhat does it say?|Safed kapde pehne, chaand jaise rang waale, chaar haathon waale Vishnu ka dhyaan karo.|
