@@ -129,3 +129,39 @@ Kanakadāsa|Map|Kanakadāsa (कनकदास)|Who was Kanakadāsa?|A warrior 
 Kanakadāsa|Idea|Kanakana Kiṇḍi (कनकन किण्डि)|What is Kanakana Kiṇḍi at Udupi?|The window in the temple wall where, by the tradition, Kṛṣṇa (कृष्ण) turned to face Kanakadāsa, who was praying outside.|
 Later dāsas|Idea|Vijayadāsa and after|Who carried the songs on?|Vijayadāsa (विजयदास), Gopāladāsa and Jagannāthadāsa (जगन्नाथदास), whose Harikathāmṛtasāra (हरिकथामृतसार) sets Madhva's teaching in Kannada verse.|
 In one line|Essence|Madhva in one line|Madhva's teaching in one line?|Hari is supreme, the world is real, souls are his eternal servants, and pure devotion, by his grace, brings each soul its own bliss.|
+%Tattvavāda
+@Arguments
+Knowing|Idea|What a pramāṇa is|How does Madhva define a means of knowledge?|In the Pramāṇa Lakṣaṇa: "yathārthaṃ pramāṇam", what is true to its object. Knowledge that grasps a thing as it is, and the means that gives it.|Pramāṇa Lakṣaṇa
+Knowing|Idea|Kevala and anu|What two kinds of pramāṇa does he name?|Kevala pramāṇa, true knowledge itself, and anupramāṇa, the means that give it: perception, inference and scripture.|
+Knowing|Idea|The sākṣin decides|Who finally judges what is true?|The sākṣin (साक्षी), the soul's own witness-awareness. What it grasps, such as "I am" and "I know", cannot be wrong.|
+Knowing|Idea|Self-validity|What is svataḥ prāmāṇya for Madhva?|Knowledge is taken as true by the sākṣin unless a later valid knowledge shows a fault; doubt needs a reason.|
+Knowing|Idea|Error is real misgrasping|How does Madhva explain the rope and snake?|Abhinava anyathākhyāti: the mind wrongly grasps a real rope as a snake that is not there. Error does not prove the world unreal.|
+Difference|Idea|Difference is the thing itself|Why does difference not need a second thing first?|For Madhva, difference is the very nature of each thing, dharmisvarūpa. Seeing a pot is already seeing it as different.|
+Difference|Idea|Perception shows difference|Why can scripture not deny difference?|Perception, checked by the sākṣin, shows it; scripture that seems to deny it must be read in harmony, not against a valid pramāṇa.|
+Difference|Idea|Upajīvya pramāṇa|What is the upajīvya argument?|A pramāṇa that another depends on cannot be overturned by it. Scripture is heard through perception, so it cannot make perception false.|
+Difference|Idea|Five differences|What are the five differences again?|God from soul, God from matter, soul from soul, soul from matter, and matter from matter, all real and eternal.|
+God|Idea|Independent alone|What does svatantra mean?|Hari alone is independent: in being, knowing and acting. All else, Lakṣmī included, exists and acts by his will.|
+God|Idea|No change in him|How does Hari cause the world without changing?|As its efficient cause, nimitta kāraṇa; prakṛti is the material cause and changes by his will.|
+God|Idea|All names are his|Why do all words name Viṣṇu?|In their full sense, mukhya vṛtti, every word's meaning is complete only in him; in a lesser sense they name gods and things.|
+God|Idea|Qualities are one with him|How can God have qualities and be one?|By viśeṣa: his qualities are not separate from him, yet can be spoken of apart.|
+Souls|Idea|Souls are reflections|What is a soul in relation to God?|A pratibimba, a reflection, like him in being conscious, yet wholly dependent and never him.|
+Souls|Idea|Svarūpa yogyatā|Why are souls graded?|Each soul has its own nature, svarūpa yogyatā, from eternity, which sets its course and its bliss in freedom.|
+Souls|Idea|Three destinies|What three groups do souls fall into?|Mukti yogya, fit for freedom; nitya saṃsārin, ever in rebirth; and tamo yogya, bound for darkness.|
+Souls|Idea|Bliss in grades|Is bliss equal in freedom?|No. Each freed soul enjoys its own innate bliss fully, but bliss differs by nature, ānanda tāratamya, and none envies another.|
+Path|Idea|Knowledge and bhakti|What wins freedom?|Direct knowledge of Hari, aparokṣa jñāna, born of study and bhakti, and finally his grace, prasāda.|
+Path|Idea|Bhakti defined|How does Madhva define bhakti?|Firm love for Hari, greater than for anything else, with knowledge of his greatness: "māhātmya jñāna pūrvakaḥ sudṛḍhaḥ sarvato'dhikaḥ snehaḥ".|
+Path|Idea|Karma's place|Can karma alone free?|No. Duty done without craving purifies and pleases Hari, but freedom comes by knowledge and grace.|
+%After him
+@Commentators
+Jayatīrtha|Idea|Ṭīkācārya|Who was Jayatīrtha?|The great commentator (14th century), called ṭīkācārya, who opened Madhva's terse works for all later study.|
+Jayatīrtha|Idea|Nyāya Sudhā|What is the Nyāya Sudhā?|His vast gloss on Madhva's Anuvyākhyāna, defending Tattvavāda against every school; Mādhvas say "Sudhā vā paṭhanīyā vasudhā vā pālanīyā".|
+Jayatīrtha|Idea|Tattva Prakāśikā|What did he write on the Brahma Sūtra Bhāṣya?|The Tattva Prakāśikā, the standard gloss on it.|
+Jayatīrtha|Idea|Pramāṇa Paddhati and Vādāvalī|Which works of his own are famous?|Pramāṇa Paddhati, on means of knowledge, and Vādāvalī, against the Advaita idea of a false world.|
+Vyāsatīrtha|Idea|Vyāsatraya|What are the Vyāsatraya?|Vyāsatīrtha's three great works: Nyāyāmṛta, Tarka Tāṇḍava and Tātparya Candrikā.|
+Vyāsatīrtha|Idea|Nyāyāmṛta|What does the Nyāyāmṛta do?|It refutes Advaita point by point, starting with five definitions of "false"; Madhusūdana's Advaita Siddhi answered it.|
+Vyāsatīrtha|Idea|Tarka Tāṇḍava|What does the Tarka Tāṇḍava answer?|The Nyāya school of Gaṅgeśa, defending Madhva's view of knowledge and scripture.|
+Vyāsatīrtha|Idea|Tātparya Candrikā|What is the Candrikā?|A commentary on Jayatīrtha's Tattva Prakāśikā that compares the readings of other schools sūtra by sūtra.|
+Vyāsatīrtha|Idea|At Vijayanagara|What was his role at court?|Rājaguru to Kṛṣṇadevarāya, guru of Purandara and Kanaka Dāsa, and installer of 732 Hanumān images by tradition.|
+Later|Idea|Rāghavendra Tīrtha|What did Rāghavendra write?|The Parimala on the Nyāya Sudhā, the Tantradīpikā on the Brahma Sūtra, and notes on many works.|
+Later|Idea|Vādirāja Tīrtha|What did Vādirāja write?|Yuktimallikā, a poem of reasoning for Tattvavāda, and the Tīrtha Prabandha on holy places.|
+Later|Idea|Satyadharma and others|Who carried the study on?|Teachers of the Uttarādi, Rāyara, Vyāsarāja and Udupi maṭhas, with modern scholars like Bannañje Govindācārya.|
