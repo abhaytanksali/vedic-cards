@@ -1,0 +1,202 @@
+# Study sections, numbered in study order. S|section|card file|widget|name. T|section|number of the text's first card in the section|section in the file>text. Cards added later go in a new text with the next free numbers, so card numbers never move.
+S|1|foundations.txt|Foundations|Foundations
+S|2|sanskrit.txt|Sanskrit basics|Sanskrit basics
+S|3|madhva.txt|Madhva|Madhva: his life and Tattvavāda
+S|4|upanishads.txt|Upaniṣads|Madhva's ten Upaniṣads
+S|5|madhva.txt|Madhva|Madhva: his works and after him
+S|6|upanishads.txt|Upaniṣads|The other Upaniṣads
+S|7|brahmasutra.txt|Brahma Sūtras|Brahma Sūtras
+S|8|practice.txt|Daily practice|Daily practice
+S|9|stotras.txt|Stotras|Stotras
+S|10|festivals.txt|Festivals|Festivals and vratas
+S|11|samskaras.txt|Saṃskāras|Saṃskāras and dharma
+S|12|haridasas.txt|Haridāsas|Haridāsas
+S|13|vedas.txt|Vedas|Vedas
+S|14|itihasa.txt|Itihāsa Purāṇa|Itihāsa Purāṇa
+S|15|advaita.txt|Advaita|Advaita
+S|16|visistadvaita.txt|Viśiṣṭādvaita|Viśiṣṭādvaita
+S|17|vedanta-schools.txt|Other Vedānta|Other Vedānta
+S|18|darsanas.txt|Six Darśanas|Six Darśanas
+S|19|jyotisa.txt|Jyotiṣa|Jyotiṣa
+T|1|1|Orientation>The map
+T|1|8|Orientation>Veda
+T|1|25|Orientation>Vedāṅga
+T|1|35|Orientation>Darśana
+T|1|49|Orientation>Smṛti
+T|1|57|Orientation>Core ideas
+T|1|86|The Gītā>Bhagavad Gītā
+T|1|167|The Gītā>Sahasranāma
+T|2|1|Script>Devanagari
+T|2|16|Sandhi>Joining sounds
+T|2|27|Words>Nouns
+T|2|34|Words>Verbs
+T|2|38|Words>Verse words
+T|3|1|His life>Life
+T|3|17|Tattvavāda>Nine truths
+T|3|28|Tattvavāda>Key ideas
+T|3|39|Tattvavāda>Arguments
+T|4|1|Madhva's ten>Overview
+T|4|12|Madhva's ten>Īśa
+T|4|25|Madhva's ten>Kena
+T|4|37|Madhva's ten>Kaṭha
+T|4|59|Madhva's ten>Praśna
+T|4|71|Madhva's ten>Muṇḍaka
+T|4|87|Madhva's ten>Māṇḍūkya
+T|4|100|Madhva's ten>Taittirīya
+T|4|114|Madhva's ten>Aitareya
+T|4|124|Madhva's ten>Chāndogya
+T|4|141|Madhva's ten>Bṛhadāraṇyaka
+T|4|157|Madhva's ten>In depth
+T|5|1|His works>Sarvamūla
+T|5|5|His works>Brahma Sūtra
+T|5|14|His works>Gītā
+T|5|20|His works>Upaniṣads
+T|5|24|His works>Prakaraṇas
+T|5|35|His works>Itihāsa
+T|5|41|His works>Hymns and rites
+T|5|48|After him>Teachers
+T|5|62|After him>Maṭhas
+T|5|67|After him>Haridāsas
+T|5|75|After him>Commentators
+T|6|1|Other principal>Śvetāśvatara
+T|6|15|Other principal>Kauṣītakī
+T|6|23|Other principal>Maitrī
+T|6|31|The rest of the 108>The 108
+T|6|38|The rest of the 108>General
+T|6|65|The rest of the 108>Renunciation
+T|6|84|The rest of the 108>Yoga
+T|6|104|The rest of the 108>Viṣṇu
+T|6|125|The rest of the 108>Śiva
+T|6|142|The rest of the 108>Devī
+T|6|152|Mahāvākyas>Mahāvākyas
+T|7|1|The text>Overview
+T|7|13|Four chapters>Ch 1 Harmony
+T|7|38|Four chapters>Ch 2 No conflict
+T|7|55|Four chapters>Ch 3 The means
+T|7|66|Four chapters>Ch 4 The fruit
+T|7|77|Four chapters>Topic by topic
+T|7|114|Read three ways>Three schools
+T|8|1|Morning>Waking
+T|8|7|Morning>Marks
+T|8|13|Morning>Sandhyāvandana
+T|8|22|Worship>Devapūjā
+T|8|32|Worship>Food as worship
+T|8|36|Worship>Evening
+T|8|40|Through the year>Ekādaśī
+T|8|46|Through the year>Cāturmāsya
+T|9|1|Madhva's hymns>Dvādaśa Stotra
+T|9|8|Madhva's hymns>Nakha Stuti
+T|9|10|Vāyu, gurus>Hari Vāyu Stuti
+T|9|14|Vāyu, gurus>Rāghavendra stotra
+T|9|17|Vāyu, gurus>Poems on Madhva
+T|9|19|Vāyu, gurus>Vyāsatīrtha's hymns
+T|9|21|Vāyu, gurus>Vādirāja's hymns
+T|9|24|Sahasranāma>Viṣṇu Sahasranāma
+T|9|32|Sahasranāma>More hymns
+T|10|1|Spring>The year
+T|10|3|Spring>Caitra
+T|10|6|Spring>Vaiśākha
+T|10|8|Spring>Jyeṣṭha
+T|10|9|Rains>Āṣāḍha
+T|10|11|Rains>Śrāvaṇa
+T|10|16|Rains>Bhādrapada
+T|10|19|Cool months>Āśvayuja
+T|10|23|Cool months>Kārttika
+T|10|28|Cool months>Mārgaśīrṣa
+T|10|31|Cool months>Pauṣa and Māgha
+T|10|35|Cool months>Phālguna
+T|11|1|Saṃskāras>What they are
+T|11|4|Saṃskāras>Before and at birth
+T|11|8|Saṃskāras>Childhood
+T|11|12|Saṃskāras>Upanayana
+T|11|17|Saṃskāras>Vivāha
+T|11|21|Family>Lineage
+T|11|26|Family>Āśramas
+T|11|31|Dharma>Death rites
+T|11|34|Dharma>Śrāddha
+T|11|39|Dharma>The texts
+T|12|1|The movement>Overview
+T|12|9|Purandara, Kanaka>Purandara Dāsa
+T|12|15|Purandara, Kanaka>Kanaka Dāsa
+T|12|20|Later dāsas>Vijaya Dāsa
+T|12|23|Later dāsas>Jagannātha Dāsa
+T|12|28|Later dāsas>Others
+T|13|1|The Veda>Overview
+T|13|12|The Veda>Four Saṃhitās
+T|13|22|The Veda>Brāhmaṇas
+T|13|27|The Veda>Vedāṅgas
+T|13|35|Sūktas>Gāyatrī
+T|13|40|Sūktas>Puruṣa sūkta
+T|13|45|Sūktas>Nāsadīya
+T|13|49|Sūktas>Śrī sūkta
+T|13|52|Sūktas>Other hymns
+T|13|57|Recitation>Svara and pāṭha
+T|13|64|Recitation>Mādhva practice
+T|14|1|Itihāsa>Overview
+T|14|6|Itihāsa>Mahābhārata
+T|14|19|Itihāsa>Rāmāyaṇa
+T|14|29|Itihāsa>Rāmāyaṇa story
+T|14|64|Itihāsa>Mahābhārata story
+T|14|110|Purāṇa>Overview
+T|14|116|Purāṇa>Bhāgavata
+T|14|126|Purāṇa>Other Purāṇas
+T|14|133|Purāṇa>Bhāgavata story
+T|14|168|Purāṇa>More Purāṇas
+T|14|183|Pañcarātra>The Āgama
+T|14|190|Pañcarātra>In practice
+T|14|194|Pañcarātra>Āgama in depth
+T|15|1|Śaṅkara>His life
+T|15|8|Śaṅkara>His works
+T|15|13|Śaṅkara>Verses
+T|15|22|The teaching>Brahman
+T|15|28|The teaching>Māyā
+T|15|35|The teaching>The Self
+T|15|41|The teaching>Liberation
+T|15|49|The teaching>Arguments
+T|15|59|After Śaṅkara>Teachers
+T|15|67|After Śaṅkara>Madhva's reply
+T|16|1|Rāmānuja>Before him
+T|16|5|Rāmānuja>His life
+T|16|11|Rāmānuja>His works
+T|16|15|The teaching>Three realities
+T|16|24|The teaching>The path
+T|16|28|The teaching>Madhva's reply
+T|16|32|The teaching>Arguments
+T|16|38|After him>Two schools
+T|17|1|Bhedābheda>Overview
+T|17|3|Bhedābheda>Bhāskara
+T|17|6|Bhedābheda>Nimbārka
+T|17|10|Bhedābheda>In depth
+T|17|12|Śuddhādvaita>Vallabha
+T|17|20|Śuddhādvaita>In depth
+T|17|23|Caitanya>Acintya bhedābheda
+T|17|30|Caitanya>Madhva's reply
+T|17|34|Caitanya>In depth
+T|18|1|Sāṅkhya Yoga>Overview
+T|18|6|Sāṅkhya Yoga>Sāṅkhya
+T|18|14|Sāṅkhya Yoga>Yoga
+T|18|21|Sāṅkhya Yoga>Yoga sūtras
+T|18|25|Nyāya Vaiśeṣika>Nyāya
+T|18|31|Nyāya Vaiśeṣika>Vaiśeṣika
+T|18|37|Nyāya Vaiśeṣika>Key sūtras
+T|18|40|Mīmāṃsā, nāstika>Pūrva Mīmāṃsā
+T|18|48|Mīmāṃsā, nāstika>Vedānta in brief
+T|18|50|Mīmāṃsā, nāstika>Nāstika schools
+T|19|1|Building blocks>Foundations
+T|19|8|Building blocks>Grahas
+T|19|16|Building blocks>Rāśis
+T|19|22|Building blocks>Bhāvas
+T|19|29|Building blocks>Nakṣatras
+T|19|36|Building blocks>Pañcāṅga
+T|19|50|Reading tools>Dṛṣṭi
+T|19|55|Reading tools>Strength
+T|19|61|Reading tools>Yogas
+T|19|68|Reading tools>Jaimini
+T|19|74|Reading tools>Houses in depth
+T|19|111|Reading tools>Advanced
+T|19|121|Timing>Daśās
+T|19|127|Timing>Gochara
+T|19|133|Timing>Reading a chart
+T|19|138|Timing>Muhūrta
+T|19|151|Timing>Matching
+T|19|161|Timing>Daśā practice
