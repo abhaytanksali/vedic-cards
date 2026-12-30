@@ -164,7 +164,7 @@ Canto 1|Idea|At Naimiṣa|Where is the Bhāgavata told?|In the Naimiṣa forest,
 Canto 1|Idea|Vyāsa's unease|Why did Vyāsa write the Bhāgavata?|After the Vedas and the Mahābhārata he still felt empty. Nārada told him to sing the Lord's glories plainly.|
 Canto 1|Idea|Parīkṣit's curse|How does Parīkṣit come to hear it?|He insulted a meditating sage and was cursed by the sage's son to die by the snake Takṣaka in seven days. He sat by the Gaṅgā, and Śuka came.|
 Canto 2|Idea|Śuka begins|What does Śuka teach first?|To fix the mind on the Lord at the hour of death, and to see the world as his cosmic body.|
-Canto 2|Line|The four verses|अहमेवासमेवाग्रे नान्यद्यत्सदसत्परम्\nWhat does it say?|शुरुआत में सिर्फ़ मैं ही था। मेरे सिवा और कुछ नहीं था।|Bhāgavata 2.9.32
+Canto 2|Line|The four verses|अहमेवासमेवाग्रे नान्यद्यत्सदसत्परम्\nWhat does it say?|शुरुआत में सिर्फ़ मैं ही था। मेरे सिवा और कुछ नहीं था, न जो है, न जो नहीं है, न उनसे परे।|Bhāgavata 2.9.32
 Canto 2|Idea|Catuḥślokī|What is the catuḥślokī?|Four verses the Lord taught Brahmā, said to hold the whole Bhāgavata in seed.|Bhāgavata 2.9.32 to 35
 Canto 3|Idea|Vidura and Maitreya|Who teaches creation in canto 3?|The sage Maitreya, to Vidura, who left Hastināpura before the war.|
 Canto 3|Idea|Varāha|What does Varāha do?|The Lord as a boar lifts the Earth from the ocean and kills Hiraṇyākṣa.|
