@@ -3,51 +3,85 @@
 %Spring
 @The year
 How it runs|Idea|A lunar year|How is the festival year counted?|By lunar months, from Caitra to Phālguna, each ending at the new moon in South India. Festival days fall on set tithis.|
+?When does a South Indian lunar month end?|At the new moon|At the full moon|On the solar month's last day|Festival days fall on set tithis.
 How it runs|Idea|Follow the pañcāṅga|Why can dates differ from other calendars?|Mādhva maṭhas set dates by their own rules, such as for Ekādaśī and Janmāṣṭamī. Check the Uttarādi, Rāyara or your own maṭha's pañcāṅga.|
+?Whose dates should a Mādhva follow?|The maṭha's own pañcāṅga|Any national calendar|The government holiday list|Maṭhas set Ekādaśī and Janmāṣṭamī by their rules.
 @Caitra
 Yugādi|Idea|Yugādi (युगादि)|What is Yugādi?|New Year on Caitra Śukla Pratipadā: oil bath, new clothes, bevu bella, neem with jaggery, and hearing the year's pañcāṅga.|
+?When is Yugādi?|Caitra Śukla Pratipadā|Kārttika Śukla Pratipadā|Āśvayuja Śukla Daśamī|New Year, with bevu bella and the pañcāṅga.
 Yugādi|Idea|Bevu bella|Why neem with jaggery?|Bitter and sweet together: accepting both joy and sorrow in the year as the Lord's gift.|
+?What does bevu bella stand for?|Accepting joy and sorrow as his gift|A wish for a sweet year only|Driving away evil spirits|Neem and jaggery, bitter and sweet.
 Rāma Navamī|Idea|Rāma Navamī|When is Rāma's birth kept?|On Caitra Śukla Navamī, with a fast till midday, pūjā, Rāmāyaṇa reading and pānaka, a jaggery drink.|
+?What drink is offered on Rāma Navamī?|Pānaka, a jaggery drink|Pañcāmṛta, the five nectars|Buttermilk with spices|With a fast till midday.
 @Vaiśākha
 Narasiṃha|Idea|Narasiṃha Jayantī|When is Narasiṃha's day?|Vaiśākha Śukla Caturdaśī, kept with a fast till dusk, the time he came out of the pillar.|
+?Why is Narasiṃha Jayantī's fast kept till dusk?|He came out of the pillar at dusk|He killed the demon at dawn|The moon rises late that day|Vaiśākha Śukla Caturdaśī.
 Narasiṃha|Idea|Akṣaya Tṛtīyā|What is Akṣaya Tṛtīyā?|Vaiśākha Śukla Tṛtīyā, a day when good deeds and gifts bear lasting fruit; also Paraśurāma's birthday.|
+?What is special about Akṣaya Tṛtīyā?|Good deeds bear lasting fruit|It begins the Cāturmāsya|It is Kṛṣṇa's birthday|Also Paraśurāma's birthday.
 @Jyeṣṭha
 Jyeṣṭha|Idea|Nirjala Ekādaśī|What is special about Jyeṣṭha Śukla Ekādaśī?|Called Nirjala or Bhīma Ekādaśī: Bhīma, who could not fast often, kept this one without even water. For Mādhvas every Ekādaśī is a fast anyway.|
+?Why is it called Bhīma Ekādaśī?|Bhīma kept this one without water|Bhīma was born on that day|Bhīma killed a demon on it|For Mādhvas every Ekādaśī is a fast.
 %Rains
 @Āṣāḍha
 Āṣāḍha|Idea|Śayanī Ekādaśī|What begins on Āṣāḍha Śukla Ekādaśī?|The Lord's sleep and Cāturmāsya. Many Mādhvas take taptamudrā from their maṭha head on this day.|
+?What do many Mādhvas take on Śayanī Ekādaśī?|Taptamudrā from their maṭha head|The sacred thread, renewed|A dip in the Gaṅgā|The Lord's sleep; Cāturmāsya starts.
 Āṣāḍha|Idea|Vyāsa Pūrṇimā|Why is Āṣāḍha Pūrṇimā holy?|It honours Vedavyāsa and all gurus; renunciants begin their Cāturmāsya vow with Vyāsa pūjā.|
+?Whom does Vyāsa Pūrṇimā honour?|Vedavyāsa and all gurus|The ancestors of the family|The sun and the moon|Renunciants start their Cāturmāsya vow.
 @Śrāvaṇa
 Śrāvaṇa|Idea|Varamahālakṣmī|When is Varamahālakṣmī vrata kept?|On the Friday before Śrāvaṇa Pūrṇimā, worshipping Lakṣmī in a kalaśa for the family's welfare.|
+?When is Varamahālakṣmī?|The Friday before Śrāvaṇa Pūrṇimā|The first day of Āśvayuja Navarātri|The new moon night of Dīpāvalī|Lakṣmī in a kalaśa for the family's welfare.
 Śrāvaṇa|Idea|Upākarma|What is Upākarma?|Renewing the sacred thread and restarting Veda study, on Śrāvaṇa Pūrṇimā for most Ṛg and Yajur Vedins; Sāma Vedins keep it later.|
+?What is renewed at Upākarma?|The sacred thread and Veda study|The vows taken at marriage|The images in the home shrine|Śrāvaṇa Pūrṇimā for most; Sāma Vedins later.
 Śrāvaṇa|Idea|Rāghavendra Ārādhanā|When is Rāghavendra's day?|Śrāvaṇa Kṛṣṇa Dvitīyā, the day he entered the tomb at Mantrālaya in 1671, kept over three days there.|
+?What is Rāghavendra Ārādhanā?|The day he entered the tomb, 1671|The day of his birth|The day he became maṭha head|Śrāvaṇa Kṛṣṇa Dvitīyā, three days at Mantrālaya.
 Śrāvaṇa|Idea|Kṛṣṇa Janmāṣṭamī|How do Mādhvas keep Janmāṣṭamī?|With a fast, pūjā at midnight, and arghya to the moon at moonrise, as Kṛṣṇa was born at moonrise; dates follow Mādhva rules on aṣṭamī and Rohiṇī.|
+?When is arghya given to the moon on Janmāṣṭamī?|At moonrise|At sunrise|At noon|Kṛṣṇa was born at moonrise.
 Śrāvaṇa|Idea|Viṭlapiṇḍi|What follows Janmāṣṭamī at Udupi?|Viṭlapiṇḍi, the next day's festival, with the Lord's procession and pots of curd broken by young men.|
+?What happens on Viṭlapiṇḍi?|Curd pots broken, the Lord's procession|A night of silent fasting|Lamps floated on the river|The day after Janmāṣṭamī.
 @Bhādrapada
 Bhādrapada|Idea|Gaṇeśa Caturthī|What is kept on Bhādrapada Śukla Caturthī?|Gaṇeśa's festival, with Gaurī worshipped the day before. For Mādhvas Gaṇeśa is a deva serving Hari.|
+?How do Mādhvas see Gaṇeśa?|A deva serving Hari|The supreme God|A form of Viṣṇu himself|Gaurī is worshipped the day before.
 Bhādrapada|Idea|Ananta Caturdaśī|What is Ananta vrata?|Bhādrapada Śukla Caturdaśī: worship of Ananta Padmanābha, Viṣṇu on Śeṣa, with a fourteen-knotted thread tied on the arm.|
+?What is tied on the arm on Ananta Caturdaśī?|A fourteen-knotted thread|A black thread for protection|A thread of tulasī beads|Worship of Viṣṇu on Śeṣa.
 Bhādrapada|Idea|Mahālaya|What is Mahālaya pakṣa?|The dark fortnight after Bhādrapada Pūrṇimā, for offerings to the ancestors, ending on Mahālaya Amāvāsyā.|
+?What is Mahālaya for?|Offerings to the ancestors|Worship of Devī|Starting Veda study|Ends on Mahālaya Amāvāsyā.
 %Cool months
 @Āśvayuja
 Navarātri|Idea|Navarātri|How is Navarātri kept?|Nine nights of Devī worship from Āśvayuja Śukla Pratipadā; many homes set up a display of dolls.|
+?What do many homes set up at Navarātri?|A display of dolls|A tall bamboo pole|Lamps on the roof|Nine nights of Devī worship.
 Navarātri|Idea|Sarasvatī pūjā|What is worshipped on Mahānavamī?|Sarasvatī, with books and tools placed before her, and Āyudha pūjā.|
+?What is placed before Sarasvatī?|Books and tools|Grains and fruits|Coins and gold|And Āyudha pūjā.
 Madhva Jayantī|Idea|Madhva Jayantī|When is Madhva's birth kept?|On Vijayadaśamī, Āśvayuja Śukla Daśamī, the tradition's day of his birth in 1238.|
+?When is Madhva Jayantī?|Vijayadaśamī|Māgha Śukla Navamī|Vyāsa Pūrṇimā|The tradition's day of his birth, 1238.
 Madhva Jayantī|Idea|How it is kept|What is done on Madhva Jayantī?|Reading of the Sumadhva Vijaya, his works and processions at maṭhas, and new students starting study.|
+?What starts at maṭhas on Madhva Jayantī?|New students begin study|The two-year paryāya|The Cāturmāsya vow|With Sumadhva Vijaya readings.
 @Kārttika
 Dīpāvalī|Idea|Naraka Caturdaśī|What is Naraka Caturdaśī?|Āśvayuja Kṛṣṇa Caturdaśī: an oil bath before dawn, remembering Kṛṣṇa's killing of Narakāsura.|
+?What is remembered on Naraka Caturdaśī?|Kṛṣṇa killing Narakāsura|Rāma's return to Ayodhyā|Vāmana sending Bali below|An oil bath before dawn.
 Dīpāvalī|Idea|Bali Pratipadā|What is Bali Pratipadā?|Kārttika Śukla Pratipadā, honouring King Bali, whom Vāmana sent to the underworld and blessed.|
+?Whom does Bali Pratipadā honour?|King Bali, blessed by Vāmana|King Janaka, father of Sītā|King Prahlāda's son|Kārttika Śukla Pratipadā.
 Kārttika|Idea|Prabodhinī Ekādaśī|What ends on Kārttika Śukla Ekādaśī?|The Lord's sleep and Cāturmāsya.|
 Kārttika|Idea|Tulasī vivāha|When is Tulasī's wedding?|On Utthāna Dvādaśī, the next day, Tulasī is married to Kṛṣṇa with lamps and amla branches.|
+?To whom is Tulasī married?|Kṛṣṇa|Rāma|Śiva|Utthāna Dvādaśī, with lamps and amla branches.
 Kārttika|Idea|Kārttika dīpa|Why are lamps lit all month?|Lamps offered in Kārttika please Hari greatly; homes and temples light rows of them.|
 @Mārgaśīrṣa
 Mārgaśīrṣa|Idea|Gītā Jayantī|When is the Gītā's day?|Mārgaśīrṣa Śukla Ekādaśī, the day Kṛṣṇa taught Arjuna.|
+?What is Gītā Jayantī?|The day Kṛṣṇa taught Arjuna|The day Vyāsa wrote the Gītā|Kṛṣṇa's birthday|Mārgaśīrṣa Śukla Ekādaśī.
 Mārgaśīrṣa|Idea|Dhanurmāsa|What is Dhanurmāsa?|The solar month of Dhanus, mid-December to mid-January, with pūjā before dawn and huggi, rice and moong offered to the Lord.|
+?What is offered in Dhanurmāsa?|Huggi, rice and moong|Pānaka, a jaggery drink|Ellu bella, sesame and jaggery|Pūjā before dawn.
 Mārgaśīrṣa|Idea|Vaikuṇṭha Ekādaśī|What is Vaikuṇṭha Ekādaśī?|An Ekādaśī in Dhanurmāsa when temples open the northern gate, Vaikuṇṭha dvāra.|
+?What opens on Vaikuṇṭha Ekādaśī?|The temple's northern gate|The maṭha's treasure room|The sanctum to all castes|Vaikuṇṭha dvāra, in Dhanurmāsa.
 @Pauṣa and Māgha
 Saṅkrānti|Idea|Makara Saṅkrānti|What is Saṅkrānti?|The Sun's entry into Capricorn, around January 14: ellu bella, sesame and jaggery, shared with friends.|
+?What is shared at Saṅkrānti?|Ellu bella, sesame and jaggery|Bevu bella, neem and jaggery|Huggi, rice and moong|The Sun enters Capricorn.
 Udupi|Idea|Paryāya|What is the Udupi paryāya?|The handover of Kṛṣṇa's worship from one of the eight maṭhas to the next every two years, in January of even years, a great festival.|
+?What is the paryāya?|Handover of Udupi Kṛṣṇa's worship|A pilgrimage around Udupi|The Udupi chariot festival|Every two years, among the eight maṭhas.
 Māgha|Idea|Ratha Saptamī|What is Ratha Saptamī?|Māgha Śukla Saptamī, the Sun's day, with a bath using arka leaves.|
+?Which leaves are used on Ratha Saptamī?|Arka leaves|Tulasī leaves|Mango leaves|Māgha Śukla Saptamī, the Sun's day.
 Māgha|Idea|Madhva Navamī|What is Madhva Navamī?|Māgha Śukla Navamī, the day, in 1317 by the usual date, that Madhva disappeared from view while teaching the Aitareya Upaniṣad at the Anantēśvara temple in Udupi, by tradition going to Badarī.|
+?What is Madhva Navamī?|The day Madhva disappeared from view|The day of Madhva's birth|The day he met Vyāsa|While teaching the Aitareya Upaniṣad.
 @Phālguna
 Phālguna|Idea|Mahāśivarātri|How do Mādhvas see Śivarātri?|As a day to honour Rudra, a great devotee of Hari and high in the order of souls, with a fast and night vigil by many.|
+?How do Mādhvas see Rudra on Śivarātri?|A great devotee of Hari|The highest God of all|A form of Viṣṇu himself|High in the order of souls.
 Phālguna|Idea|Holi and Kāmadahana|What is Phālguna Pūrṇimā?|Holi in the north; in Karnataka, Kāmadahana, the burning of Kāma by Śiva.|
+?What is Kāmadahana?|The burning of Kāma by Śiva|The burning of Holikā|The killing of Kaṃsa|Karnataka's Holi.
