@@ -3,224 +3,398 @@
 %Itihāsa
 @Overview
 What they are|Term|Itihāsa (इतिहास)|What does itihāsa mean?|"So indeed it was": the two great epics, the Mahābhārata and the Rāmāyaṇa, told as what truly happened.|
+?What does "itihāsa" mean?|So indeed it was|Story of the gods|Song of the ancients|The two epics, told as what truly happened.
 What they are|Line|The fifth Veda|इतिहासपुराणं पञ्चमं वेदानां वेदम्\nWhat does it say?|इतिहास और पुराण वेदों में पाँचवाँ वेद हैं।|Chāndogya 7.1.2
+?What are Itihāsa and Purāṇa called?|The fifth Veda|The sixth limb of the Veda|The Veda for kings|"Pañcamaṃ vedānāṃ vedam."
 What they are|Dvaita|What counts as scripture|Which texts does Madhva count as true scripture?|The four Vedas, the Pañcarātra, the Mahābhārata, the original Rāmāyaṇa, and the Purāṇas that agree with them.|
+?Which Rāmāyaṇa counts as scripture for Madhva?|The original, Mūla Rāmāyaṇa|Every regional retelling|Only Tulsīdās's version|With the Vedas, Pañcarātra, Bhārata.
 What they are|Line|The list Madhva quotes|ऋगादयश्च चत्वारः पञ्चरात्रं च भारतम् मूलरामायणं चैव\nWhat does it say?|ऋग्वेद आदि चारों वेद, पंचरात्र, महाभारत और मूल रामायण, यही शास्त्र हैं।|Skanda, quoted by Madhva
 What they are|Dvaita|Why the epics matter|Why read the epics after the Veda?|They open the Veda's meaning for all, in stories. For Madhva they teach the same Lord and the same order of souls as the Veda.|
+?Why do the epics matter, for Madhva?|They open the Veda's meaning in stories|They replace the Veda for this age|They are only good literature|Same Lord, same order of souls.
 @Mahābhārata
 The text|Idea|The great epic|What is the Mahābhārata?|Vyāsa's epic of about 100,000 verses in eighteen parvan (पर्वन्), books, on the war of the Pāṇḍavas and Kauravas, and on dharma.|
+?How many parvans has the Mahābhārata?|Eighteen|Twelve|Seven|About 100,000 verses.
 The text|Line|All is here|यदिहास्ति तदन्यत्र यन्नेहास्ति न तत्क्वचित्\nWhat does it say?|जो यहाँ है, वह और जगह भी है। जो यहाँ नहीं है, वह कहीं नहीं है।|Mahābhārata 1.56.33
+?What does "yad ihāsti tad anyatra" claim?|What is here is found elsewhere; not here, nowhere|Only kings may read this book|The book was heard, not written|"All is here."
 The text|Idea|Inside it|What famous texts are inside it?|The Bhagavad Gītā (Bhīṣma parvan), the Viṣṇu Sahasranāma (Anuśāsana parvan), Vidura nīti, and the Nala and Sāvitrī stories.|
+?In which parvan is the Gītā?|Bhīṣma parvan|Anuśāsana parvan|Śānti parvan|The Sahasranāma is in the Anuśāsana.
 The text|Line|Where dharma is|यतो धर्मस्ततो जयः\nWhat does it say?|जहाँ धर्म है, वहाँ जीत है।|Mahābhārata 6.41.55
+?What does "yato dharmas tato jayaḥ" say?|Where dharma is, there is victory|Victory makes one righteous|Dharma is born of war|Victory follows dharma.
 Madhva's reading|Dvaita|Tātparya Nirṇaya|What did Madhva write on it?|The Mahābhārata Tātparya Nirṇaya (महाभारततात्पर्यनिर्णय), the epic's final meaning in 32 chapters, from Rāma's story through Kṛṣṇa's.|
+?What is the Mahābhārata Tātparya Nirṇaya?|Madhva's work on the epic's final meaning|A Purāṇa about the Pāṇḍavas|Vyāsa's own short version|32 chapters, Rāma's story to Kṛṣṇa's.
 Madhva's reading|Dvaita|Three ways to read it|In how many ways is it read?|Three, as it starts in three places: as history (from Āstīka), as moral teaching (from Manu) and as the Lord's glory (from Uparicara).|
+?In how many ways can the epic be read?|Three: history, morals, the Lord's glory|Two: the plain sense and the hidden|One: as a record of history only|It starts in three places.
 Madhva's reading|Dvaita|Kṛṣṇa is the centre|What is its one aim, for Madhva?|To show Kṛṣṇa, Viṣṇu, as highest, with every hero and every event serving that end.|
+?Who is at the centre of the epic, for Madhva?|Kṛṣṇa, Viṣṇu|Arjuna, the archer|Yudhiṣṭhira, the just king|Every hero serves that end.
 Madhva's reading|Dvaita|Bhīma is Vāyu|Who is the hero after Kṛṣṇa?|Bhīma (भीम), the second form of Vāyu, chief of souls, who kills Duryodhana and carries out the Lord's will.|
+?Who is Bhīma, for Madhva?|The second form of Vāyu|An avatāra of Indra|A form of Yama|Chief of souls; kills Duryodhana.
 Madhva's reading|Dvaita|The Pāṇḍavas as gods|Who are the Pāṇḍavas, for Madhva?|Gods come down: Yudhiṣṭhira is Yama, Bhīma Vāyu, Arjuna Indra, the twins the Aśvins; Draupadī holds several goddesses.|
+?Which god is Yudhiṣṭhira?|Yama|Indra|Vāyu|Arjuna is Indra; the twins the Aśvins.
 Madhva's reading|Dvaita|The Kauravas as demons|Who is Duryodhana, for Madhva?|Kali (कलि) himself, the demon of the age, with his brothers as asuras; hatred of Kṛṣṇa marks them.|
+?Who is Duryodhana, for Madhva?|Kali, demon of the age|An avatāra of Śiva|A good king led astray|His brothers are asuras.
 Key people|Idea|Bhīṣma|Who is Bhīṣma?|The grandsire, who vowed never to marry or rule. On his bed of arrows he taught Yudhiṣṭhira dharma and the Thousand Names of Viṣṇu.|
+?What did Bhīṣma teach on his bed of arrows?|Dharma and the thousand names|The skills of the battlefield|The rules of the dice game|To Yudhiṣṭhira.
 Key people|Idea|Vidura|Who is Vidura?|The wise half brother of Dhṛtarāṣṭra, Yama born on earth, whose counsel the blind king ignored.|
+?Who is Vidura on earth?|Yama|Indra|Brahmā|The wise half brother of Dhṛtarāṣṭra.
 Key people|Idea|Karṇa|Who is Karṇa?|Kuntī's first son, raised by a charioteer, generous and brave, but on the side of adharma (अधर्म) by his own choice.|
+?Why does Karṇa stand with adharma?|By his own choice|Because of a curse|Because Kṛṣṇa asked him|Generous and brave, Kuntī's first son.
 @Rāmāyaṇa
 The text|Idea|Vālmīki's epic|What is the Rāmāyaṇa?|The ādi kāvya (आदिकाव्य), first poem, by Vālmīki: Rāma's life in seven kāṇḍa (काण्ड), books, in about 24,000 verses.|
+?Why is the Rāmāyaṇa the ādi kāvya?|It is the first poem|It is the oldest Veda|It is the longest epic|Vālmīki's, about 24,000 verses.
 The text|Line|The first verse|मा निषाद प्रतिष्ठां त्वमगमः शाश्वतीः समाः\nWhat does it say?|हे शिकारी, तुझे कभी भी शांति और मान नहीं मिलेगा।|Rāmāyaṇa 1.2.15
 The text|Idea|Born of grief|How was the first verse born?|Vālmīki saw a hunter kill one of a pair of birds. His śoka (शोक), grief, became śloka (श्लोक), verse.|
+?How was the first śloka born?|From Vālmīki's grief at a slain bird|From a dream sent by Brahmā|From a song of the gandharvas|Śoka became śloka.
 The text|Map|Seven books|What are the seven kāṇḍas?|Bāla, Ayodhyā, Araṇya, Kiṣkindhā, Sundara, Yuddha and Uttara.|
+?Which kāṇḍa comes after Kiṣkindhā?|Sundara|Araṇya|Yuddha|Bāla, Ayodhyā, Araṇya, Kiṣkindhā, Sundara, Yuddha, Uttara.
 The text|Line|Dharma in a body|रामो विग्रहवान् धर्मः\nWhat does it say?|राम धर्म का शरीर रूप हैं।|Rāmāyaṇa 3.37.13
+?What does "rāmo vigrahavān dharmaḥ" say?|Rāma is dharma in a body|Rāma fought for dharma|Rāma taught dharma to kings|Dharma in a body.
 Madhva's reading|Dvaita|Rāma is Viṣṇu himself|Who is Rāma, for Madhva?|Viṣṇu himself, full and flawless. His grief at losing Sītā is a show, to teach and to mislead the wicked.|
+?Is Rāma's grief for Sītā real, for Madhva?|No, a show to teach and mislead the wicked|Yes, he truly suffered as any man would|Yes, but only for a short moment|Viṣṇu himself, full and flawless.
 Madhva's reading|Dvaita|Sītā is Lakṣmī|Who is Sītā?|Lakṣmī, never truly touched by Rāvaṇa. He carried off only a likeness, while the true Sītā stayed with Agni.|
+?Whom did Rāvaṇa carry off, for Madhva?|Only a likeness of Sītā|Sītā herself, Lakṣmī|Sītā's maid in disguise|The true Sītā stayed with Agni.
 Madhva's reading|Dvaita|Hanumān is Vāyu|Who is Hanumān?|The first form of Vāyu (वायु), chief of souls and Rāma's greatest devotee. His bhakti is the model for every Mādhva.|
+?Why is Hanumān the model devotee?|He is Vāyu, Rāma's greatest devotee|He was the strongest monkey|He brought back the mountain|The first form of Vāyu.
 Madhva's reading|Dvaita|Mūla Rāmāyaṇa|What is the "original Rāmāyaṇa"?|An original version Madhva names as scripture, now lost. The Vālmīki text is honoured where it agrees with it.|
+?What is the Mūla Rāmāyaṇa?|An original version, now lost|Vālmīki's first draft|A Kannada retelling|Vālmīki's honoured where it agrees.
 Key moments|Idea|Sundara kāṇḍa|Why is the Sundara kāṇḍa loved?|It tells Hanumān's leap to Laṅkā and his finding of Sītā. It is read for strength and in hard times.|
+?What does the Sundara kāṇḍa tell?|Hanumān's leap and finding Sītā|Rāma's crowning in Ayodhyā|The building of the great bridge|Read for strength in hard times.
 %Purāṇa
 @Overview
 What they are|Term|Purāṇa (पुराण)|What is a Purāṇa?|"Ancient": a text of the Lord's deeds, creation and the ages, told so all can hear.|
+?What does "purāṇa" mean?|Ancient|Sacred|Complete|The Lord's deeds, creation and the ages.
 What they are|Map|Five marks|What five subjects does a Purāṇa cover?|Pañca lakṣaṇa (पञ्चलक्षण): sarga, creation; pratisarga, re-creation; vaṃśa, lineages; manvantara, the ages of Manus; and vaṃśānucarita, stories of the kings.|
+?Which is one of the five marks of a Purāṇa?|Manvantara, the ages of Manus|Prāṇāyāma, control of breath|Śikṣā, the study of sounds|Sarga, pratisarga, vaṃśa, manvantara, vaṃśānucarita.
 What they are|Map|Eighteen great Purāṇas|How many great Purāṇas are there?|Eighteen mahāpurāṇa (महापुराण), such as the Viṣṇu, Bhāgavata, Nārada, Garuḍa, Padma, Varāha, Śiva, Skanda, Liṅga and Brahmāṇḍa, with eighteen lesser upapurāṇas.|
 Three kinds|Map|Sāttvika, rājasa, tāmasa|How does the Padma Purāṇa sort them?|By guṇa: six sāttvika (Viṣṇu, Nārada, Bhāgavata, Garuḍa, Padma, Varāha), six rājasa and six tāmasa.|
+?Which Purāṇa is sāttvika?|Varāha|Śiva|Liṅga|Viṣṇu, Nārada, Bhāgavata, Garuḍa, Padma, Varāha.
 Three kinds|Dvaita|Which are fully reliable|Which Purāṇas does Madhva follow?|Chiefly the sāttvika ones, which praise Viṣṇu. Other passages are taken only where they agree with the Veda.|
+?Which Purāṇas are fully reliable, for Madhva?|Chiefly the sāttvika ones|All eighteen equally|Only the Bhāgavata|Others only where they agree with the Veda.
 Three kinds|Dvaita|Puzzling passages|How are passages that praise other gods read?|As praise of those gods as servants of Viṣṇu, or as said to mislead the unworthy. They never undo the Veda.|
+?How are puzzling passages read?|Praise of servants, or said to mislead|As overriding the Veda|As later errors to delete|They never undo the Veda.
 @Bhāgavata
 The text|Idea|Śrīmad Bhāgavatam|What is the Bhāgavata?|The best loved Purāṇa: twelve skandha (स्कन्ध), cantos, of about 18,000 verses, told by Śuka to king Parīkṣit in his last seven days.|
+?To whom did Śuka tell the Bhāgavata?|King Parīkṣit|King Janaka|Sage Vyāsa|In his last seven days.
 The text|Line|The first verse|जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्\nWhat does it say?|जिससे इस संसार का जन्म आदि होता है, जो सब जानता है और अपने आप में स्वतंत्र है।|Bhāgavata 1.1.1
 The text|Line|Kṛṣṇa is the Lord himself|कृष्णस्तु भगवान्स्वयम्\nWhat does it say?|कृष्ण तो खुद भगवान हैं।|Bhāgavata 1.3.28
+?What does "kṛṣṇas tu bhagavān svayam" say?|Kṛṣṇa is the Lord himself|Kṛṣṇa is a part of the Lord|Kṛṣṇa serves the Lord|The Lord himself.
 The text|Idea|The tenth canto|What is in the tenth skandha?|Kṛṣṇa's life: his birth, childhood in Vraja, the rāsa, the killing of Kaṃsa and his life in Dvārakā.|
+?What does the tenth canto tell?|Kṛṣṇa's life|Prahlāda's story|The ages of Kali|Vraja, Mathurā, Dvārakā.
 The text|Idea|Uddhava Gītā|What is the Uddhava Gītā?|Kṛṣṇa's last teaching to Uddhava in the eleventh canto, on bhakti, renunciation and knowledge.|
+?What is the Uddhava Gītā?|Kṛṣṇa's last teaching, canto 11|Arjuna's questions, canto 6|Śuka's first lesson, canto 2|Bhakti, renunciation and knowledge.
 Madhva's reading|Dvaita|Bhāgavata Tātparya|What did Madhva write on it?|The Bhāgavata Tātparya Nirṇaya (भागवततात्पर्यनिर्णय), notes on hard verses, citing many lost texts to show the Lord's supremacy and difference.|
+?What does the Bhāgavata Tātparya do?|Notes hard verses, citing lost texts|Tells Madhva's own life|Lists the Purāṇas by guṇa|The Lord's supremacy and difference.
 Madhva's reading|Dvaita|Its gist|What is its gist, for Madhva?|That Hari is supreme, souls serve him, and bhakti with right knowledge wins his grace.|
+?What is the Bhāgavata's gist, for Madhva?|Hari supreme; bhakti with knowledge wins grace|All souls are one and the same as Hari|Rites alone bring every good there is|Souls serve him.
 Stories|Idea|Prahlāda|What does Prahlāda's story teach?|A boy's steady devotion to Hari through his father Hiraṇyakaśipu's cruelty, until Narasiṃha (नरसिंह) came out of a pillar.|
 Stories|Idea|Gajendra|What is Gajendra mokṣa?|An elephant king caught by a crocodile cried to Hari, who came on Garuḍa and freed him.|
+?Who freed Gajendra?|Hari, on Garuḍa|Indra, on his elephant|Śiva, with his trident|The elephant king cried to Hari.
 Stories|Idea|Dhruva|What does Dhruva's story teach?|A five year old's tapas won him Viṣṇu's sight and the pole star's place.|
 @Other Purāṇas
 Viṣṇu Purāṇa|Idea|The Viṣṇu Purāṇa|What is the Viṣṇu Purāṇa?|Parāśara's teaching to Maitreya: creation, the ages, Dhruva and Prahlāda, and Kṛṣṇa's life, all as Viṣṇu's work.|
+?Who teaches the Viṣṇu Purāṇa?|Parāśara, to Maitreya|Śuka, to Parīkṣit|Sūta, to Śaunaka|All as Viṣṇu's work.
 Viṣṇu Purāṇa|Line|All is Viṣṇu's|विष्णोः सकाशादुद्भूतं जगत्तत्रैव च स्थितम्\nWhat does it say?|यह संसार विष्णु से पैदा हुआ और उन्हीं में टिका है।|Viṣṇu Purāṇa 1.1.31
 Other sāttvika|Idea|Garuḍa Purāṇa|What is the Garuḍa Purāṇa known for?|Viṣṇu's teaching to Garuḍa; its later part, the Preta kalpa, on death and the rites for the dead, read in the days after a death.|
+?What is the Preta kalpa?|The Garuḍa's part on death rites|A chapter of the Padma on vows|A hymn sung at weddings|Read in the days after a death.
 Other sāttvika|Idea|Nārada and Padma|What do the Nārada and Padma Purāṇas hold?|Devotion and vows, Ekādaśī's glory, holy places, and the Padma's sorting of Purāṇas by guṇa.|
+?Which Purāṇa sorts Purāṇas by guṇa?|Padma|Nārada|Varāha|Also Ekādaśī's glory and holy places.
 Other sāttvika|Idea|Varāha Purāṇa|What is the Varāha Purāṇa?|The Boar avatāra's teaching to Bhū Devī, on worship, vows and holy places.|
+?To whom does Varāha teach?|Bhū Devī|Garuḍa|Nārada|On worship, vows and holy places.
 Avatāras|Map|Ten avatāras|What are the ten main avatāras?|Daśāvatāra (दशावतार): Matsya, Kūrma, Varāha, Narasiṃha, Vāmana, Paraśurāma, Rāma, Kṛṣṇa, Buddha and Kalki.|
+?Which avatāra comes after Vāmana?|Paraśurāma|Narasiṃha, the man-lion|Rāma, son of Daśaratha|Matsya, Kūrma, Varāha, Narasiṃha, Vāmana...
 Avatāras|Dvaita|Every avatāra is full|Are some avatāras partial, for Madhva?|No. Each is Viṣṇu himself, complete, with no difference between the forms.|
+?Is any avatāra partial, for Madhva?|No, each is Viṣṇu himself, complete|Yes, most are only parts|Only Kṛṣṇa is complete|No difference between the forms.
 %Pañcarātra
 @The Āgama
 What it is|Term|Pañcarātra (पञ्चरात्र)|What is the Pañcarātra?|The Vaiṣṇava āgama (आगम), sacred texts on worship, temples, images, mantras and meditation on Nārāyaṇa.|
+?What is the Pañcarātra?|The Vaiṣṇava āgama on worship|A book of five Purāṇas|A five-night festival|Temples, images, mantras, meditation.
 What it is|Idea|Why "five nights"|Why is it called Pañcarātra?|By tradition Nārāyaṇa taught it over five nights; others read "rātra" as knowledge, of five kinds.|
+?Why "five nights", by tradition?|Nārāyaṇa taught it over five nights|It is read over five nights|It has five chapters|Others read rātra as knowledge.
 What it is|Idea|Three gems|Which Saṃhitās are its three gems?|The Sātvata, Pauṣkara and Jayākhya Saṃhitās. The Ahirbudhnya and Lakṣmī Tantra are also well known.|
+?Which is one of the "three gems"?|Sātvata Saṃhitā|Lalitā Sahasranāma|Devī Māhātmya|Sātvata, Pauṣkara, Jayākhya.
 What it is|Map|Four parts|What do its texts cover?|Jñāna, knowledge; yoga, meditation; kriyā, building temples and images; and caryā, daily worship and festivals.|
+?Which part of the āgama is daily worship?|Caryā|Kriyā|Yoga|Jñāna, yoga, kriyā, caryā.
 Madhva's reading|Dvaita|Scripture like the Veda|Is the Pañcarātra scripture for Madhva?|Yes, with the Vedas and the epics, as Nārāyaṇa's own teaching. It is not to be doubted.|
+?Is the Pañcarātra scripture, for Madhva?|Yes, Nārāyaṇa's own teaching|No, it is a later sect's text|Only its mantras are|With the Vedas and the epics.
 Madhva's reading|Dvaita|Vyūha forms|What are the vyūha forms?|Vāsudeva, Saṅkarṣaṇa, Pradyumna and Aniruddha: forms of the Lord in creation. For Madhva they are all the one full Lord.|
+?Who are the vyūhas, for Madhva?|All the one full Lord|Four separate gods|Four great souls|Vāsudeva, Saṅkarṣaṇa, Pradyumna, Aniruddha.
 Madhva's reading|Dvaita|Tantrasāra|How does Madhva use the Pañcarātra?|In his Tantrasāra Saṅgraha (तन्त्रसारसङ्ग्रह), on mantras, image worship and temples, drawn from it.|
 @In practice
 Worship|Idea|The image is his seat|How is the temple image worshipped?|As the Lord's seat after prāṇa pratiṣṭhā (प्राणप्रतिष्ठा). For Madhva, the Lord is present in it, but the image is not the Lord.|
+?Is the image the Lord, for Madhva?|No, his seat; he is present in it|Yes, the image is the Lord|No, it is only a symbol|After prāṇa pratiṣṭhā.
 Worship|Idea|Udupi Kṛṣṇa|How is Kṛṣṇa worshipped at Udupi?|By the eight maṭhas in turn, through the paryāya (पर्याय), in the way Madhva set, rooted in Pañcarātra rites.|
+?Who worships Udupi Kṛṣṇa?|The eight maṭhas in turn|One family of priests|The king of the region|Through the paryāya.
 Worship|Idea|Mudrā and tapta|What is taptamudrā dhāraṇa?|Being marked with the heated conch and discus of Viṣṇu, a Pañcarātra rite Mādhvas take, often on Ekādaśī of Āṣāḍha.|
+?When do Mādhvas often take taptamudrā?|Āṣāḍha Ekādaśī|Dīpāvalī night|Yugādi morning|Heated conch and discus.
 Worship|Idea|Festivals|Which festivals come from these texts?|Kṛṣṇa Janmāṣṭamī, Rāma Navamī, Narasiṃha Jayantī and the Ekādaśīs, with their stories told in the Purāṇas.|
 
 %Itihāsa
 @Rāmāyaṇa story
 Bāla|Idea|A king without sons|How does the story begin?|King Daśaratha (दशरथ) of Ayodhyā has no son. The sage Ṛṣyaśṛṅga leads a putrakāmeṣṭi (पुत्रकामेष्टि), a rite for sons, and a divine figure brings him pāyasa to share with his queens.|
+?What rite did Ṛṣyaśṛṅga lead for Daśaratha?|Putrakāmeṣṭi, for sons|Aśvamedha, the horse rite|Rājasūya, the king's rite|Daśaratha had no son.
 Bāla|Idea|Four sons|Who are Daśaratha's sons?|Rāma from Kausalyā, Bharata from Kaikeyī, and the twins Lakṣmaṇa and Śatrughna from Sumitrā.|
+?Who is Bharata's mother?|Kaikeyī|Kausalyā|Sumitrā|Twins Lakṣmaṇa and Śatrughna from Sumitrā.
 Bāla|Idea|Viśvāmitra's request|Why does Viśvāmitra take Rāma away?|To guard his sacrifice from rākṣasas. On the way Rāma kills Tāṭakā (ताटका) and learns the mantras Balā and Atibalā, which keep away hunger and tiredness.|
+?Why did Viśvāmitra take Rāma?|To guard his sacrifice|To teach him archery only|To marry him to Sītā|He killed Tāṭakā on the way.
 Bāla|Idea|Ahalyā freed|Whom does Rāma free on the way to Mithilā?|Ahalyā (अहल्या), Gautama's wife, who had lived unseen under her husband's curse until Rāma came.|
+?Who was Ahalyā?|Gautama's wife, freed by Rāma|Janaka's queen at Mithilā|A rākṣasī of the forest|Under her husband's curse.
 Bāla|Idea|Śiva's bow|How does Rāma win Sītā?|At Mithilā, King Janaka promised Sītā to whoever could string Śiva's bow. Rāma lifts it, strings it, and it breaks in two.|
+?What happened to Śiva's bow?|Rāma strung it and it broke|No prince could even lift it|Lakṣmaṇa broke it in anger|At Mithilā, Sītā's svayaṃvara.
 Bāla|Dvaita|Rāma meets Paraśurāma|What happens with Paraśurāma?|On the way home Paraśurāma (परशुराम) challenges Rāma and yields. For Madhva both are Viṣṇu himself, so the meeting is a play, not a real contest.|
+?Why is Rāma meeting Paraśurāma a play?|Both are Viṣṇu himself|Paraśurāma was only testing|It was all a dream|He challenges and yields.
 Ayodhyā|Idea|Mantharā's poison|Who turns Kaikeyī?|Her maid Mantharā (मन्थरा), on the eve of Rāma's crowning, until Kaikeyī asks for her two old boons.|
+?Who poisoned Kaikeyī's mind?|Her maid Mantharā|Her brother|Rāvaṇa in disguise|On the eve of Rāma's crowning.
 Ayodhyā|Idea|The two boons|What does Kaikeyī ask?|That Bharata be crowned and Rāma go to the forest for fourteen years.|
+?What were Kaikeyī's two boons?|Bharata crowned, Rāma to the forest|Rāma to the forest, Sītā to Mithilā|Bharata crowned, Rāma in prison|Fourteen years.
 Ayodhyā|Idea|Rāma goes gladly|How does Rāma take it?|With calm, to keep his father's word. Sītā and Lakṣmaṇa insist on going with him.|
 Ayodhyā|Idea|Daśaratha dies|What happens to Daśaratha?|He dies of grief, remembering the curse from a blind couple whose son he had killed by mistake.|
+?Why does Daśaratha die?|Of grief, remembering an old curse|In battle with demons|Of old age and illness|He had killed a blind couple's son.
 Ayodhyā|Idea|Bharata's sandals|What does Bharata do?|He refuses the throne, goes to Citrakūṭa to bring Rāma back, and returns with Rāma's pādukā (पादुका), sandals, ruling in his name from Nandigrāma.|
+?What did Bharata bring back from Rāma?|Rāma's sandals|Rāma's bow|Rāma's crown|He ruled in his name.
 Araṇya|Idea|In Daṇḍaka|Where do they live?|In the Daṇḍaka forest, among sages, and later in a hut at Pañcavaṭī by the Godāvarī.|
+?Where did Rāma live by the Godāvarī?|Pañcavaṭī|Citrakūṭa|Kiṣkindhā|In the Daṇḍaka forest.
 Araṇya|Idea|Śūrpaṇakhā|Who starts the war?|Rāvaṇa's sister Śūrpaṇakhā (शूर्पणखा), who desires Rāma and attacks Sītā. Lakṣmaṇa cuts off her nose; Rāma then kills Khara and Dūṣaṇa with their army.|
+?What did Lakṣmaṇa do to Śūrpaṇakhā?|Cut off her nose|Killed her with an arrow|Sent her to Ayodhyā|Rāma then killed Khara and Dūṣaṇa.
 Araṇya|Idea|The golden deer|How is Sītā taken?|Mārīca, in the form of a golden deer, draws Rāma and then Lakṣmaṇa away. Rāvaṇa comes as a mendicant and carries Sītā off.|
+?Who was the golden deer?|Mārīca|Rāvaṇa|Khara|He drew Rāma and Lakṣmaṇa away.
 Araṇya|Dvaita|Only a likeness|What did Rāvaṇa take, for Madhva?|A likeness of Sītā. Lakṣmī cannot be touched by any demon; Rāma's grief is shown to the world, not felt.|
+?Why is Sītā's abduction only a likeness?|No demon can touch Lakṣmī|Rāma made a copy to fool Rāvaṇa|Sītā hid in the forest|Rāma's grief is shown, not felt.
 Araṇya|Idea|Jaṭāyu and Śabarī|Who helps Rāma in his search?|The old vulture Jaṭāyu (जटायु), who fights Rāvaṇa and dies telling Rāma what he saw, and Śabarī (शबरी), who waited a lifetime to serve him.|
+?Who waited a lifetime to serve Rāma?|Śabarī|Jaṭāyu|Ahalyā|Jaṭāyu died telling Rāma what he saw.
 Kiṣkindhā|Dvaita|Meeting Hanumān|Who meets Rāma at Ṛṣyamūka?|Hanumān (हनुमान्), Vāyu's first form. For Madhva this is the meeting of the Lord and his greatest servant.|
+?Whom does Rāma meet at Kiṣkindhā, for Madhva?|His greatest servant, Vāyu|An avatāra of Śiva|A minor forest spirit|Hanumān, Vāyu's first form.
 Kiṣkindhā|Idea|Friendship with Sugrīva|What pact do Rāma and Sugrīva make?|Rāma will help Sugrīva win back his kingdom and wife from his brother Vālī; Sugrīva will search for Sītā.|
+?What was Rāma's pact with Sugrīva?|Help to win back his kingdom; search for Sītā|Gold in return for an army|Marriage into Sugrīva's family|Against his brother Vālī.
 Kiṣkindhā|Idea|Vālī killed|How does Vālī die?|In single combat with Sugrīva, by Rāma's arrow from hiding.|
 Kiṣkindhā|Idea|The search south|Who learns where Sītā is?|The southern party, led by Aṅgada and Hanumān, hears from Sampāti, Jaṭāyu's brother, that she is in Laṅkā across the sea.|
+?Who told the search party Sītā was in Laṅkā?|Sampāti, Jaṭāyu's brother|Vibhīṣaṇa, Rāvaṇa's brother|A sage by the sea|The southern party, Aṅgada and Hanumān.
 Sundara|Idea|The great leap|How does Hanumān reach Laṅkā?|He leaps across the ocean from Mount Mahendra, passing Maināka, Surasā and Siṃhikā.|
+?From which mountain did Hanumān leap?|Mahendra|Govardhana|Meru|Passing Maināka, Surasā, Siṃhikā.
 Sundara|Idea|Sītā in the grove|Where does he find Sītā?|In the Aśoka grove, guarded by rākṣasīs. He gives her Rāma's ring and takes her cūḍāmaṇi (चूडामणि), hair jewel, as a sign.|
+?What did Hanumān take from Sītā as a sign?|Her hair jewel, cūḍāmaṇi|The ring Rāma had given|A lock of her own hair|He gave her Rāma's ring.
 Sundara|Idea|Laṅkā burns|How does Hanumān leave Laṅkā?|Captured and brought before Rāvaṇa, his tail is set on fire. He burns Laṅkā with it and leaps back.|
 Sundara|Dvaita|Hanumān's power|How does Madhva see these deeds?|As Vāyu's strength and devotion, never troubled by fear or doubt; his capture was allowed by him to see Rāvaṇa.|
+?Why was Hanumān captured, for Madhva?|He allowed it, to see Rāvaṇa|He was too tired from the leap|Indrajit's weapon was stronger|Never troubled by fear or doubt.
 Yuddha|Idea|Vibhīṣaṇa comes|Who leaves Rāvaṇa for Rāma?|His brother Vibhīṣaṇa (विभीषण), after begging Rāvaṇa to return Sītā.|
+?Who left Rāvaṇa to join Rāma?|Vibhīṣaṇa|Kumbhakarṇa|Indrajit|After begging him to return Sītā.
 Yuddha|Line|Refuge for all|सकृदेव प्रपन्नाय तवास्मीति च याचते अभयं सर्वभूतेभ्यो ददाम्येतद्व्रतं मम\nWhat does it say?|जो एक बार भी मेरी शरण में आकर कहे "मैं तुम्हारा हूँ", उसे मैं सब से अभय देता हूँ। यह मेरा व्रत है।|Rāmāyaṇa 6.18.33
 Yuddha|Idea|The bridge|How does the army cross?|Nala builds a setu (सेतु), bridge, of stones and trees across the sea to Laṅkā.|
+?Who built the bridge to Laṅkā?|Nala|Hanumān|Sugrīva|Of stones and trees.
 Yuddha|Idea|Kumbhakarṇa and Indrajit|Who are Rāvaṇa's great fighters?|His giant brother Kumbhakarṇa, killed by Rāma, and his son Indrajit, killed by Lakṣmaṇa.|
+?Who killed Indrajit?|Lakṣmaṇa|Rāma, with an arrow|Hanumān, with a rock|Rāma killed Kumbhakarṇa.
 Yuddha|Idea|The healing mountain|What does Hanumān bring?|When Lakṣmaṇa falls, Hanumān carries the whole mountain of healing herbs from the Himālaya.|
+?What did Hanumān carry when Lakṣmaṇa fell?|The whole mountain of herbs|A pot of amṛta from heaven|A single leaf of a healing herb|From the Himālaya.
 Yuddha|Idea|Rāvaṇa falls|How is Rāvaṇa killed?|By Rāma's Brahmāstra, after Agastya taught him the Āditya Hṛdaya hymn on the battlefield.|
+?What hymn did Agastya teach Rāma in battle?|Āditya Hṛdaya|Viṣṇu Sahasranāma|Puruṣa sūkta|Then the Brahmāstra felled Rāvaṇa.
 Yuddha|Idea|Fire and return|What happens after the war?|Sītā passes through fire, Agni returns her, and they fly home on the Puṣpaka for Rāma's crowning.|
+?How did they fly home?|On the Puṣpaka|On Garuḍa|On Hanumān's back|For Rāma's crowning.
 Uttara|Idea|Rāma rājya|What is Rāma rājya?|Rāma's rule, remembered as the ideal of justice and peace.|
 Uttara|Idea|Sītā sent away|Why does Sītā leave Ayodhyā?|Rāma sends her away when people doubt her. She lives at Vālmīki's āśrama and bears Lava and Kuśa.|
+?Where did Sītā bear Lava and Kuśa?|Vālmīki's āśrama|Janaka's palace|Citrakūṭa|Sent away when people doubted her.
 Uttara|Idea|Lava and Kuśa|How do the sons meet their father?|They sing Vālmīki's Rāmāyaṇa at Rāma's horse sacrifice. Sītā then returns into the Earth, her mother.|
+?Where did Sītā go at the end?|Into the Earth, her mother|Back to Ayodhyā's throne|To the forest alone|After Lava and Kuśa sang the Rāmāyaṇa.
 Uttara|Dvaita|Sītā never suffers|How does Madhva read these trials?|As līlā (लीला), play, to teach the world. Lakṣmī is ever with the Lord and never truly parted from him.|
+?Why was Sītā never truly parted from Rāma?|Lakṣmī is ever with the Lord|She secretly returned each night|The parting was only a rumour|It was līlā, to teach.
 @Mahābhārata story
 Ādi|Idea|Bhīṣma's vow|How did Devavrata become Bhīṣma?|His father Śantanu (शन्तनु) wished to marry Satyavatī. Devavrata vowed never to rule or marry, and was named Bhīṣma (भीष्म), "the terrible vow".|
+?Why is he called Bhīṣma?|His terrible vow|His great strength|His fearful looks|Never to rule or marry.
 Ādi|Idea|Vyāsa's sons|How were Dhṛtarāṣṭra and Pāṇḍu born?|When Satyavatī's sons died childless, her son Vyāsa fathered Dhṛtarāṣṭra, born blind, Pāṇḍu, born pale, and Vidura, by a maid.|
+?Who fathered Dhṛtarāṣṭra and Pāṇḍu?|Vyāsa|Śantanu|Bhīṣma|Satyavatī's son.
 Ādi|Idea|The Pāṇḍavas born|How were the five Pāṇḍavas born?|Under a curse Pāṇḍu could not father children. Kuntī used a mantra to call gods: Yama, Vāyu and Indra; Mādrī called the Aśvins for the twins.|
+?Which god did Kuntī call for Bhīma?|Vāyu|Indra|Yama|Yama, Vāyu and Indra for three sons.
 Ādi|Idea|Karṇa's birth|Who is Karṇa, at birth?|Kuntī's son by Sūrya before her marriage, set afloat in a basket and raised by the charioteer Adhiratha.|
+?Who raised Karṇa?|The charioteer Adhiratha|King Drupada of Pāñcāla|The sage Paraśurāma|Set afloat in a basket.
 Ādi|Dvaita|Bhīma and the poison|What did young Bhīma survive?|Duryodhana poisoned him and threw him in the Gaṅgā; the nāgas revived him with nectar. For Madhva it shows Vāyu's strength from birth.|
+?Who revived Bhīma after the poison?|The nāgas, with nectar|Kṛṣṇa, with his touch|Kuntī, with a mantra|Vāyu's strength from boyhood.
 Ādi|Idea|The house of lac|How did the Pāṇḍavas escape the first plot?|Duryodhana built a house of lac at Vāraṇāvata to burn them. Warned by Vidura, they escaped through a tunnel, Bhīma carrying the family.|
+?How did the Pāṇḍavas escape the house of lac?|Through a tunnel, warned by Vidura|By jumping into the river|Kṛṣṇa carried them away|Bhīma carried the family.
 Ādi|Idea|Hiḍimba and Baka|Which demons did Bhīma kill in the forest?|Hiḍimba, whose sister Hiḍimbā bore Bhīma's son Ghaṭotkaca, and Baka, who ate a villager each day at Ekacakrā.|
+?Who is Ghaṭotkaca's mother?|Hiḍimbā|Draupadī|Subhadrā|Bhīma's son.
 Ādi|Idea|Draupadī's svayaṃvara|How was Draupadī won?|Arjuna, disguised as a brāhmaṇa, hit the fish target. By Kuntī's word all five brothers married her.|
+?Who won Draupadī at the svayaṃvara?|Arjuna, as a brāhmaṇa|Bhīma, by strength|Karṇa, by archery|He hit the fish target.
 Ādi|Dvaita|Who Draupadī is|Who is Draupadī, for Madhva?|Bhāratī, Vāyu's consort, with portions of other goddesses. So she is first Bhīma's wife.|
+?Who is Draupadī, for Madhva?|Bhāratī, Vāyu's consort|An avatāra of Lakṣmī alone|Durgā born on earth|So first Bhīma's wife.
 Sabhā|Idea|Indraprastha and the hall|What did the Pāṇḍavas build?|The city Indraprastha, and a wondrous hall made by the asura Maya, where Duryodhana fell into a pool and was laughed at.|
+?Who built the wondrous hall?|The asura Maya|Viśvakarmā, the gods' builder|Arjuna, with his own hands|Duryodhana fell into its pool.
 Sabhā|Idea|Rājasūya and Śiśupāla|What happened at the rājasūya?|Kṛṣṇa received first honour. Śiśupāla insulted him a hundred times and was killed by his discus.|
+?How was Śiśupāla killed?|By Kṛṣṇa's discus|By Bhīma's mace|By Arjuna's arrow|After a hundred insults.
 Sabhā|Idea|The dice game|How did the Pāṇḍavas lose everything?|Śakuni's loaded dice won Yudhiṣṭhira's kingdom, brothers, himself and Draupadī.|
+?Whose loaded dice won the game?|Śakuni's|Duryodhana's|Karṇa's|Yudhiṣṭhira lost all.
 Sabhā|Idea|Draupadī's cry|What happened when Duḥśāsana pulled her sari?|She called on Kṛṣṇa, and the cloth never ended. Bhīma vowed to break Duryodhana's thigh and drink Duḥśāsana's blood.|
+?What did Bhīma vow after Draupadī's insult?|To break Duryodhana's thigh|To burn Hastināpura|To leave the Kurus forever|And Duḥśāsana's blood.
 Vana|Idea|Twelve years in the forest|What was the exile?|Twelve years in the forest and a thirteenth in hiding.|
+?How long was the exile?|Twelve years, plus one in hiding|Fourteen years in the forest|Seven years in the forest|A thirteenth year in hiding.
 Vana|Idea|Arjuna's weapons|How did Arjuna win the Pāśupata?|By tapas, fighting Śiva disguised as a hunter, Kirāta (किरात); then he learned weapons in Indra's heaven.|
+?Whom did Arjuna fight as Kirāta?|Śiva, disguised as a hunter|Indra, disguised as a sage|Karṇa, disguised as a hunter|Then he learned weapons in Indra's heaven.
 Vana|Dvaita|Bhīma meets Hanumān|Whom did Bhīma meet seeking the saugandhika flower?|Hanumān, his elder form as Vāyu. For Madhva this is Vāyu meeting himself, a play to teach.|
+?Why is Bhīma meeting Hanumān a play?|Both are Vāyu|Hanumān was only a dream|They were old friends|Vāyu meeting himself.
 Vana|Line|The greatest wonder|अहन्यहनि भूतानि गच्छन्तीह यमालयम् शेषाः स्थावरमिच्छन्ति किमाश्चर्यमतः परम्\nWhat does it say?|रोज़ लोग यम के घर जा रहे हैं, फिर भी बाकी लोग हमेशा रहना चाहते हैं। इससे बड़ी हैरानी की बात क्या है?|Mahābhārata 3.313.116
 Vana|Idea|The yakṣa's questions|What is the yakṣa praśna?|At a lake a yakṣa (यक्ष), Dharma in disguise, killed four brothers who drank without answering. Yudhiṣṭhira answered his questions and won them back.|
+?Who was the yakṣa at the lake?|Dharma in disguise|Indra in disguise|Kubera himself|Yudhiṣṭhira answered his questions.
 Virāṭa|Idea|A year in hiding|Where did the Pāṇḍavas hide?|At King Virāṭa's court: Yudhiṣṭhira as a dice partner, Bhīma as a cook, Arjuna as the dance teacher Bṛhannalā, the twins in the stables.|
+?What was Arjuna at Virāṭa's court?|Bṛhannalā, the dance teacher|A cook in the kitchen|A dice partner to the king|Bhīma was the cook.
 Virāṭa|Idea|Kīcaka killed|Whom did Bhīma kill there?|Kīcaka (कीचक), the queen's brother, who harassed Draupadī.|
+?Who killed Kīcaka?|Bhīma|Arjuna|Yudhiṣṭhira|He harassed Draupadī.
 Virāṭa|Idea|Arjuna unmasked|How did the year end?|The Kauravas raided Virāṭa's cattle. Arjuna, with prince Uttara, defeated them all alone.|
 Udyoga|Idea|Kṛṣṇa or his army|What did Arjuna and Duryodhana choose?|Arjuna chose Kṛṣṇa alone, unarmed; Duryodhana chose his Nārāyaṇī army.|
+?What did Arjuna choose before the war?|Kṛṣṇa alone, unarmed|Kṛṣṇa's Nārāyaṇī army|Balarāma's help|Duryodhana took the army.
 Udyoga|Idea|The peace mission|What did Kṛṣṇa ask at Hastināpura?|Five villages for the Pāṇḍavas. Duryodhana refused even a needle's point of land and tried to seize him.|
+?What did Kṛṣṇa ask for in the peace mission?|Five villages|Half the kingdom|Indraprastha alone|Duryodhana refused even a needle's point.
 Udyoga|Dvaita|The cosmic form in court|What did Kṛṣṇa show?|His viśvarūpa (विश्वरूप), cosmic form. Only a few, Bhīṣma, Droṇa, Vidura and the sages, could bear to see it.|
+?Who could bear to see the viśvarūpa in court?|Bhīṣma, Droṇa, Vidura, the sages|Duryodhana and his brothers|Only Kṛṣṇa himself|His cosmic form.
 Bhīṣma|Idea|The Gītā|What comes first in the Bhīṣma parvan?|The Bhagavad Gītā, Kṛṣṇa's teaching to Arjuna as the armies stand ready.|
 Bhīṣma|Idea|Ten days of Bhīṣma|How did Bhīṣma fall?|On the tenth day Arjuna shot him from behind Śikhaṇḍin, whom Bhīṣma would not fight. He lay on a bed of arrows.|
+?How did Arjuna bring down Bhīṣma?|Shooting from behind Śikhaṇḍin|In a duel with maces|By breaking his chariot|On the tenth day.
 Droṇa|Idea|Abhimanyu|How did Abhimanyu die?|On the 13th day he broke into the cakravyūha (चक्रव्यूह) and was killed by many warriors together.|
+?How did Abhimanyu die?|Killed by many in the cakravyūha|In a duel with Karṇa|By a curse from a sage|On the 13th day.
 Droṇa|Idea|Jayadratha|What did Arjuna vow?|To kill Jayadratha before sunset the next day or enter fire. Kṛṣṇa veiled the sun, and Arjuna kept his word.|
+?How did Arjuna keep his vow on Jayadratha?|Kṛṣṇa veiled the sun|Bhīma held him down|Jayadratha fled at noon|Before sunset, or enter fire.
 Droṇa|Idea|Ghaṭotkaca|How did Ghaṭotkaca die?|Karṇa used Indra's one-time śakti on him, the weapon saved for Arjuna.|
+?What did Karṇa use on Ghaṭotkaca?|Indra's one-time śakti|The Brahmāstra|His serpent arrow|The weapon saved for Arjuna.
 Droṇa|Idea|"Aśvatthāmā is dead"|How did Droṇa fall?|Bhīma killed an elephant named Aśvatthāmā. Yudhiṣṭhira said "Aśvatthāmā is dead", muttering "the elephant". Droṇa laid down his arms.|
+?What did Yudhiṣṭhira mutter?|"The elephant"|"The horse"|"Not my son"|Droṇa laid down his weapons.
 Karṇa|Idea|Karṇa falls|How was Karṇa killed?|On the 17th day his chariot wheel sank, and Arjuna shot him at Kṛṣṇa's word.|
+?Why could Karṇa not fight back at the end?|His chariot wheel sank|His bow broke in two|He was hit while asleep|Arjuna shot him at Kṛṣṇa's word.
 Karṇa|Dvaita|Bhīma's vow kept|Did Bhīma drink Duḥśāsana's blood?|He killed Duḥśāsana and kept his vow. For Madhva, Bhīma only touched the blood to his lips to show the vow kept; he did not drink it.|
+?Did Bhīma drink Duḥśāsana's blood, for Madhva?|No, he only touched it to his lips|Yes, as he had vowed|No, he refused to kill him|To show the vow kept.
 Śalya|Idea|The mace duel|How did Duryodhana fall?|In a mace duel at the lake. At Kṛṣṇa's sign Bhīma struck his thigh, as he had vowed.|
+?Where did Bhīma strike Duryodhana?|The thigh|The head|The chest|As he had vowed.
 Śalya|Dvaita|Bhīma killed the hundred|Who killed Dhṛtarāṣṭra's sons?|Bhīma killed all of them, as Vāyu's avatāra, to end adharma.|
+?Who killed all hundred Kauravas?|Bhīma|Arjuna|Kṛṣṇa|As Vāyu's avatāra.
 Sauptika|Idea|The night raid|What did Aśvatthāmā do?|He killed the sleeping Pāñcālas and Draupadī's sons, then loosed a Brahmāstra at the unborn Parīkṣit.|
+?Who led the night raid?|Aśvatthāmā|Karṇa, Kuntī's son|Duryodhana himself|Killed Draupadī's sons.
 Sauptika|Idea|Parīkṣit saved|Who saved the unborn child?|Kṛṣṇa, entering Uttarā's womb and shielding him. That child became King Parīkṣit.|
+?How was Parīkṣit saved?|Kṛṣṇa shielded him in the womb|Bhīma caught the weapon|Vyāsa turned the weapon aside|That child became King Parīkṣit.
 Strī|Idea|Gāndhārī's curse|Whom did Gāndhārī curse?|Kṛṣṇa, that his clan would destroy itself in 36 years. He accepted it calmly.|
+?What did Gāndhārī curse?|Kṛṣṇa's clan to destroy itself|The Pāṇḍavas to die young|Hastināpura to burn|In 36 years. He accepted it.
 Śānti|Idea|Bhīṣma teaches|What fills the Śānti parvan?|Bhīṣma, on his arrow bed, teaches Yudhiṣṭhira rājadharma (राजधर्म), the duty of kings, and mokṣadharma, the way to freedom.|
+?What did Bhīṣma teach in the Śānti parvan?|Rājadharma and mokṣadharma|Archery and war|The rules of dice|On his arrow bed.
 Anuśāsana|Idea|The Thousand Names|Where is the Viṣṇu Sahasranāma?|In the Anuśāsana parvan, where Bhīṣma tells Yudhiṣṭhira the thousand names of Viṣṇu.|
 Anuśāsana|Idea|Bhīṣma departs|When does Bhīṣma die?|At uttarāyaṇa (उत्तरायण), the sun's northern turn, which he waited for by his boon to choose his time of death.|
+?When did Bhīṣma die?|At uttarāyaṇa|At the new moon|At midnight on Ekādaśī|By his boon to choose his time.
 Āśvamedhika|Idea|The horse sacrifice|What does Yudhiṣṭhira perform?|An aśvamedha (अश्वमेध). Here too is the Anugītā, Kṛṣṇa's later teaching to Arjuna.|
+?What is the Anugītā?|Kṛṣṇa's later teaching to Arjuna|Bhīṣma's last words|Vidura's advice to the king|In the Āśvamedhika parvan.
 Āśramavāsika|Idea|Into the forest|What became of the elders?|Dhṛtarāṣṭra, Gāndhārī and Kuntī left for the forest and died in a forest fire.|
+?How did Dhṛtarāṣṭra die?|In a forest fire|In battle|By a snake bite|With Gāndhārī and Kuntī.
 Mausala|Idea|The Yādavas end|How did Kṛṣṇa's clan end?|Drunk at Prabhāsa, they killed each other with iron clubs grown from reeds, and Dvārakā sank into the sea.|
+?How did the Yādavas end?|They killed each other with iron clubs|A great flood swept them away|Their enemies attacked Dvārakā|Drunk at Prabhāsa.
 Mausala|Dvaita|Kṛṣṇa's departure|Did the hunter's arrow kill Kṛṣṇa?|For Madhva, no. Kṛṣṇa's body is not made of matter and cannot be hurt; his going was a show to end his avatāra.|
+?Was Kṛṣṇa's body hurt, for Madhva?|No, it is not made of matter|Yes, by the hunter's arrow|Yes, but he healed himself|His going was a show.
 Mahāprasthānika|Idea|The last walk|How did the Pāṇḍavas leave?|They walked north toward Meru. Draupadī and four brothers fell on the way; only Yudhiṣṭhira and a dog went on.|
+?Who went on with Yudhiṣṭhira on the last walk?|A dog|Bhīma|Draupadī|The others fell on the way.
 Svargārohaṇa|Idea|The dog and heaven|What did Yudhiṣṭhira refuse?|To enter heaven without the dog, who was Dharma. After a glimpse of hell he found his family in heaven.|
+?Who was the dog?|Dharma|Yama|Indra|He would not enter heaven without it.
 %Purāṇa
 @Bhāgavata story
 Canto 1|Idea|At Naimiṣa|Where is the Bhāgavata told?|In the Naimiṣa forest, where Sūta tells it to the sages led by Śaunaka.|
+?Who tells the Bhāgavata at Naimiṣa?|Sūta|Śuka|Nārada|To the sages led by Śaunaka.
 Canto 1|Idea|Vyāsa's unease|Why did Vyāsa write the Bhāgavata?|After the Vedas and the Mahābhārata he still felt empty. Nārada told him to sing the Lord's glories plainly.|
+?Why did Vyāsa feel empty?|He had not sung the Lord plainly|He had lost his son Śuka|The Vedas were forgotten|Nārada told him to.
 Canto 1|Idea|Parīkṣit's curse|How does Parīkṣit come to hear it?|He insulted a meditating sage and was cursed by the sage's son to die by the snake Takṣaka in seven days. He sat by the Gaṅgā, and Śuka came.|
+?What was Parīkṣit's curse?|Death by Takṣaka in seven days|Loss of his kingdom|Blindness like his ancestor|He insulted a meditating sage.
 Canto 2|Idea|Śuka begins|What does Śuka teach first?|To fix the mind on the Lord at the hour of death, and to see the world as his cosmic body.|
+?What does Śuka first teach?|Fix the mind on the Lord at death|How to rule a kingdom|How to defeat Takṣaka|And see the world as his body.
 Canto 2|Line|The four verses|अहमेवासमेवाग्रे नान्यद्यत्सदसत्परम्\nWhat does it say?|शुरुआत में सिर्फ़ मैं ही था। मेरे सिवा और कुछ नहीं था, न जो है, न जो नहीं है, न उनसे परे।|Bhāgavata 2.9.32
 Canto 2|Idea|Catuḥślokī|What is the catuḥślokī?|Four verses the Lord taught Brahmā, said to hold the whole Bhāgavata in seed.|Bhāgavata 2.9.32 to 35
+?What is the Catuḥślokī?|Four verses holding the Bhāgavata in seed|Four hymns to the four Vedas|Four questions of Parīkṣit|Taught by the Lord to Brahmā.
 Canto 3|Idea|Vidura and Maitreya|Who teaches creation in canto 3?|The sage Maitreya, to Vidura, who left Hastināpura before the war.|
+?Who taught Vidura in canto 3?|Maitreya|Uddhava, Kṛṣṇa's friend|Śuka, Vyāsa's son|He left before the war.
 Canto 3|Idea|Varāha|What does Varāha do?|The Lord as a boar lifts the Earth from the ocean and kills Hiraṇyākṣa.|
+?Whom did Varāha kill?|Hiraṇyākṣa|Hiraṇyakaśipu|Mahiṣa|Lifting the Earth from the ocean.
 Canto 3|Idea|Kapila and Devahūti|What does Kapila teach his mother?|Sāṅkhya joined with bhakti: knowing prakṛti and puruṣa, and loving the Lord.|
+?What did Kapila teach Devahūti?|Sāṅkhya with bhakti|Yoga without devotion|The rites of the Veda|Prakṛti and puruṣa, and love of the Lord.
 Canto 4|Idea|Dakṣa and Satī|What happens at Dakṣa's sacrifice?|Dakṣa insults Śiva; his daughter Satī gives up her body in the fire, and Śiva's Vīrabhadra destroys the rite.|
+?Who destroyed Dakṣa's rite?|Vīrabhadra|Kārttikeya|Gaṇeśa|After Satī gave up her body.
 Canto 4|Idea|Dhruva|What does Dhruva win?|Hurt by his stepmother, the child does tapas, sees Viṣṇu and is given the pole star.|
 Canto 4|Idea|Pṛthu|Who is Pṛthu?|The first true king, who milked the Earth, in the form of a cow, for all beings; she is named Pṛthvī after him.|
+?Why is the earth named Pṛthvī?|After King Pṛthu|After a river|After Pṛthu's mother|He milked the Earth as a cow.
 Canto 5|Idea|Ṛṣabha|Who is Ṛṣabha?|A king and avatāra who ruled well, then gave up everything and wandered as a free ascetic.|
+?What did Ṛṣabha do after ruling?|Gave up everything and wandered|Built a great temple|Became a teacher of kings|A free ascetic.
 Canto 5|Idea|Jaḍa Bharata|What happened to King Bharata?|He grew attached to a fawn, was reborn as a deer, then as Jaḍa Bharata, who lived as if dull but knew the truth.|
+?Why was Bharata reborn as a deer?|He grew attached to a fawn|He killed a deer in a hunt|A sage cursed him|Then as Jaḍa Bharata.
 Canto 6|Idea|Ajāmila|How was Ajāmila saved?|A fallen man, he called his son Nārāyaṇa at death. Viṣṇu's messengers stopped Yama's men, and he turned to the Lord.|
+?What saved Ajāmila?|Calling his son Nārāyaṇa at death|A lifetime of hidden worship|His son's prayers for him|Viṣṇu's messengers stopped Yama's.
 Canto 6|Idea|Vṛtra|Who is Vṛtra?|A demon who fought Indra yet prayed to Hari with deep devotion as he died.|
+?What was special about the demon Vṛtra?|He prayed to Hari with devotion|He defeated Indra forever|He was Indra's brother|As he died fighting Indra.
 Canto 7|Idea|Prahlāda|What does canto 7 tell?|Prahlāda's devotion against his father Hiraṇyakaśipu, and Narasiṃha (नरसिंह) bursting from the pillar.|
 Canto 7|Dvaita|Prahlāda in the tradition|Why does Prahlāda matter to Mādhvas?|The tradition holds that Rāghavendra Tīrtha was Prahlāda in an earlier life.|
+?Who was Prahlāda later, by tradition?|Rāghavendra Tīrtha|Madhva, as a boy|Purandara Dāsa|In an earlier life.
 Canto 8|Idea|Gajendra|What does Gajendra's story teach?|An elephant held by a crocodile cries to Hari, who comes on Garuḍa and frees him: surrender when strength fails.|
 Canto 8|Idea|The churning|What is the churning of the ocean?|Gods and demons churn the milk ocean with Mount Mandara on Kūrma's back. Śiva drinks the poison; Lakṣmī and amṛta rise.|
+?Who drank the poison at the churning?|Śiva|Viṣṇu|Indra|Lakṣmī and amṛta rose.
 Canto 8|Idea|Mohinī|How do the gods get the amṛta?|Viṣṇu as Mohinī charms the demons and serves the nectar to the gods.|
+?Why did Viṣṇu take Mohinī's form?|To give the nectar to the gods|To test Śiva's devotion|To win a dance contest|She charmed the demons.
 Canto 8|Idea|Vāmana and Bali|What does Vāmana ask Bali for?|Three steps of land. Growing vast, he covers earth and heaven in two, and Bali offers his own head for the third.|
+?What did Bali offer for the third step?|His own head|His kingdom|His son|Vāmana covered earth and heaven in two.
 Canto 9|Idea|The royal lines|What does canto 9 trace?|The solar and lunar dynasties, with Rāma's story told briefly and Paraśurāma's deeds.|
 Canto 9|Idea|Ambarīṣa|What does Ambarīṣa's story show?|Durvāsā cursed the devoted king; Viṣṇu's discus chased the sage until Ambarīṣa himself forgave him.|
+?Who forgave Durvāsā at last?|Ambarīṣa himself|Viṣṇu, with his discus|Brahmā, the creator|The discus chased the sage.
 Canto 10|Idea|Birth in prison|How was Kṛṣṇa born?|To Devakī and Vasudeva in Kaṃsa's prison. Vasudeva carried him across the Yamunā to Nanda and Yaśodā in Gokula.|
+?Where was Kṛṣṇa taken after birth?|To Nanda and Yaśodā in Gokula|To Dvārakā by the sea|To the sage Garga's hut|Across the Yamunā.
 Canto 10|Idea|Childhood wonders|What deeds mark his childhood?|Killing Pūtanā, stealing butter, showing the universe in his mouth to Yaśodā, and subduing the serpent Kāliya.|
 Canto 10|Idea|Govardhana|Why did Kṛṣṇa lift Govardhana?|He stopped the worship of Indra; Indra sent storms, and Kṛṣṇa held up the hill for seven days to shelter Vraja.|
+?How long did Kṛṣṇa hold up Govardhana?|Seven days|One night|Forty days|Indra sent storms.
 Canto 10|Dvaita|The rāsa|How does Madhva read the rāsa?|As free of any worldly desire. The gopīs were heavenly beings born to serve the Lord.|
+?How does the tradition see the rāsa?|Free of any worldly desire|A festival dance for the village|A story to be read as myth|The gopīs were heavenly beings.
 Canto 10|Idea|Kaṃsa killed|How does Kṛṣṇa leave Vraja?|Akrūra brings him to Mathurā, where he kills Kaṃsa and frees his parents.|
+?Who brought Kṛṣṇa to Mathurā?|Akrūra|Uddhava|Balarāma|He killed Kaṃsa there.
 Canto 10|Idea|Dvārakā|What does Kṛṣṇa do as king?|He builds Dvārakā, marries Rukmiṇī and others, and welcomes his poor friend Sudāmā, whom he makes rich.|
+?Which poor friend did Kṛṣṇa make rich?|Sudāmā|Akrūra|Uddhava|In Dvārakā.
 Canto 11|Idea|The 24 gurus|What does the avadhūta teach?|That he learned from 24 teachers in nature, such as the earth, the bee and the python.|
+?What is a teaching of canto 11?|Learning from 24 gurus in nature|Building temples to the Lord|The rules for kings|Earth, bee, python and more.
 Canto 11|Idea|Uddhava Gītā|What is Kṛṣṇa's last teaching?|To Uddhava: bhakti, renunciation and knowledge, before he leaves the world.|
 Canto 12|Idea|Kali yuga foretold|What does canto 12 foretell?|The kings and troubles of Kali yuga, and that chanting the Lord's name is the way in this age.|
+?What is the way in Kali yuga?|Chanting the Lord's name|Great fire sacrifices|Long years of tapas|Canto 12.
 Canto 12|Idea|Parīkṣit's end|How does Parīkṣit die?|Having heard the Bhāgavata, he meets Takṣaka's bite in peace, his mind on the Lord.|
+?How did Parīkṣit meet his end?|In peace, mind on the Lord|Fighting the snake Takṣaka|Fleeing to the mountains|Having heard the Bhāgavata.
 Canto 12|Dvaita|Madhva's Tātparya|What does Madhva add on the Bhāgavata?|In his Bhāgavata Tātparya Nirṇaya he reads each story as proof that Hari alone is independent and all others serve him.|
+?What does Madhva read each story as?|Proof that Hari alone is independent|A lesson in good manners|A record of ancient kings|All others serve him.
 %Purāṇa
 @More Purāṇas
 Brahma|Idea|Brahma Purāṇa|What is the Brahma Purāṇa?|Called the ādi purāṇa, first of the list: creation, the solar and lunar kings, and holy places, especially in Odisha and the Godāvarī region.|
+?Which Purāṇa is the ādi purāṇa?|Brahma|Vāyu|Agni|First of the list.
 Śiva and Vāyu|Idea|Śiva or Vāyu Purāṇa|Which is the fourth Purāṇa?|Some lists name the Śiva Purāṇa, others the Vāyu Purāṇa. The Vāyu is among the oldest; the Śiva tells Śiva's deeds and worship.|
 Mārkaṇḍeya|Idea|Mārkaṇḍeya Purāṇa|What is the Mārkaṇḍeya Purāṇa known for?|The sage Mārkaṇḍeya's teaching, and inside it the Devī Māhātmya, 700 verses on the Goddess's victory over Mahiṣa and other demons.|
+?What is inside the Mārkaṇḍeya Purāṇa?|The Devī Māhātmya|The Lalitā Sahasranāma|The Īśvara Gītā|700 verses on the Goddess.
 Agni|Idea|Agni Purāṇa|What does the Agni Purāṇa cover?|An encyclopaedia told by Agni: avatāras, rites, temple building, medicine, grammar, poetics, warfare and law.|
+?Which Purāṇa is an encyclopaedia?|Agni|Bhaviṣya|Liṅga|Avatāras, temples, medicine, grammar and more.
 Bhaviṣya|Idea|Bhaviṣya Purāṇa|What is the Bhaviṣya Purāṇa?|"The future": vows, rites and prophecies of later ages; its text changed much over time.|
 Brahmavaivarta|Idea|Brahmavaivarta Purāṇa|What does it centre on?|Kṛṣṇa as the source of all, with Rādhā; it shaped later Kṛṣṇa devotion in the north and east.|
+?Which Purāṇa has Kṛṣṇa with Rādhā as source of all?|Brahmavaivarta|Brahmāṇḍa, of the cosmic egg|Vāmana, of the three steps|It shaped devotion in the north and east.
 Liṅga|Idea|Liṅga Purāṇa|What is the Liṅga Purāṇa?|On Śiva and the liṅga, the pillar of light whose ends Brahmā and Viṣṇu could not find.|
+?What is the liṅga, in the Liṅga Purāṇa?|A pillar of light without end|A stone from the Gaṇḍakī|A mark on the forehead|Brahmā and Viṣṇu could not find its ends.
 Skanda|Idea|Skanda Purāṇa|What is the Skanda Purāṇa?|The longest Purāṇa, in many parts, rich in holy places, tīrthas, and the stories behind them. Madhva quotes it often.|
+?Which is the longest Purāṇa?|Skanda|Padma|Bhāgavata|Rich in tīrthas; Madhva quotes it often.
 Vāmana|Idea|Vāmana Purāṇa|What does the Vāmana Purāṇa tell?|Vāmana's three steps, and stories of Śiva and of holy places such as Kurukṣetra.|
 Kūrma|Idea|Kūrma Purāṇa|What is the Kūrma Purāṇa?|Taught by Viṣṇu as the tortoise; it includes the Īśvara Gītā and stories of Sītā's likeness taken by Rāvaṇa.|
+?Which Purāṇa holds the Īśvara Gītā?|Kūrma|Matsya|Vāmana|Taught by Viṣṇu as the tortoise.
 Matsya|Idea|Matsya Purāṇa|What is the Matsya Purāṇa?|Taught by Viṣṇu as the fish to Manu during the flood: creation, kings, vows and temple building.|
+?To whom did Matsya teach?|Manu, during the flood|Brahmā, at creation|Nārada, on a mountain|Creation, kings, vows, temples.
 Brahmāṇḍa|Idea|Brahmāṇḍa Purāṇa|What is inside the Brahmāṇḍa Purāṇa?|The cosmic egg and worlds; it holds the Lalitā Sahasranāma and the Adhyātma Rāmāyaṇa.|
+?Which Purāṇa holds the Adhyātma Rāmāyaṇa?|Brahmāṇḍa|Brahmavaivarta|Bhaviṣya|Also the Lalitā Sahasranāma.
 Madhva's view|Dvaita|Reading the rest|How does Madhva use these Purāṇas?|He quotes from all of them, but the sāttvika ones rule; a passage raising another god over Viṣṇu is read as praise of a servant or as said to test the unworthy.|
+?How is a passage raising another god over Viṣṇu read?|As praise of a servant|As overriding the sāttvika texts|As a later mistake to delete|The sāttvika ones rule.
 Harivaṃśa|Idea|Harivaṃśa|What is the Harivaṃśa?|The supplement, khila, to the Mahābhārata, telling Kṛṣṇa's family and life in detail.|
+?What is the Harivaṃśa?|A supplement to the Mahābhārata|A Purāṇa about Śiva|A Pañcarātra Saṃhitā|Kṛṣṇa's family and life.
 Upapurāṇas|Idea|Upapurāṇas|What are the upapurāṇas?|Eighteen lesser Purāṇas, such as the Narasiṃha, Kalki and Devī Bhāgavata, with lists that differ.|
+?What are upapurāṇas?|Eighteen lesser Purāṇas|Short summaries of the Vedas|Commentaries on the epics|Narasiṃha, Kalki, Devī Bhāgavata.
 %Pañcarātra
 @Āgama in depth
 Texts|Idea|108 Saṃhitās|How many Pañcarātra texts are there?|By tradition 108 Saṃhitās; far fewer survive. Lists differ.|
+?How many Pañcarātra Saṃhitās by tradition?|108|18|1,008|Far fewer survive.
 Texts|Idea|Temple Saṃhitās|Which Saṃhitās guide great temples?|The Īśvara Saṃhitā at Melkoṭe, the Pārameśvara at Śrīraṅgam, and the Pādma for many South Indian temples.|
+?Which Saṃhitā guides Śrīraṅgam?|Pārameśvara|Īśvara, as at Melkoṭe|Pādma, for many temples|Īśvara at Melkoṭe.
 Texts|Idea|Ahirbudhnya Saṃhitā|What is the Ahirbudhnya Saṃhitā known for?|Its teaching on Sudarśana, the discus, and on creation through the Lord's powers.|
+?What does the Ahirbudhnya teach about?|Sudarśana, the discus|Garuḍa, the carrier|Śeṣa, the serpent|And creation through the Lord's powers.
 Mantras|Line|The eight syllables|ओं नमो नारायणाय\nWhat does it say?|ॐ, नारायण को प्रणाम।|Aṣṭākṣara
+?How many syllables in Oṃ namo nārāyaṇāya?|Eight|Twelve|Six|The twelve is "oṃ namo bhagavate vāsudevāya".
 Mantras|Line|The twelve syllables|ओं नमो भगवते वासुदेवाय\nWhat does it say?|ॐ, भगवान वासुदेव को प्रणाम।|Dvādaśākṣara
 Mantras|Idea|Dīkṣā|What is dīkṣā in the Āgama?|Initiation by a guru into a mantra and its worship, after which one may worship the Lord in the Āgama way.|
+?What is dīkṣā?|Initiation by a guru into a mantra|The child's first haircut|A fast kept once a year|Then one may worship in the Āgama way.
 Theology|Map|Six qualities|What six qualities define Bhagavān here?|Jñāna, knowledge; aiśvarya, lordship; śakti, power; bala, strength; vīrya, unchanging vigour; and tejas, splendour.|
+?Which is one of the six qualities?|Tejas, splendour|Kāma, desire|Moha, delusion|Jñāna, aiśvarya, śakti, bala, vīrya, tejas.
 Theology|Idea|Vyūhas and their tasks|What does each vyūha do?|Saṅkarṣaṇa, Pradyumna and Aniruddha govern the dissolution, creation and keeping of the world, each showing two of the six qualities.|
+?What does Pradyumna govern?|Creation|Dissolution|Keeping|Saṅkarṣaṇa dissolution, Aniruddha keeping.
 Madhva|Dvaita|Tantrasāra in brief|What does Madhva's Tantrasāra Saṅgraha cover?|In four chapters: mantras and their meaning, the worship of the Lord, installing images, and building temples.|
+?What is a chapter of the Tantrasāra?|Building temples|Rules of grammar|Lives of the saints|Mantras, worship, images, temples.
 Madhva|Dvaita|One Lord in all forms|How does Madhva read the vyūhas and avatāras?|All are the one full Lord, without any difference in power or bliss between the forms.|
+?Are the Lord's forms unequal, for Madhva?|No, all the one full Lord|Yes, some have more power|Only the vyūhas are equal|No difference in power or bliss.
