@@ -17,12 +17,12 @@ Who reads it|Dvaita|Vyāsa's own meaning|Why does Madhva's reading carry weight 
 %Four chapters
 @Ch 1 Harmony
 The first sūtras|Map|What chapter 1 shows|What does the first chapter set out to show?|That every Vedānta text, and every word in it, speaks finally of Brahman (ब्रह्मन्), Viṣṇu, and is in harmony, samanvaya (समन्वय).|
-The first sūtras|Line|The first sūtra|अथातो ब्रह्मजिज्ञासा\nWhat does it say?|Ab, isliye, Brahman ko jaanne ki ichha karo.|Brahma Sūtra 1.1.1
+The first sūtras|Line|The first sūtra|अथातो ब्रह्मजिज्ञासा\nWhat does it say?|अब, इसलिए, ब्रह्मन को जानने की इच्छा करो।|Brahma Sūtra 1.1.1
 The first sūtras|Dvaita|"Now, therefore"|How does Madhva read the first sūtra?|"Now", after the right preparation; "therefore", since freedom comes only by the Lord's grace, which knowledge of him wins: enquire into Brahman, Viṣṇu.|Brahma Sūtra 1.1.1
-The first sūtras|Line|From whom all comes|जन्माद्यस्य यतः\nWhat does it say?|Brahman woh hai jisse is sansaar ka janm aur baaki sab hota hai.|Brahma Sūtra 1.1.2
+The first sūtras|Line|From whom all comes|जन्माद्यस्य यतः\nWhat does it say?|ब्रह्मन वह है जिससे इस संसार का जन्म और बाकी सब होता है।|Brahma Sūtra 1.1.2
 The first sūtras|Dvaita|Eight deeds of the Lord|What does "birth and the rest" cover, for Madhva?|Eight deeds: creation, keeping, ending, ruling within, giving knowledge, hiding it, binding and freeing.|Brahma Sūtra 1.1.2
 The first sūtras|Idea|Known through scripture|What does 1.1.3, "śāstrayonitvāt", say?|Brahman is known through śāstra (शास्त्र), scripture. Reason alone cannot prove him.|Brahma Sūtra 1.1.3
-The first sūtras|Line|All in harmony|तत्तु समन्वयात्\nWhat does it say?|Par Brahman jaana jaata hai, kyunki saare granth milkar usi ko bataate hain.|Brahma Sūtra 1.1.4
+The first sūtras|Line|All in harmony|तत्तु समन्वयात्\nWhat does it say?|पर ब्रह्मन जाना जाता है, क्योंकि सारे ग्रंथ मिलकर उसी को बताते हैं।|Brahma Sūtra 1.1.4
 Names that mean him|Idea|Not insentient nature|What does the "he thought" topic show?|Since the cause "thought" before creating, the cause is conscious: Brahman, not the insentient pradhāna (प्रधान) of the Sāṅkhya.|Brahma Sūtra 1.1.5
 Names that mean him|Idea|The one made of bliss|Who is the ānandamaya of the Taittirīya?|Brahman, since bliss is said of him again and again, not the soul.|Brahma Sūtra 1.1.12
 Names that mean him|Dvaita|Every word names him|What does Madhva draw from chapter 1?|Words like ākāśa (आकाश), space, prāṇa (प्राण), breath, and jyotis (ज्योतिस्), light, in the Upaniṣads first name Viṣṇu, who holds their qualities in full.|Brahma Sūtra 1.1.22 to 24
@@ -46,7 +46,7 @@ Scripture first|Map|What chapter 2 shows|What does the second chapter set out to
 Scripture first|Idea|Smṛti that disagrees|What if a Smṛti like the Sāṅkhya disagrees with the Veda?|The Veda wins. A Smṛti is followed only as far as it agrees with Śruti (श्रुति).|Brahma Sūtra 2.1.1 to 2
 Scripture first|Idea|Reasoning has no footing|Why can bare reasoning not settle what Brahman is?|Tarka (तर्क), reasoning, has no fixed footing: one thinker's argument is overturned by a cleverer one. Only Śruti is firm.|Brahma Sūtra 2.1.11
 Scripture first|Idea|Cause and effect|What does 2.1.14, the ārambhaṇa topic, discuss?|How the world, the effect, stands to Brahman, its cause. The schools read it very differently; see the Three schools section.|Brahma Sūtra 2.1.14
-The Lord is fair|Line|Creation is play|लोकवत्तु लीलाकैवल्यम्\nWhat does it say?|Jaise sansaar mein hota hai, yeh sirf leela hai, ek khel.|Brahma Sūtra 2.1.33
+The Lord is fair|Line|Creation is play|लोकवत्तु लीलाकैवल्यम्\nWhat does it say?|जैसे संसार में होता है, यह सिर्फ़ लीला है, एक खेल।|Brahma Sūtra 2.1.33
 The Lord is fair|Idea|Not partial, not cruel|Why is the Lord not unfair when some suffer?|Vaiṣamya (वैषम्य) and nairghṛṇya (नैर्घृण्य), unfairness and cruelty, do not touch him: what each soul meets depends on its own karma.|Brahma Sūtra 2.1.34
 The Lord is fair|Dvaita|Karma and nature|What does Madhva add to "it depends on karma"?|Karma itself follows each soul's beginningless svarūpa (स्वरूप), its own nature. The Lord helps that nature unfold and never forces it.|
 Rival systems|Walkthrough|Rival systems answered|Which systems does pāda 2 answer?|The Sāṅkhya (साङ्ख्य), the Vaiśeṣika (वैशेषिक), the Buddhists, the Jainas and the Pāśupata (पाशुपत).|Brahma Sūtra 2.2
@@ -55,7 +55,7 @@ Rival systems|Idea|Against the Jainas|What does "naikasminn asaṃbhavāt" objec
 Rival systems|Dvaita|The Pāñcarātra (पाञ्चरात्र)|Does the last topic of 2.2 reject the Pāñcarātra?|No. For Madhva it defends the Pāñcarātra, the Vaiṣṇava scripture, against a wrong reading of it.|Brahma Sūtra 2.2.42 to 45
 The soul|Idea|The soul is not born|Is the soul born?|No. The soul is eternal; only its body is born and dies.|Brahma Sūtra 2.3.17
 The soul|Idea|The soul is a doer|Is the soul a real agent?|Yes, a kartā (कर्ता), doer, since scripture tells it what to do and not do.|Brahma Sūtra 2.3.33
-The soul|Line|Its agency is from him|परात्तु तच्छ्रुतेः\nWhat does it say?|Par jeev ka karna Bhagwaan se aata hai, jaisa Shruti kehti hai.|Brahma Sūtra 2.3.41
+The soul|Line|Its agency is from him|परात्तु तच्छ्रुतेः\nWhat does it say?|पर जीव का करना भगवान से आता है, जैसा श्रुति कहती है।|Brahma Sūtra 2.3.41
 The soul|Dvaita|A part, in a dependent sense|How is the soul an aṃśa (अंश), part, of the Lord?|As a reflection is part of what it reflects: like him and dependent on him, never cut from him and never him.|Brahma Sūtra 2.3.43
 The soul|Idea|The size of the soul|How large is the soul, for Madhva?|Aṇu (अणु), atomic, dwelling in the heart, while its knowledge spreads through the body.|
 The senses|Idea|The senses and the chief prāṇa|Where do the senses and prāṇa come from?|They too are created by the Lord. The chief prāṇa (प्राण) is distinct from the senses and leads them.|Brahma Sūtra 2.4
@@ -73,16 +73,16 @@ Knowledge and life|Idea|The stages of life|Are the āśrama (आश्रम) an
 Knowledge and life|Dvaita|Means to freedom|What are the means to freedom, for Madhva?|Hearing, reflecting and meditating on the Lord, with detachment and bhakti (भक्ति), which win his grace.|
 @Ch 4 The fruit
 Knowledge frees|Map|What chapter 4 teaches|What does the fourth chapter teach?|The fruit: how knowledge frees, how the freed soul goes, and what freedom is.|
-Knowledge frees|Line|Repeat it often|आवृत्तिरसकृदुपदेशात्\nWhat does it say?|Baar baar dhyaan karo, kyunki shaastra yahi sikhaata hai.|Brahma Sūtra 4.1.1
+Knowledge frees|Line|Repeat it often|आवृत्तिरसकृदुपदेशात्\nWhat does it say?|बार बार ध्यान करो, क्योंकि शास्त्र यही सिखाता है।|Brahma Sūtra 4.1.1
 Knowledge frees|Idea|Past sins burnt|What happens to karma when the Lord is known?|Later sins do not cling and earlier ones are destroyed.|Brahma Sūtra 4.1.13
 Knowledge frees|Idea|What still runs its course|What karma remains after knowledge?|Prārabdha (प्रारब्ध), the karma that has begun to bear fruit, runs out with this body.|Brahma Sūtra 4.1.15 and 19
 The going out|Idea|The going out|How does the knower's soul leave the body?|Speech merges into mind, mind into breath, breath into the soul, and the soul leaves by the nāḍī (नाडी) at the crown.|Brahma Sūtra 4.2
 The going out|Idea|The path of light|What is the arcirādi mārga (अर्चिरादिमार्ग)?|The path of light: from flame to day, the bright fortnight and the sun, up to Brahmā's (ब्रह्मा) world, led by the Lord's guides.|Brahma Sūtra 4.3
-The freed soul|Line|Its own nature shines|सम्पद्याविर्भावः स्वेन शब्दात्\nWhat does it say?|Bhagwaan tak pahunchkar jeev ka apna asli roop saamne aata hai, jaisa shaastra kehta hai.|Brahma Sūtra 4.4.1
+The freed soul|Line|Its own nature shines|सम्पद्याविर्भावः स्वेन शब्दात्\nWhat does it say?|भगवान तक पहुँचकर जीव का अपना असली रूप सामने आता है, जैसा शास्त्र कहता है।|Brahma Sūtra 4.4.1
 The freed soul|Dvaita|Freedom is innate bliss|What is mukti, read from 4.4.1?|The soul's own nature, bliss and knowledge, comes forth in full. It was hidden, not made.|
-The freed soul|Line|All but the world's work|जगद्व्यापारवर्जम्\nWhat does it say?|Mukt jeev ke paas sab shaktiyaan hain, sirf sansaar banaane, chalaane aur khatm karne ka kaam nahin. Woh sirf Bhagwaan ka hai.|Brahma Sūtra 4.4.17
+The freed soul|Line|All but the world's work|जगद्व्यापारवर्जम्\nWhat does it say?|मुक्त जीव के पास सब शक्तियाँ हैं, सिर्फ़ संसार बनाने, चलाने और खत्म करने का काम नहीं। वह सिर्फ़ भगवान का है।|Brahma Sūtra 4.4.17
 The freed soul|Idea|Equal only in enjoyment|In what are the freed like the Lord?|Only in enjoyment, bhoga (भोग), of bliss; never in his lordship.|Brahma Sūtra 4.4.21
-The freed soul|Line|No return|अनावृत्तिः शब्दात्\nWhat does it say?|Waapas aana nahin hota, jaisa shaastra kehta hai. Mukt jeev phir janm nahin leta.|Brahma Sūtra 4.4.22
+The freed soul|Line|No return|अनावृत्तिः शब्दात्\nWhat does it say?|वापस आना नहीं होता, जैसा शास्त्र कहता है। मुक्त जीव फिर जन्म नहीं लेता।|Brahma Sūtra 4.4.22
 %Read three ways
 @Three schools
 The three schools|Map|The same sūtras, three readings|Why read key sūtras three ways?|Śaṅkara's (शङ्कर) Advaita, Rāmānuja's (रामानुज) Viśiṣṭādvaita and Madhva's (मध्व) Dvaita all comment on these sūtras. Where they part shows each school.|

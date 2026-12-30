@@ -17,18 +17,18 @@ Short works|Idea|Primers|What short primers carry his name?|Prakaraṇa grantha 
 Short works|Idea|Hymns|What hymns carry his name?|Stotra (स्तोत्र) to Śiva, Viṣṇu and Devī, such as Bhaja Govindam (भज गोविन्दम्) and the Saundaryalaharī (सौन्दर्यलहरी).|
 @Verses
 Nirvāṇa Ṣaṭkam|Idea|Six verses of the Self|What is the Nirvāṇa Ṣaṭkam?|Six verses, also called the Ātma Ṣaṭkam (आत्मषट्कम्), by tradition young Śaṅkara's answer to his guru's "who are you?": not mind, body or senses, but awareness and bliss.|
-Nirvāṇa Ṣaṭkam|Line|Śiva am I|चिदानन्दरूपः शिवोऽहं शिवोऽहम्\nWhat does it say?|Main chetna aur aanand ka roop hoon. Main Shiv hoon, main Shiv hoon.|Nirvāṇa Ṣaṭkam 1
-Bhaja Govindam|Line|Sing of Govinda|भज गोविन्दं भज गोविन्दं गोविन्दं भज मूढमते\nWhat does it say?|Hey naasamajh mann, Govind ka bhajan karo, Govind ka bhajan karo.|Bhaja Govindam 1
+Nirvāṇa Ṣaṭkam|Line|Śiva am I|चिदानन्दरूपः शिवोऽहं शिवोऽहम्\nWhat does it say?|मैं चेतना और आनंद का रूप हूँ। मैं शिव हूँ, मैं शिव हूँ।|Nirvāṇa Ṣaṭkam 1
+Bhaja Govindam|Line|Sing of Govinda|भज गोविन्दं भज गोविन्दं गोविन्दं भज मूढमते\nWhat does it say?|हे नासमझ मन, गोविंद का भजन करो, गोविंद का भजन करो।|Bhaja Govindam 1
 Bhaja Govindam|Idea|Grammar will not save you|What is its warning?|When death comes, rules of grammar will not save you. By tradition it was spoken to an old scholar learning grammar by rote in Kāśī.|
 Vivekacūḍāmaṇi|Idea|Crest jewel of discernment|What does the Vivekacūḍāmaṇi teach?|In about 580 verses of teacher and pupil: the qualifications, the five sheaths, the error, and the life of the free.|
-Vivekacūḍāmaṇi|Line|A human birth is rare|जन्तूनां नरजन्म दुर्लभम्\nWhat does it say?|Sab jeevon mein insaan ka janm milna bahut mushkil hai.|Vivekacūḍāmaṇi 2
+Vivekacūḍāmaṇi|Line|A human birth is rare|जन्तूनां नरजन्म दुर्लभम्\nWhat does it say?|सब जीवों में इंसान का जन्म मिलना बहुत मुश्किल है।|Vivekacūḍāmaṇi 2
 Gauḍapāda|Idea|The Māṇḍūkya Kārikā|What is Gauḍapāda's work?|The Kārikā (कारिका) on the Māṇḍūkya Upaniṣad, in four chapters: the earliest full statement of Advaita.|
-Gauḍapāda|Line|Nothing is born|न निरोधो न चोत्पत्तिर्न बद्धो न च साधकः\nWhat does it say?|Na kuch mitta hai, na kuch paida hota hai. Na koi bandha hai, na koi saadhak.|Māṇḍūkya Kārikā 2.32
+Gauḍapāda|Line|Nothing is born|न निरोधो न चोत्पत्तिर्न बद्धो न च साधकः\nWhat does it say?|न कुछ मिटता है, न कुछ पैदा होता है। न कोई बँधा है, न कोई साधक।|Māṇḍūkya Kārikā 2.32
 Gauḍapāda|Term|Ajātivāda (अजातिवाद)|What is ajātivāda?|The teaching that nothing was ever truly born. The world's coming into being is only seeming.|
 %The teaching
 @Brahman
 Only one|Term|Advaita (अद्वैत)|What does Advaita mean?|"Not two". Brahman alone is real. The world and the separate self are not a second reality beside it.|
-Only one|Line|The teaching in half a verse|ब्रह्म सत्यं जगन्मिथ्या जीवो ब्रह्मैव नापरः\nWhat does it say?|Brahman hi sach hai, duniya mithya hai. Jeev Brahman hi hai, koi aur nahin.|Brahmajñānāvalīmālā 20
+Only one|Line|The teaching in half a verse|ब्रह्म सत्यं जगन्मिथ्या जीवो ब्रह्मैव नापरः\nWhat does it say?|ब्रह्मन ही सच है, दुनिया मिथ्या है। जीव ब्रह्मन ही है, कोई और नहीं।|Brahmajñānāvalīmālā 20
 Only one|Term|Saccidānanda (सच्चिदानन्द)|How is Brahman pointed to?|As sat (सत्), being, cit (चित्), awareness, and ānanda (आनन्द), bliss. These are not qualities it has but what it is.|
 Two views|Term|Nirguṇa (निर्गुण)|What is nirguṇa Brahman?|Brahman without qualities, form or parts: the final truth, beyond words. The Upaniṣad says neti neti (नेति नेति), "not this, not this".|Bṛhadāraṇyaka 2.3.6
 Two views|Term|Saguṇa (सगुण)|What is saguṇa Brahman?|The same Brahman seen through māyā (माया) as Īśvara (ईश्वर), the Lord with qualities, who creates and is worshipped. Fully real at the level of the world.|
@@ -56,7 +56,7 @@ The path|Map|Four qualifications|What does the seeker need?|Sādhana catuṣṭa
 The path|Map|Hear, reflect, dwell|What are the three steps of study?|Śravaṇa (श्रवण), hearing the Upaniṣad from a teacher; manana (मनन), reflecting until doubt is gone; nididhyāsana (निदिध्यासन), dwelling on the truth until it is lived.|
 The path|Idea|Work and devotion|What do work and devotion do?|They clean the mind, citta śuddhi (चित्तशुद्धि), and make it ready for knowledge. They prepare; knowledge frees.|
 Great sayings|Idea|"You are that"|How does Advaita read tat tvam asi?|By bhāga tyāga lakṣaṇā (भागत्यागलक्षणा): drop the limits of "you", the jīva, and of "that", the Lord. The pure awareness left in both is one.|Chāndogya 6.8.7
-Great sayings|Line|I am Brahman|अहं ब्रह्मास्मि\nWhat does it say?|Main Brahman hoon.|Bṛhadāraṇyaka 1.4.10
+Great sayings|Line|I am Brahman|अहं ब्रह्मास्मि\nWhat does it say?|मैं ब्रह्मन हूँ।|Bṛhadāraṇyaka 1.4.10
 %After Śaṅkara
 @Teachers
 First pupils|Idea|Four pupils|Who were his four chief pupils?|Padmapāda (पद्मपाद), Sureśvara (सुरेश्वर), Hastāmalaka (हस्तामलक) and Toṭaka (तोटक), the first heads of his maṭhas.|

@@ -23,7 +23,7 @@ Other works|Idea|Three prose hymns|What are the Gadyatraya?|Three prose works of
 Tattvatraya|Map|Three reals|What three realities does it teach?|Cit (चित्), conscious souls; acit (अचित्), matter; and Īśvara (ईश्वर), the Lord. All three are real and eternal.|
 Tattvatraya|Term|Viśiṣṭādvaita (विशिष्टाद्वैत)|What does the name mean?|"Oneness of the qualified": Brahman is one, but qualified by souls and matter, as their inner self.|
 Body and soul|Term|Śarīra śarīrī (शरीरशरीरी)|What is the body and soul bond?|The world and souls are the Lord's body; he is their soul. A body exists only for, is held by and serves its soul.|
-Body and soul|Line|He whose body is the soul|यस्यात्मा शरीरम्\nWhat does it say?|Jiska shareer aatma hai.|Bṛhadāraṇyaka 3.7.22
+Body and soul|Line|He whose body is the soul|यस्यात्मा शरीरम्\nWhat does it say?|जिसका शरीर आत्मा है।|Bṛhadāraṇyaka 3.7.22
 Body and soul|Term|Apṛthak siddhi (अपृथक्सिद्धि)|What is apṛthak siddhi?|Inseparability: souls and matter can never exist apart from the Lord, as a quality cannot from what it qualifies.|
 Body and soul|Idea|Tat tvam asi read their way|How does Rāmānuja read "you are that"?|"That" is the Lord as cause; "you" is the Lord as the soul's inner self. The sentence names one Lord with two modes.|Chāndogya 6.8.7
 The Lord|Idea|Nārāyaṇa with Śrī|Who is the Lord?|Nārāyaṇa with Śrī, Lakṣmī, full of auspicious qualities, free of every flaw, the cause of all.|
@@ -32,7 +32,7 @@ The Lord|Idea|Real change|How does Brahman become the world?|By real change, par
 @The path
 Means|Term|Bhakti (भक्ति)|What is bhakti for Rāmānuja?|Loving meditation, unbroken like oil poured, upāsanā (उपासना), grown from knowledge and work.|
 Means|Term|Prapatti (प्रपत्ति)|What is prapatti?|Surrender, śaraṇāgati (शरणागति): taking the Lord alone as the means, for those who cannot do bhakti yoga.|
-Means|Line|The last verse|सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज\nWhat does it say?|Saare dharmon ko chhodkar sirf meri sharan mein aa jao.|Gītā 18.66
+Means|Line|The last verse|सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज\nWhat does it say?|सारे धर्मों को छोड़कर सिर्फ़ मेरी शरण में आ जाओ।|Gītā 18.66
 Freedom|Idea|Mokṣa|What is freedom here?|The soul goes to Vaikuṇṭha and enjoys the Lord, like him in bliss, yet ever his servant, never one with him.|
 @Madhva's reply
 Agreement|Madhva|Where they agree|What do Madhva and Rāmānuja share?|The world and souls are real, Nārāyaṇa is highest and full of qualities, freedom is serving him, and Advaita is wrong.|

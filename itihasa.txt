@@ -3,15 +3,15 @@
 %Itihāsa
 @Overview
 What they are|Term|Itihāsa (इतिहास)|What does itihāsa mean?|"So indeed it was": the two great epics, the Mahābhārata and the Rāmāyaṇa, told as what truly happened.|
-What they are|Line|The fifth Veda|इतिहासपुराणं पञ्चमं वेदानां वेदम्\nWhat does it say?|Itihaas aur Puraan Vedon mein paanchva Ved hain.|Chāndogya 7.1.2
+What they are|Line|The fifth Veda|इतिहासपुराणं पञ्चमं वेदानां वेदम्\nWhat does it say?|इतिहास और पुराण वेदों में पाँचवाँ वेद हैं।|Chāndogya 7.1.2
 What they are|Dvaita|What counts as scripture|Which texts does Madhva count as true scripture?|The four Vedas, the Pañcarātra, the Mahābhārata, the original Rāmāyaṇa, and the Purāṇas that agree with them.|
-What they are|Line|The list Madhva quotes|ऋगादयश्च चत्वारः पञ्चरात्रं च भारतम् मूलरामायणं चैव\nWhat does it say?|Rigved aadi chaaron Ved, Panchraatra, Mahaabhaarat aur mool Raamaayan, yahi shaastra hain.|Skanda, quoted by Madhva
+What they are|Line|The list Madhva quotes|ऋगादयश्च चत्वारः पञ्चरात्रं च भारतम् मूलरामायणं चैव\nWhat does it say?|ऋग्वेद आदि चारों वेद, पंचरात्र, महाभारत और मूल रामायण, यही शास्त्र हैं।|Skanda, quoted by Madhva
 What they are|Dvaita|Why the epics matter|Why read the epics after the Veda?|They open the Veda's meaning for all, in stories. For Madhva they teach the same Lord and the same order of souls as the Veda.|
 @Mahābhārata
 The text|Idea|The great epic|What is the Mahābhārata?|Vyāsa's epic of about 100,000 verses in eighteen parvan (पर्वन्), books, on the war of the Pāṇḍavas and Kauravas, and on dharma.|
-The text|Line|All is here|यदिहास्ति तदन्यत्र यन्नेहास्ति न तत्क्वचित्\nWhat does it say?|Jo yahaan hai, woh aur jagah bhi hai. Jo yahaan nahin hai, woh kaheen nahin hai.|Mahābhārata 1.56.33
+The text|Line|All is here|यदिहास्ति तदन्यत्र यन्नेहास्ति न तत्क्वचित्\nWhat does it say?|जो यहाँ है, वह और जगह भी है। जो यहाँ नहीं है, वह कहीं नहीं है।|Mahābhārata 1.56.33
 The text|Idea|Inside it|What famous texts are inside it?|The Bhagavad Gītā (Bhīṣma parvan), the Viṣṇu Sahasranāma (Anuśāsana parvan), Vidura nīti, and the Nala and Sāvitrī stories.|
-The text|Line|Where dharma is|यतो धर्मस्ततो जयः\nWhat does it say?|Jahaan dharm hai, wahaan jeet hai.|Mahābhārata 6.41.55
+The text|Line|Where dharma is|यतो धर्मस्ततो जयः\nWhat does it say?|जहाँ धर्म है, वहाँ जीत है।|Mahābhārata 6.41.55
 Madhva's reading|Dvaita|Tātparya Nirṇaya|What did Madhva write on it?|The Mahābhārata Tātparya Nirṇaya (महाभारततात्पर्यनिर्णय), the epic's final meaning in 32 chapters, from Rāma's story through Kṛṣṇa's.|
 Madhva's reading|Dvaita|Three ways to read it|In how many ways is it read?|Three, as it starts in three places: as history (from Āstīka), as moral teaching (from Manu) and as the Lord's glory (from Uparicara).|
 Madhva's reading|Dvaita|Kṛṣṇa is the centre|What is its one aim, for Madhva?|To show Kṛṣṇa, Viṣṇu, as highest, with every hero and every event serving that end.|
@@ -23,10 +23,10 @@ Key people|Idea|Vidura|Who is Vidura?|The wise half brother of Dhṛtarāṣṭr
 Key people|Idea|Karṇa|Who is Karṇa?|Kuntī's first son, raised by a charioteer, generous and brave, but on the side of adharma (अधर्म) by his own choice.|
 @Rāmāyaṇa
 The text|Idea|Vālmīki's epic|What is the Rāmāyaṇa?|The ādi kāvya (आदिकाव्य), first poem, by Vālmīki: Rāma's life in seven kāṇḍa (काण्ड), books, in about 24,000 verses.|
-The text|Line|The first verse|मा निषाद प्रतिष्ठां त्वमगमः शाश्वतीः समाः\nWhat does it say?|Hey shikaari, tujhe kabhi bhi shaanti aur maan nahin milega.|Rāmāyaṇa 1.2.15
+The text|Line|The first verse|मा निषाद प्रतिष्ठां त्वमगमः शाश्वतीः समाः\nWhat does it say?|हे शिकारी, तुझे कभी भी शांति और मान नहीं मिलेगा।|Rāmāyaṇa 1.2.15
 The text|Idea|Born of grief|How was the first verse born?|Vālmīki saw a hunter kill one of a pair of birds. His śoka (शोक), grief, became śloka (श्लोक), verse.|
 The text|Map|Seven books|What are the seven kāṇḍas?|Bāla, Ayodhyā, Araṇya, Kiṣkindhā, Sundara, Yuddha and Uttara.|
-The text|Line|Dharma in a body|रामो विग्रहवान् धर्मः\nWhat does it say?|Raam dharm ka shareer roop hain.|Rāmāyaṇa 3.37.13
+The text|Line|Dharma in a body|रामो विग्रहवान् धर्मः\nWhat does it say?|राम धर्म का शरीर रूप हैं।|Rāmāyaṇa 3.37.13
 Madhva's reading|Dvaita|Rāma is Viṣṇu himself|Who is Rāma, for Madhva?|Viṣṇu himself, full and flawless. His grief at losing Sītā is a show, to teach and to mislead the wicked.|
 Madhva's reading|Dvaita|Sītā is Lakṣmī|Who is Sītā?|Lakṣmī, never truly touched by Rāvaṇa. He carried off only a likeness, while the true Sītā stayed with Agni.|
 Madhva's reading|Dvaita|Hanumān is Vāyu|Who is Hanumān?|The first form of Vāyu (वायु), chief of souls and Rāma's greatest devotee. His bhakti is the model for every Mādhva.|
@@ -42,8 +42,8 @@ Three kinds|Dvaita|Which are fully reliable|Which Purāṇas does Madhva follow?
 Three kinds|Dvaita|Puzzling passages|How are passages that praise other gods read?|As praise of those gods as servants of Viṣṇu, or as said to mislead the unworthy. They never undo the Veda.|
 @Bhāgavata
 The text|Idea|Śrīmad Bhāgavatam|What is the Bhāgavata?|The best loved Purāṇa: twelve skandha (स्कन्ध), cantos, of about 18,000 verses, told by Śuka to king Parīkṣit in his last seven days.|
-The text|Line|The first verse|जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्\nWhat does it say?|Jisse is sansaar ka janm aadi hota hai, jo sab jaanta hai aur apne aap mein swatantra hai.|Bhāgavata 1.1.1
-The text|Line|Kṛṣṇa is the Lord himself|कृष्णस्तु भगवान्स्वयम्\nWhat does it say?|Krishna toh khud Bhagwaan hain.|Bhāgavata 1.3.28
+The text|Line|The first verse|जन्माद्यस्य यतोऽन्वयादितरतश्चार्थेष्वभिज्ञः स्वराट्\nWhat does it say?|जिससे इस संसार का जन्म आदि होता है, जो सब जानता है और अपने आप में स्वतंत्र है।|Bhāgavata 1.1.1
+The text|Line|Kṛṣṇa is the Lord himself|कृष्णस्तु भगवान्स्वयम्\nWhat does it say?|कृष्ण तो खुद भगवान हैं।|Bhāgavata 1.3.28
 The text|Idea|The tenth canto|What is in the tenth skandha?|Kṛṣṇa's life: his birth, childhood in Vraja, the rāsa, the killing of Kaṃsa and his life in Dvārakā.|
 The text|Idea|Uddhava Gītā|What is the Uddhava Gītā?|Kṛṣṇa's last teaching to Uddhava in the eleventh canto, on bhakti, renunciation and knowledge.|
 Madhva's reading|Dvaita|Bhāgavata Tātparya|What did Madhva write on it?|The Bhāgavata Tātparya Nirṇaya (भागवततात्पर्यनिर्णय), notes on hard verses, citing many lost texts to show the Lord's supremacy and difference.|
@@ -53,7 +53,7 @@ Stories|Idea|Gajendra|What is Gajendra mokṣa?|An elephant king caught by a cro
 Stories|Idea|Dhruva|What does Dhruva's story teach?|A five year old's tapas won him Viṣṇu's sight and the pole star's place.|
 @Other Purāṇas
 Viṣṇu Purāṇa|Idea|The Viṣṇu Purāṇa|What is the Viṣṇu Purāṇa?|Parāśara's teaching to Maitreya: creation, the ages, Dhruva and Prahlāda, and Kṛṣṇa's life, all as Viṣṇu's work.|
-Viṣṇu Purāṇa|Line|All is Viṣṇu's|विष्णोः सकाशादुद्भूतं जगत्तत्रैव च स्थितम्\nWhat does it say?|Yeh sansaar Vishnu se paida hua aur unhi mein tika hai.|Viṣṇu Purāṇa 1.1.31
+Viṣṇu Purāṇa|Line|All is Viṣṇu's|विष्णोः सकाशादुद्भूतं जगत्तत्रैव च स्थितम्\nWhat does it say?|यह संसार विष्णु से पैदा हुआ और उन्हीं में टिका है।|Viṣṇu Purāṇa 1.1.31
 Other sāttvika|Idea|Garuḍa Purāṇa|What is the Garuḍa Purāṇa known for?|Viṣṇu's teaching to Garuḍa; its later part, the Preta kalpa, on death and the rites for the dead, read in the days after a death.|
 Other sāttvika|Idea|Nārada and Padma|What do the Nārada and Padma Purāṇas hold?|Devotion and vows, Ekādaśī's glory, holy places, and the Padma's sorting of Purāṇas by guṇa.|
 Other sāttvika|Idea|Varāha Purāṇa|What is the Varāha Purāṇa?|The Boar avatāra's teaching to Bhū Devī, on worship, vows and holy places.|
@@ -101,7 +101,7 @@ Sundara|Idea|Sītā in the grove|Where does he find Sītā?|In the Aśoka grove,
 Sundara|Idea|Laṅkā burns|How does Hanumān leave Laṅkā?|Captured and brought before Rāvaṇa, his tail is set on fire. He burns Laṅkā with it and leaps back.|
 Sundara|Dvaita|Hanumān's power|How does Madhva see these deeds?|As Vāyu's strength and devotion, never troubled by fear or doubt; his capture was allowed by him to see Rāvaṇa.|
 Yuddha|Idea|Vibhīṣaṇa comes|Who leaves Rāvaṇa for Rāma?|His brother Vibhīṣaṇa (विभीषण), after begging Rāvaṇa to return Sītā.|
-Yuddha|Line|Refuge for all|सकृदेव प्रपन्नाय तवास्मीति च याचते अभयं सर्वभूतेभ्यो ददाम्येतद्व्रतं मम\nWhat does it say?|Jo ek baar bhi meri sharan mein aakar kahe "main tumhaara hoon", use main sab se abhay deta hoon. Yeh mera vrat hai.|Rāmāyaṇa 6.18.33
+Yuddha|Line|Refuge for all|सकृदेव प्रपन्नाय तवास्मीति च याचते अभयं सर्वभूतेभ्यो ददाम्येतद्व्रतं मम\nWhat does it say?|जो एक बार भी मेरी शरण में आकर कहे "मैं तुम्हारा हूँ", उसे मैं सब से अभय देता हूँ। यह मेरा व्रत है।|Rāmāyaṇa 6.18.33
 Yuddha|Idea|The bridge|How does the army cross?|Nala builds a setu (सेतु), bridge, of stones and trees across the sea to Laṅkā.|
 Yuddha|Idea|Kumbhakarṇa and Indrajit|Who are Rāvaṇa's great fighters?|His giant brother Kumbhakarṇa, killed by Rāma, and his son Indrajit, killed by Lakṣmaṇa.|
 Yuddha|Idea|The healing mountain|What does Hanumān bring?|When Lakṣmaṇa falls, Hanumān carries the whole mountain of healing herbs from the Himālaya.|
@@ -128,7 +128,7 @@ Sabhā|Idea|Draupadī's cry|What happened when Duḥśāsana pulled her sari?|Sh
 Vana|Idea|Twelve years in the forest|What was the exile?|Twelve years in the forest and a thirteenth in hiding.|
 Vana|Idea|Arjuna's weapons|How did Arjuna win the Pāśupata?|By tapas, fighting Śiva disguised as a hunter, Kirāta (किरात); then he learned weapons in Indra's heaven.|
 Vana|Dvaita|Bhīma meets Hanumān|Whom did Bhīma meet seeking the saugandhika flower?|Hanumān, his elder form as Vāyu. For Madhva this is Vāyu meeting himself, a play to teach.|
-Vana|Line|The greatest wonder|अहन्यहनि भूतानि गच्छन्तीह यमालयम् शेषाः स्थावरमिच्छन्ति किमाश्चर्यमतः परम्\nWhat does it say?|Roz log Yam ke ghar jaa rahe hain, phir bhi baaki log hamesha rehna chaahte hain. Isse badi hairaani ki baat kya hai?|Mahābhārata 3.313.116
+Vana|Line|The greatest wonder|अहन्यहनि भूतानि गच्छन्तीह यमालयम् शेषाः स्थावरमिच्छन्ति किमाश्चर्यमतः परम्\nWhat does it say?|रोज़ लोग यम के घर जा रहे हैं, फिर भी बाकी लोग हमेशा रहना चाहते हैं। इससे बड़ी हैरानी की बात क्या है?|Mahābhārata 3.313.116
 Vana|Idea|The yakṣa's questions|What is the yakṣa praśna?|At a lake a yakṣa (यक्ष), Dharma in disguise, killed four brothers who drank without answering. Yudhiṣṭhira answered his questions and won them back.|
 Virāṭa|Idea|A year in hiding|Where did the Pāṇḍavas hide?|At King Virāṭa's court: Yudhiṣṭhira as a dice partner, Bhīma as a cook, Arjuna as the dance teacher Bṛhannalā, the twins in the stables.|
 Virāṭa|Idea|Kīcaka killed|Whom did Bhīma kill there?|Kīcaka (कीचक), the queen's brother, who harassed Draupadī.|
@@ -164,7 +164,7 @@ Canto 1|Idea|At Naimiṣa|Where is the Bhāgavata told?|In the Naimiṣa forest,
 Canto 1|Idea|Vyāsa's unease|Why did Vyāsa write the Bhāgavata?|After the Vedas and the Mahābhārata he still felt empty. Nārada told him to sing the Lord's glories plainly.|
 Canto 1|Idea|Parīkṣit's curse|How does Parīkṣit come to hear it?|He insulted a meditating sage and was cursed by the sage's son to die by the snake Takṣaka in seven days. He sat by the Gaṅgā, and Śuka came.|
 Canto 2|Idea|Śuka begins|What does Śuka teach first?|To fix the mind on the Lord at the hour of death, and to see the world as his cosmic body.|
-Canto 2|Line|The four verses|अहमेवासमेवाग्रे नान्यद्यत्सदसत्परम्\nWhat does it say?|Shuruaat mein sirf main hi tha. Mere siva aur kuch nahin tha.|Bhāgavata 2.9.32
+Canto 2|Line|The four verses|अहमेवासमेवाग्रे नान्यद्यत्सदसत्परम्\nWhat does it say?|शुरुआत में सिर्फ़ मैं ही था। मेरे सिवा और कुछ नहीं था।|Bhāgavata 2.9.32
 Canto 2|Idea|Catuḥślokī|What is the catuḥślokī?|Four verses the Lord taught Brahmā, said to hold the whole Bhāgavata in seed.|Bhāgavata 2.9.32 to 35
 Canto 3|Idea|Vidura and Maitreya|Who teaches creation in canto 3?|The sage Maitreya, to Vidura, who left Hastināpura before the war.|
 Canto 3|Idea|Varāha|What does Varāha do?|The Lord as a boar lifts the Earth from the ocean and kills Hiraṇyākṣa.|
@@ -217,8 +217,8 @@ Upapurāṇas|Idea|Upapurāṇas|What are the upapurāṇas?|Eighteen lesser Pur
 Texts|Idea|108 Saṃhitās|How many Pañcarātra texts are there?|By tradition 108 Saṃhitās; far fewer survive. Lists differ.|
 Texts|Idea|Temple Saṃhitās|Which Saṃhitās guide great temples?|The Īśvara Saṃhitā at Melkoṭe, the Pārameśvara at Śrīraṅgam, and the Pādma for many South Indian temples.|
 Texts|Idea|Ahirbudhnya Saṃhitā|What is the Ahirbudhnya Saṃhitā known for?|Its teaching on Sudarśana, the discus, and on creation through the Lord's powers.|
-Mantras|Line|The eight syllables|ओं नमो नारायणाय\nWhat does it say?|Om, Naaraayan ko pranaam.|Aṣṭākṣara
-Mantras|Line|The twelve syllables|ओं नमो भगवते वासुदेवाय\nWhat does it say?|Om, Bhagwaan Vaasudev ko pranaam.|Dvādaśākṣara
+Mantras|Line|The eight syllables|ओं नमो नारायणाय\nWhat does it say?|ॐ, नारायण को प्रणाम।|Aṣṭākṣara
+Mantras|Line|The twelve syllables|ओं नमो भगवते वासुदेवाय\nWhat does it say?|ॐ, भगवान वासुदेव को प्रणाम।|Dvādaśākṣara
 Mantras|Idea|Dīkṣā|What is dīkṣā in the Āgama?|Initiation by a guru into a mantra and its worship, after which one may worship the Lord in the Āgama way.|
 Theology|Map|Six qualities|What six qualities define Bhagavān here?|Jñāna, knowledge; aiśvarya, lordship; śakti, power; bala, strength; vīrya, unchanging vigour; and tejas, splendour.|
 Theology|Idea|Vyūhas and their tasks|What does each vyūha do?|Saṅkarṣaṇa, Pradyumna and Aniruddha govern the dissolution, creation and keeping of the world, each showing two of the six qualities.|

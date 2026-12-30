@@ -4,7 +4,7 @@
 @Foundations
 What it is|Term|Jyotiṣa (ज्योतिष)|What is jyotiṣa?|"Science of light": reading time through the sun, moon and planets. Its three parts are gaṇita (गणित), calculation, saṃhitā (संहिता), omens and the world, and horā (होरा), the birth chart.|
 What it is|Idea|Parāśara and Jaimini|Which sages founded chart reading?|Parāśara (पराशर), whose Bṛhat Parāśara Horā Śāstra is the main text, and Jaimini (जैमिनि), whose Upadeśa Sūtras give a second system.|
-What it is|Line|Grahas as avatāras|रामोऽवतारः सूर्यस्य चन्द्रस्य यदुनायकः\nWhat does it say?|Raam Surya ke avtaar hain, aur Yaduon ke naayak Krishna Chandrama ke.|Bṛhat Parāśara Horā Śāstra 2
+What it is|Line|Grahas as avatāras|रामोऽवतारः सूर्यस्य चन्द्रस्य यदुनायकः\nWhat does it say?|राम सूर्य के अवतार हैं, और यदुओं के नायक कृष्ण चंद्रमा के।|Bṛhat Parāśara Horā Śāstra 2
 What it is|Dvaita|The grahas serve the Lord|How does a Mādhva see the grahas?|As devatās who give each soul the fruit of its own karma, by Viṣṇu's will. They show karma; they do not make it.|
 Sidereal zodiac|Term|Ayanāṃśa (अयनांश)|What is the ayanāṃśa?|The gap, about 24° today, between the moving equinox and the fixed stars. Jyotiṣa counts from the stars, so it subtracts it.|
 Sidereal zodiac|Idea|Lahiri ayanāṃśa|Which ayanāṃśa is standard in India?|Lahiri's, also called Citrapakṣa, set so the star Citrā sits at 0° Libra. The Indian government calendar uses it.|

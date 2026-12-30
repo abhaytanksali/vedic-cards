@@ -21,7 +21,7 @@ His last days|Term|Sumadhva Vijaya (सुमध्वविजय)|What is the 
 %Tattvavāda
 @Nine truths
 The verse|Map|The nine truths|What are the nine truths of Madhva's teaching?|Nine prameya (प्रमेय), things to be known, set in one famous verse by Vyāsatīrtha (व्यासतीर्थ). The next cards take them one by one.|
-The verse|Line|The verse of nine truths|श्रीमन्मध्वमते हरिः परतमः सत्यं जगत्तत्त्वतो भेदः\nWhat does it say?|Shri Madhva ke mat mein Hari sabse oonche hain, sansaar sach mein sach hai, aur bhed bhi sach hai.|Vyāsatīrtha
+The verse|Line|The verse of nine truths|श्रीमन्मध्वमते हरिः परतमः सत्यं जगत्तत्त्वतो भेदः\nWhat does it say?|श्री मध्व के मत में हरि सबसे ऊँचे हैं, संसार सच में सच है, और भेद भी सच है।|Vyāsatīrtha
 God and the world|Idea|Hari sarvottama (हरिः सर्वोत्तमः)|What is the first truth?|Hari, Viṣṇu (विष्णु), is the highest of all, full of every good quality and free of every flaw.|
 God and the world|Idea|Jagat satya (जगत् सत्य)|What is the second truth?|The world is real, not an illusion. The Lord made it, and what he makes is true.|
 God and the world|Idea|Bheda satya (भेद सत्य)|What is the third truth?|Difference is real and eternal. It is the very nature of each thing, not something added later.|
@@ -56,12 +56,12 @@ The Bhāṣya|Idea|The first sūtra, read his way|How does Madhva read the first
 The Bhāṣya|Idea|Brahman is full of qualities|What does "brahman" mean for Madhva?|"Bṛhat" (बृहत्), great: the one full of infinite good qualities. So Brahman is never without qualities.|
 The Anuvyākhyāna|Idea|The Anuvyākhyāna|What is the Anuvyākhyāna?|A long verse commentary on the Brahma Sūtra, Madhva's great work of argument, answering the other schools point by point.|
 The Anuvyākhyāna|Idea|Jayatīrtha's Nyāya Sudhā|What is the Nyāya Sudhā (न्यायसुधा)?|Jayatīrtha's (जयतीर्थ) vast commentary on the Anuvyākhyāna, the crown of Dvaita learning.|
-The Anuvyākhyāna|Line|Study the Sudhā|सुधा वा पठनीया वसुधा वा पालनीया\nWhat does it say?|Ya toh Sudha padho, ya dharti par raaj karo. Nyaaya Sudha ki keemat bataane waali kahaavat.|
+The Anuvyākhyāna|Line|Study the Sudhā|सुधा वा पठनीया वसुधा वा पालनीया\nWhat does it say?|या तो सुधा पढ़ो, या धरती पर राज करो। न्याय सुधा की कीमत बताने वाली कहावत।|
 Two short works|Idea|Nyāya Vivaraṇa (न्यायविवरण)|What is the Nyāya Vivaraṇa?|A short work that sets out the reasoning of each adhikaraṇa (अधिकरण), topic, of the Brahma Sūtra.|
 Two short works|Idea|Aṇubhāṣya (अणुभाष्य)|What is the Aṇubhāṣya?|"The atomic commentary": the whole Brahma Sūtra in 32 verses, recited daily by many Mādhvas.|
 @Gītā
 Two works|Map|Two works on the Gītā|What did Madhva write on the Gītā (गीता)?|The Gītā Bhāṣya (गीताभाष्य), a short early commentary, and the Gītā Tātparya Nirṇaya (गीतातात्पर्यनिर्णय), on its intended meaning.|
-Two works|Line|The opening verse|समस्तगुणसम्पूर्णं सर्वदोषविवर्जितम्\nWhat does it say?|Har achhe gun se poore, har dosh se door Naaraayan ko pranaam karke, main Gita ka arth bataata hoon.|Gītā Bhāṣya, opening
+Two works|Line|The opening verse|समस्तगुणसम्पूर्णं सर्वदोषविवर्जितम्\nWhat does it say?|हर अच्छे गुण से पूरे, हर दोष से दूर नारायण को प्रणाम करके, मैं गीता का अर्थ बताता हूँ।|Gītā Bhāṣya, opening
 Two works|Idea|Offered to Vyāsa|What does the tradition say of the Gītā Bhāṣya?|That Madhva wrote it young and offered it to Vyāsa (व्यास) at Badarī, who approved it.|Sumadhva Vijaya
 His reading|Dvaita|The Gītā's teaching|What does the Gītā teach, for Madhva?|That Viṣṇu (विष्णु) is supreme and that souls are his eternal, dependent servants.|
 His reading|Dvaita|Madhva on 2.12|How does Madhva read Gītā 2.12?|"Never was I not, nor you, nor these kings": proof that the Lord and the many souls are all eternal and stay distinct.|Gītā 2.12
@@ -92,7 +92,7 @@ Bhāgavata|Idea|The Bhāgavata Tātparya Nirṇaya|What is the Bhāgavata Tātpa
 Bhāgavata|Idea|The Yamaka Bhārata|What is the Yamaka Bhārata?|A short poem on Kṛṣṇa (कृष्ण) and the Pāṇḍava (पाण्डव), written in yamaka, verses that echo sounds.|
 @Hymns and rites
 Hymns|Map|Dvādaśa Stotra (द्वादशस्तोत्र)|What is the Dvādaśa Stotra?|Twelve hymns by Madhva in praise of Viṣṇu (विष्णु), sung daily in Mādhva homes, maṭhas and the Udupi temple.|
-Hymns|Line|The first hymn begins|वन्दे वन्द्यं सदानन्दं वासुदेवं निरञ्जनम्\nWhat does it say?|Main Vaasudev ko pranaam karta hoon, jo poojne layak hain, sada aanand mein hain, har mail se door hain.|Dvādaśa Stotra 1.1
+Hymns|Line|The first hymn begins|वन्दे वन्द्यं सदानन्दं वासुदेवं निरञ्जनम्\nWhat does it say?|मैं वासुदेव को प्रणाम करता हूँ, जो पूजने लायक हैं, सदा आनंद में हैं, हर मैल से दूर हैं।|Dvādaśa Stotra 1.1
 Hymns|Idea|Narasiṃha Nakha Stuti (नरसिंहनखस्तुति)|What is the Narasiṃha Nakha Stuti?|Two verses by Madhva on the claws of Narasiṃha (नरसिंह). They open and close the Vāyu Stuti (वायुस्तुति) of Trivikrama Paṇḍitācārya.|
 Hymns|Idea|Kṛṣṇāmṛta Mahārṇava (कृष्णामृतमहार्णव)|What is the Kṛṣṇāmṛta Mahārṇava?|Verses gathered from scripture on the glory of Viṣṇu's names and the keeping of Ekādaśī (एकादशी).|
 Worship and conduct|Idea|Tantrasāra Saṅgraha (तन्त्रसारसङ्ग्रह)|What is the Tantrasāra Saṅgraha?|Madhva's manual of worship: mantras, the making and installing of images, and temple rites.|
