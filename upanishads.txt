@@ -3,221 +3,314 @@
 %Madhva's ten
 @Overview
 What they are|Term|Upaniṣad (उपनिषद्)|What does the word Upaniṣad mean?|Upa (उप), near; ni (नि), down; ṣad (सद्), to sit. Sitting down near the teacher, to receive the secret teaching about Brahman (ब्रह्मन्).|
+?What does the word Upaniṣad (उपनिषद्) picture?|Sitting down near the teacher|Words spoken by the gods|The forest where sages lived|Upa, near; ni, down; ṣad, to sit.
 What they are|Term|Vedānta (वेदान्त)|Why are the Upaniṣads called Vedānta?|Vedānta, "the end of the Veda (वेद)": they come at the close of each Vedic branch, and they are its highest aim, knowing the Lord.|
+?Why are the Upaniṣads called Vedānta?|They close each Veda and are its highest aim|They were written after the Veda ended|They argue against the Vedic rites|"The end of the Veda", in place and in purpose.
 What they are|Map|Where they sit in the Veda|Which part of the Veda holds the Upaniṣads?|Each Veda has Saṃhitā (संहिता, hymns), Brāhmaṇa (ब्राह्मण, rites), Āraṇyaka (आरण्यक, forest texts) and Upaniṣad. The Upaniṣads are the last layer, the jñāna kāṇḍa (ज्ञानकाण्ड), the part on knowledge.|
 What they are|Idea|Many Upaniṣads, ten principal|How many Upaniṣads are there?|The Muktikā (मुक्तिका) list names 108. Ten are counted as principal, and every school of Vedānta comments on them.|
 What they are|Idea|Śānti mantra (शान्तिमन्त्र)|What is a śānti mantra?|A peace chant said before and after study, praying that teacher and student be protected and the learning bear fruit. Each Veda's Upaniṣads share one.|
+?What is a śānti mantra (शान्तिमन्त्र)?|A peace chant before and after study|The closing verse of every Upaniṣad|A mantra said only by monks|It prays that teacher and student be protected.
 Madhva's ten|Dvaita|Madhva's ten|Which ten Upaniṣads did Madhva explain?|Īśa, Kena, Kaṭha, Praśna, Muṇḍaka, Māṇḍūkya, Taittirīya, Aitareya, Chāndogya and Bṛhadāraṇyaka (बृहदारण्यक). His commentaries are called the Daśopaniṣad Bhāṣya (दशोपनिषद्भाष्य).|
 Madhva's ten|Map|Each to its Veda|Which Veda does each of the ten belong to?|Ṛgveda (ऋग्वेद): Aitareya. Yajurveda: Īśa, Kaṭha, Taittirīya, Bṛhadāraṇyaka. Sāmaveda: Kena, Chāndogya. Atharvaveda: Praśna, Muṇḍaka, Māṇḍūkya.|
+?Which Veda does the Aitareya belong to?|The Ṛgveda|The Sāmaveda|The Atharvaveda|It is the one Ṛgveda Upaniṣad among Madhva's ten.
 One subject|Idea|The one subject|What is the one subject of every Upaniṣad?|Brahman (ब्रह्मन्), the Lord: who he is, how the soul stands to him, and how the soul reaches him.|
 One subject|Dvaita|One voice|How does Madhva read the Upaniṣads as a whole?|In one voice they teach Viṣṇu (विष्णु) as supreme, full of every good quality, and the soul as distinct from him and wholly dependent on him.|
+?For Madhva, what do the Upaniṣads teach in one voice?|Viṣṇu supreme, the soul distinct and dependent|The soul and Brahman are one|The rites are the highest path|One voice: the Lord supreme, the soul his dependent.
 One subject|Line|Fullness|पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते\nWhat does it say?|वह पूर्ण है, यह पूर्ण है। पूर्ण से पूर्ण निकलता है। पूर्ण में से पूर्ण निकाल लो, तो भी पूर्ण ही बचता है।|Bṛhadāraṇyaka 5.1.1
 One subject|Dvaita|Reading the fullness verse|How does the tradition read "the full from the full"?|Every form of the Lord is complete in itself. His avatāra (अवतार) is as full as he is; nothing is lost when he appears.|
+?How does Madhva read the fullness verse?|Every form of the Lord, his avatāra too, is complete|The world is full because it is Brahman|Fullness remains only after the world ends|Nothing is lost when he appears.
 @Īśa
 Introduction|Map|The shortest of the ten|What is the Īśa Upaniṣad?|Eighteen verses, the last chapter of the Śukla Yajurveda (शुक्लयजुर्वेद) Saṃhitā. It is named from its first word, Īśā (ईशा), "by the Lord".|
+?How is the Īśa Upaniṣad named?|From its first word, Īśā, "by the Lord"|From the sage who taught it|From the Veda it belongs to|Eighteen verses, the last chapter of the Śukla Yajurveda Saṃhitā.
 Introduction|Idea|Spoken by Manu|Who speaks these verses, by the tradition?|The Bhāgavata (भागवत) puts nearly the same words in the mouth of Svāyambhuva Manu (स्वायम्भुव मनु), praying to the Lord.|Bhāgavata 8.1.10
 All is the Lord's|Line|All is his|ईशावास्यमिदं सर्वं यत्किञ्च जगत्यां जगत्\nWhat does it say?|इस संसार में जो कुछ भी चलता है, उस सब में भगवान रहते हैं।|Īśa 1
 All is the Lord's|Idea|Enjoy what he gives|What does the first verse ask of us?|Tena tyaktena bhuñjīthāḥ (तेन त्यक्तेन भुञ्जीथाः): enjoy what he has given you. Mā gṛdhaḥ (मा गृधः): do not covet anyone's wealth.|Īśa 1|तेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम्|उसने जो दिया है, उसी का भोग करो। किसी के धन का लालच मत करो।
+?What does "mā gṛdhaḥ" ask of us?|Do not covet anyone's wealth|Do not leave your work undone|Do not speak against the Veda|"Tena tyaktena bhuñjīthāḥ, mā gṛdhaḥ."
 All is the Lord's|Dvaita|The Lord inside all|How does Madhva read "īśāvāsyam"?|The Lord lives in every thing and rules it from within. All belongs to him, so we use what he allows, as his servants.|
+?Why do we use things only as he allows?|All belongs to the Lord who rules within|Things are unreal, so they do not matter|Using things always brings sin|We are his servants, using what is his.
 How to live|Idea|Work all your life|How should one live, says verse 2?|Doing one's work, one may wish to live a hundred years. Work done this way does not bind.|Īśa 2|कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः|यहाँ अपने कर्म करते हुए ही सौ साल जीने की इच्छा करो।
+?How does the Īśa say work need not bind?|Done as the Īśa teaches, it does not bind|By stopping work before old age|By leaving all work to the priests|One may wish to live a hundred years doing one's work.
 How to live|Idea|The dark worlds|Who goes to the sunless worlds?|Those who kill the self, who live blind to the Lord within, go after death to worlds covered in deep darkness.|Īśa 3|असुर्या नाम ते लोका अन्धेन तमसावृताः|असुरों के वे लोक गहरे अँधेरे से ढके हैं।
 How to live|Idea|Seeing all in him|What does the one who sees rightly see?|He sees all beings in the Lord and the Lord in all beings, and so hates no one.|Īśa 6|यस्तु सर्वाणि भूतान्यात्मन्येवानुपश्यति|जो सब जीवों को भगवान में देखता है, और भगवान को सब में, वह किसी से नफ़रत नहीं करता।
+?Why does one who sees all in the Lord hate no one?|He sees the Lord in every being|He thinks every being is himself|He has no feelings left at all|All beings in the Lord, the Lord in all beings.
 The Lord's form|Dvaita|Bodiless, yet with form|How can the Lord be akāya (अकाय), bodiless?|He has no body of matter. His form is made of knowledge and bliss, pure and untouched by sin.|Īśa 8|स पर्यगाच्छुक्रमकायमव्रणमस्नाविरं शुद्धमपापविद्धम्|वह सब जगह है, चमकदार है, बिना भौतिक शरीर के, बिना घाव के, शुद्ध है, पाप उसे छूता नहीं।
+?What is the Lord's form, for Madhva?|Made of knowledge and bliss, not matter|He has no form at all|A body of the finest matter|"Bodiless" means no body of matter.
 Prayers at the end|Idea|The golden lid|What is the golden lid of verse 15?|The face of truth is covered by a golden vessel. The seeker prays to Pūṣan (पूषन्) to open it so he may see.|Īśa 15|हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखम्|सच का मुख सोने के ढक्कन से ढका है।
+?What covers the face of truth in the Īśa?|A golden vessel|A dark cloud|A veil of smoke|The seeker prays to Pūṣan to open it.
 Prayers at the end|Line|Lead us on the good path|अग्ने नय सुपथा राये अस्मान्\nWhat does it say?|हे अग्नि, हमें अच्छे रास्ते से सच्चे धन की ओर ले चलो। तुम हमारे सब काम जानते हो, हमें भटकाने वाले पाप से दूर रखो।|Īśa 18
 In one line|Essence|The Īśa in one line|The Īśa in one line?|All is the Lord's; enjoy what he gives, covet nothing, and do your work seeing him everywhere.|
 In one line|Deeper|Go deeper|Go deeper|Eknath Easwaran's The Upanishads on Kindle has the whole Īśa.|
 @Kena
 Introduction|Map|The Kena Upaniṣad|What is the Kena Upaniṣad?|A short Upaniṣad of the Sāmaveda (सामवेद), also called Talavakāra (तलवकार). It opens with the word kena (केन), "by whom?".|
+?What does "kena" mean?|"By whom?"|"Who are you?"|"Where from?"|The Kena opens asking by whom the mind is sent.
 By whom?|Line|By whom?|केनेषितं पतति प्रेषितं मनः\nWhat does it ask?|किसकी इच्छा से मन अपने विषय की ओर जाता है? कौन प्राण, वाणी, आँख और कान को काम पर लगाता है?|Kena 1.1
 By whom?|Idea|The one behind the senses|What is the answer to "by whom?"|The ear of the ear, the mind of the mind, the speech of speech: the Lord, who makes every sense work.|Kena 1.2|श्रोत्रस्य श्रोत्रं मनसो मनो यद्वाचो ह वाचम्|वह कान का कान है, मन का मन है, वाणी की वाणी है।
 By whom?|Idea|Not what speech can grasp|Can speech fully express Brahman?|Not what speech expresses, but that by which speech speaks: know that as Brahman (ब्रह्मन्).|Kena 1.5|यद्वाचानभ्युदितं येन वागभ्युद्यते|जिसे वाणी बता नहीं सकती, पर जिससे वाणी बोलती है, उसे ही ब्रह्मन जानो।
+?What is Brahman, in the Kena?|That by which speech speaks|What speech expresses best|The sound of the sacred word|Not what speech expresses, but what makes it speak.
 By whom?|Idea|Who thinks he knows|Who knows Brahman, says Kena 2.3?|The one who thinks "I know it fully" does not know. The one who knows he cannot know it fully, knows.|Kena 2.3|अविज्ञातं विजानतां विज्ञातमविजानताम्|जो समझते हैं कि जान गए, उनके लिए वह अनजाना है। जो जानते हैं कि पूरा नहीं जान सकते, उनके लिए जाना हुआ।
 By whom?|Dvaita|Known, never fully|How can Brahman be known if it is beyond speech?|Śruti (श्रुति) truly makes him known, but no one knows him completely. His qualities have no end.|
+?How does Madhva read "who thinks he knows, does not know"?|Śruti makes him known, but never completely|He cannot be known at all|Only silence can know him|His qualities have no end.
 The Yakṣa story|Walkthrough|The devas' victory|How does the story of the Yakṣa begin?|The deva (देव) won a war and thought the victory was theirs. Brahman appeared to them as a Yakṣa (यक्ष), a strange being.|Kena 3.1
 The Yakṣa story|Walkthrough|Agni and Vāyu fail|What happened when Agni and Vāyu met the Yakṣa?|Agni (अग्नि) could not burn a blade of grass, and Vāyu (वायु) could not blow it away. Their power was not their own.|Kena 3.3 to 10
+?What does the Yakṣa story show with Agni and Vāyu?|Their power was not their own|They were the strongest of the devas|The Yakṣa was afraid of them|Agni could not burn the grass, nor Vāyu blow it.
 The Yakṣa story|Walkthrough|Umā shows the truth|Who told Indra what the Yakṣa was?|When Indra (इन्द्र) came, the Yakṣa vanished, and Umā Haimavatī (उमा हैमवती) appeared and told him: it was Brahman.|Kena 3.11 to 4.1
+?Who told Indra that the Yakṣa was Brahman?|Umā Haimavatī|Agni|Bṛhaspati|When Indra came, the Yakṣa vanished and Umā appeared.
 The Yakṣa story|Dvaita|Every power is lent|What does the Yakṣa story teach in Dvaita?|Even the greatest deva acts only by the Lord's power. Pride in our own strength is the first error.|
+?What error does the Yakṣa story warn against?|Pride in our own strength|Doubt about the Veda|Fear of death|Every power is lent by the Lord.
 In one line|Essence|The Kena in one line|The Kena in one line?|Every sense, mind and power works by the Lord; know him as the doer behind all doers.|
 In one line|Deeper|Go deeper|Go deeper|Eknath Easwaran's The Upanishads on Kindle has the whole Kena.|
 @Kaṭha
 Introduction|Map|A dialogue with Death|What is the Kaṭha Upaniṣad?|A dialogue between the boy Naciketas (नचिकेतस्) and Yama (यम), the lord of death, from the Kṛṣṇa Yajurveda (कृष्णयजुर्वेद).|
+?Who are the two speakers in the Kaṭha?|Naciketas and Yama|Śvetaketu and his father|Maitreyī and Yājñavalkya|A dialogue with Death, from the Kṛṣṇa Yajurveda.
 Introduction|Map|Its shape|How is the Kaṭha arranged?|Two chapters (adhyāya, अध्याय), each of three sections called vallī (वल्ली), "creepers".|
 Naciketas and Yama|Walkthrough|Why he goes to Yama|Why does Naciketas go to Yama?|His father gave away old, barren cows as a gift. The boy kept asking "to whom will you give me?" and in anger his father said: "to Death".|Kaṭha 1.1.1 to 4
+?Why does Naciketas go to Yama?|In anger his father said "to Death"|He wished to learn about the fire rite|Yama called him for his good deeds|He kept asking "to whom will you give me?".
 Naciketas and Yama|Walkthrough|Three nights, three boons|Why does Yama give three boons?|Naciketas waited three nights at Yama's door without food. To make amends to a guest, Yama offered him three boons.|Kaṭha 1.1.9
 Naciketas and Yama|Walkthrough|The first two boons|What were the first two boons?|First, that his father be calm and welcome him back. Second, the fire rite that leads to heaven, which Yama names the Nāciketa (नाचिकेत) fire.|Kaṭha 1.1.10 to 19
 Naciketas and Yama|Walkthrough|The third boon|What was the third boon?|What happens to a man after death: some say he is, some say he is not. Naciketas asks to know.|Kaṭha 1.1.20|येयं प्रेते विचिकित्सा मनुष्येऽस्तीत्येके नायमस्तीति चैके|इंसान के मरने के बाद यह शक रहता है: कुछ कहते हैं वह रहता है, कुछ कहते हैं नहीं रहता।
+?What is Naciketas's third boon?|To know what happens after death|To return home to his father|To learn the fire rite to heaven|Some say he is, some say he is not.
 Naciketas and Yama|Walkthrough|The test|How did Yama test Naciketas?|He offered sons, wealth, long life and pleasures instead. Naciketas refused all: they wear out the senses, keep them.|Kaṭha 1.1.23 to 29
+?Why did Naciketas refuse Yama's offer of wealth and long life?|They wear out the senses|He wanted only his father's blessing|Yama's gifts were not real|He held to his question.
 Two paths|Idea|The good and the pleasant|What are śreyas and preyas?|Śreyas (श्रेयस्), the good, and preyas (प्रेयस्), the pleasant, both come to a person. The wise choose the good; the foolish, the pleasant.|Kaṭha 1.2.1 to 2|श्रेयश्च प्रेयश्च मनुष्यमेतः|भला और मन को अच्छा लगने वाला, दोनों इंसान के पास आते हैं।
+?Whom does the Kaṭha call wise?|One who chooses śreyas, the good|One who chooses preyas, the pleasant|One who refuses both|The foolish choose the pleasant.
 Two paths|Line|Won by his choice|नायमात्मा प्रवचनेन लभ्यः\nWhat does it say?|यह आत्मा प्रवचन से, बुद्धि से या बहुत पढ़ने से नहीं मिलता। जिसे वह चुनता है, उसी को मिलता है, और उसी को वह अपना रूप दिखाता है।|Kaṭha 1.2.23
 Two paths|Dvaita|Who the ātmā in 1.2.23 is|Who is "this ātmā" who is won by his choice?|The Paramātmā (परमात्मा), the Lord. He is reached by his grace, earned by devotion, not by learning alone.|
+?How is the ātmā in Kaṭha 1.2.23 reached, for Madhva?|By the Lord's grace, earned by devotion|By learning and long study alone|By rites done exactly|"Not by teaching, nor intellect": the one he chooses.
 Two in the cave|Idea|Two in the cave|Who are the two in the cave of the heart?|Two dwell in the heart, like shade and light (chāyā-ātapa, छायातप). Both enjoy the fruit of right action.|Kaṭha 1.3.1|ऋतं पिबन्तौ सुकृतस्य लोके गुहां प्रविष्टौ|दिल की गुफ़ा में दो बैठे हैं, जो अच्छे कर्म का फल पीते हैं।
 Two in the cave|Dvaita|Shade and light|What do shade and light in the cave show?|Two distinct beings: the soul, dim and dependent like shade, and the Lord, bright and independent like light.|
+?What are the shade and light in the heart?|The soul, dim and dependent, and the Lord, bright|Ignorance and knowledge in one self|The body and the soul|Two distinct beings dwell in the heart.
 The chariot|Idea|Rider and chariot|In the chariot image, who rides?|The self is the rider and the body is the chariot.|Kaṭha 1.3.3|आत्मानं रथिनं विद्धि शरीरं रथमेव तु|आत्मा को रथ का सवार जानो, और शरीर को रथ।
 The chariot|Idea|Driver, reins, horses|What are the driver, reins and horses?|The intellect (buddhi, बुद्धि) is the driver, the mind the reins, the senses the horses, and their objects the roads.|Kaṭha 1.3.3 to 4|बुद्धिं तु सारथिं विद्धि मनः प्रग्रहमेव च|बुद्धि को सारथी जानो, और मन को लगाम।
+?In the chariot image, what are the horses?|The senses|The mind|The intellect|Intellect is the driver, mind the reins, senses the horses.
 The chariot|Idea|The ladder up|What lies beyond the senses, step by step?|Beyond the senses are their objects, then mind, intellect, the great self, the unmanifest, and beyond all, the Puruṣa (पुरुष). Beyond him there is nothing.|Kaṭha 1.3.10 to 11|पुरुषान्न परं किञ्चित्सा काष्ठा सा परा गतिः|पुरुष से आगे कुछ नहीं। वही आख़िरी सीमा है, वही सबसे ऊँची मंज़िल।
+?What is beyond all in the Kaṭha's ladder?|The Puruṣa|The unmanifest|The great self|Beyond him there is nothing.
 The chariot|Line|Arise, awake|उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत\nWhat does it say?|उठो, जागो, अच्छे गुरुओं के पास जाकर सीखो। यह रास्ता छुरे की धार जैसा तेज़ है, इसे पार करना कठिन है।|Kaṭha 1.3.14
 The Lord within|Idea|The thumb-sized person|Who is the person the size of a thumb?|The Puruṣa (पुरुष) the size of a thumb dwells in the heart, lord of past and future. Knowing him, one fears nothing.|Kaṭha 2.1.12|अङ्गुष्ठमात्रः पुरुषो मध्य आत्मनि तिष्ठति|अंगूठे जितना पुरुष शरीर के बीच में रहता है।
+?What does knowing the thumb-sized person bring?|Freedom from fear|A long life on earth|Power over the senses|Lord of past and future, dwelling in the heart.
 The Lord within|Line|Eternal among the eternal|नित्यो नित्यानां चेतनश्चेतनानाम्\nWhat does it say?|वह नित्यों में नित्य है, चेतनों में चेतन है। वह अकेला बहुत सारे जीवों की इच्छाएँ पूरी करता है।|Kaṭha 2.2.13
 The Lord within|Dvaita|Many eternal souls|What does "eternal among the eternal" prove?|Souls are many and eternal, and the Lord is one, supreme among them and the giver of all they have.|
+?How does Madhva read "eternal among the eternal"?|Many eternal souls, one Lord supreme|One eternal self in all beings|Only the Lord is eternal|He gives all they have.
 The Lord within|Idea|The tree with roots above|What is the tree of Kaṭha 2.3.1?|An aśvattha (अश्वत्थ) tree, roots above and branches below: the world, rooted in Brahman.|Kaṭha 2.3.1|ऊर्ध्वमूलोऽवाक्शाख एषोऽश्वत्थः सनातनः|यह एक सनातन पीपल का पेड़ है, जिसकी जड़ ऊपर है और डालियाँ नीचे।
 In one line|Essence|The Kaṭha in one line|The Kaṭha in one line?|Choose the good over the pleasant; rein in the senses; the Lord in the heart is won by his grace.|
 In one line|Deeper|Go deeper|Go deeper|Eknath Easwaran's The Upanishads on Kindle has the whole Kaṭha.|
 @Praśna
 Introduction|Map|Six questions|What is the Praśna Upaniṣad?|An Upaniṣad of the Atharvaveda (अथर्ववेद) in six questions (praśna, प्रश्न), each asked by a seeker and answered by the sage Pippalāda (पिप्पलाद).|
+?Who answers the six questions in the Praśna?|The sage Pippalāda|The sage Aṅgiras|Yājñavalkya|Each seeker asks; Pippalāda answers.
 Introduction|Walkthrough|A year first|What did Pippalāda ask of the six seekers?|Live here one more year in tapas (तपस्), brahmacarya (ब्रह्मचर्य) and faith; then ask, and I will answer if I know.|Praśna 1.2
+?What did Pippalāda ask before answering?|Live one more year in tapas and faith|Bring a gift of a thousand cows|Learn the Veda by heart first|Then ask, and I will answer if I know.
 Life and breath|Walkthrough|First: where beings come from|What is the answer to the first question?|The Creator made a pair, rayi (रयि, matter) and prāṇa (प्राण, life), and from these two all beings come.|Praśna 1.4
 Life and breath|Walkthrough|Second: who holds up the body|Which power upholds the body, in question two?|Speech, mind, eye and ear each claimed it. Prāṇa (प्राण) began to leave, and all had to follow, so they bowed to prāṇa as chief.|Praśna 2.1 to 4
+?Why did the senses bow to prāṇa?|When prāṇa began to leave, all had to follow|Prāṇa was the eldest of them|The Creator told them to|Prāṇa holds up the body.
 Life and breath|Walkthrough|Third: where prāṇa comes from|Where does prāṇa come from?|Prāṇa is born from the ātmā (आत्मा) and enters the body by the work of the mind. It spreads as five breaths.|Praśna 3.3|आत्मन एष प्राणो जायते|यह प्राण आत्मा से पैदा होता है।
 Life and breath|Dvaita|Prāṇa is Vāyu|Who is the chief prāṇa, by the tradition?|Mukhya Prāṇa (मुख्यप्राण) is Vāyu (वायु), the highest of all souls. The senses bow to him, and he bows to the Lord.|
+?Who is Mukhya Prāṇa for Madhva?|Vāyu, highest of souls|The Lord himself|The breath of each person|The senses bow to him, and he bows to the Lord.
 Life and breath|Dvaita|Born from the ātmā|What does "prāṇa is born of the ātmā" show?|Even the chief prāṇa depends on the Lord. Only he is svatantra (स्वतन्त्र), independent.|
 Sleep, Om, the Lord|Walkthrough|Fourth: sleep and dream|What happens in deep sleep, says question four?|The senses rest in the mind, and the soul rests in the Lord, the highest ātmā (आत्मा).|Praśna 4.2 to 9
 Sleep, Om, the Lord|Walkthrough|Fifth: Om|What does meditation on Om (ॐ) bring?|Om is the bridge to the Lord. Meditating on it with all three sounds, one reaches the highest Puruṣa (पुरुष).|Praśna 5.5
+?What is Om in the fifth question?|The bridge to the Lord|A sound to end each rite|The name of the soul|Meditating on it, one reaches the highest Puruṣa.
 Sleep, Om, the Lord|Walkthrough|Sixth: the sixteen parts|What is the puruṣa of sixteen parts?|The Lord, from whom come the sixteen kalā (कला), parts such as prāṇa, faith, the elements, mind and food. Like rivers they flow back into him.|Praśna 6.4 to 5|स यथेमा नद्यः स्यन्दमानाः समुद्रायणाः|जैसे ये नदियाँ बहती हुई समुद्र की ओर जाती हैं।
+?How do the sixteen kalā return to the Lord?|Like rivers flowing back into the sea|Like sparks rising from a fire|Like leaves falling from a tree|They flow back into him.
 In one line|Essence|The Praśna in one line|The Praśna in one line?|All life comes from the Lord, rests in him in sleep, and returns to him through Om.|
 In one line|Deeper|Go deeper|Go deeper|Eknath Easwaran's The Upanishads on Kindle has the whole Praśna.|
 @Muṇḍaka
 Introduction|Map|The Muṇḍaka|What is the Muṇḍaka Upaniṣad?|An Upaniṣad of the Atharvaveda (अथर्ववेद), in three parts called muṇḍaka (मुण्डक). Śaunaka (शौनक) asks the sage Aṅgiras (अङ्गिरस्).|
+?Who asks the great question in the Muṇḍaka?|Śaunaka|Naciketas|Bhṛgu|Śaunaka asks the sage Aṅgiras.
 Introduction|Walkthrough|The great question|What does Śaunaka ask?|What is it, knowing which, all this becomes known?|Muṇḍaka 1.1.3
 Two vidyās|Idea|Two kinds of knowledge|What are parā and aparā vidyā?|Two kinds of knowledge must be known: aparā (अपरा), the lower, and parā (परा), the higher, by which the imperishable is known.|Muṇḍaka 1.1.4 to 5|द्वे विद्ये वेदितव्ये परा चैवापरा च|दो विद्याएँ जाननी चाहिए, एक ऊँची और एक नीची।
 Two vidyās|Dvaita|Higher and lower knowledge|What makes knowledge higher, for Madhva?|The Veda (वेद) studied without knowing Viṣṇu (विष्णु) is lower. The same Veda, understood as teaching him, is the higher knowledge.|
+?For Madhva, what makes the higher knowledge?|The Veda understood as teaching Viṣṇu|Knowledge with no Veda at all|The Upaniṣads apart from the hymns|The same Veda without Viṣṇu is lower.
 Two vidyās|Idea|Rites are leaky boats|What does Muṇḍaka say of rites done for heaven?|Rites done only for reward are leaky boats. Their fruit runs out, and one comes back to birth.|Muṇḍaka 1.2.7|प्लवा ह्येते अदृढा यज्ञरूपाः|यज्ञ के रूप वाली ये नावें कमज़ोर हैं।
+?Why are rites done for reward "leaky boats"?|Their fruit runs out, and one is born again|They take too long to perform|They are done in the wrong language|Rites for reward do not carry one across.
 The source|Idea|The spider and its web|How does the world come from the imperishable?|As a spider sends out its thread and draws it back, as plants spring from the earth, so all comes from the imperishable.|Muṇḍaka 1.1.7|यथोर्णनाभिः सृजते गृह्णते च|जैसे मकड़ी अपना जाला बनाती है और वापस समेट लेती है।
 The source|Idea|Sparks from the fire|How do beings come from the Lord, says 2.1.1?|As thousands of sparks fly from a blazing fire, many beings come forth from the imperishable.|Muṇḍaka 2.1.1|यथा सुदीप्तात्पावकाद्विस्फुलिङ्गाः सहस्रशः प्रभवन्ते सरूपाः|जैसे जलती आग से हज़ारों चिंगारियाँ निकलती हैं, उसी जैसी।
+?What do sparks from a blazing fire picture?|Many beings coming forth from the imperishable|The soul burning away its karma|The end of the world in fire|Thousands of sparks, many beings.
 Reaching him|Idea|The bow and the arrow|What is the bow image of 2.2.4?|Om (ॐ) is the bow, the self the arrow, and Brahman the target. Strike it with an undistracted mind.|Muṇḍaka 2.2.4|प्रणवो धनुः शरो ह्यात्मा ब्रह्म तल्लक्ष्यमुच्यते|ॐ धनुष है, आत्मा तीर है, और ब्रह्मन निशाना।
+?In the bow image, what is the arrow?|The self|Om|Brahman|Om is the bow, the self the arrow, Brahman the target.
 Reaching him|Idea|Rivers into the sea|What happens to the knower at the end?|As rivers flowing lose name and form in the sea, the knower, freed from name and form, reaches the divine Puruṣa (पुरुष).|Muṇḍaka 3.2.8|यथा नद्यः स्यन्दमानाः समुद्रेऽस्तं गच्छन्ति नामरूपे विहाय|जैसे बहती नदियाँ अपना नाम और रूप छोड़कर समुद्र में जाकर रुक जाती हैं।
 Reaching him|Line|Truth alone wins|सत्यमेव जयते नानृतम्\nWhat does it say?|सच ही जीतता है, झूठ नहीं। सच से ही देवों का रास्ता बना है।|Muṇḍaka 3.1.6
 The two birds|Line|Two birds|द्वा सुपर्णा सयुजा सखाया\nWhat does it say?|दो पक्षी, साथ रहने वाले दोस्त, एक ही पेड़ पर बैठे हैं। एक मीठा फल खाता है, दूसरा बिना खाए सिर्फ़ देखता है।|Muṇḍaka 3.1.1
 The two birds|Idea|Grief ends when he sees|When does the eating bird lose its grief?|When it sees the other, the Lord, and his glory, its grief is gone.|Muṇḍaka 3.1.2|जुष्टं यदा पश्यत्यन्यमीशमस्य महिमानमिति वीतशोकः|जब वह दूसरे को, यानी भगवान को, और उनकी महिमा को देखता है, तब उसका दुख चला जाता है।
 The two birds|Dvaita|The two birds|What do the two birds teach?|The soul and the Lord sit in one body as two. The soul tastes karma's fruit; the Lord does not. They never merge.|
+?What do the two birds teach, for Madhva?|Soul and Lord are two and never merge|The soul becomes the Lord when free|Both birds are the same bird|The soul tastes karma's fruit; the Lord does not.
 The two birds|Dvaita|Likeness, not sameness|What does "paramaṃ sāmyam upaiti" mean?|The freed soul reaches the highest likeness to the Lord, in bliss and freedom from sorrow, never identity.|Muṇḍaka 3.1.3|निरञ्जनः परमं साम्यमुपैति|शुद्ध होकर वह भगवान से सबसे ऊँची समानता पाता है।
+?What does the freed soul reach in the Muṇḍaka, for Madhva?|Highest likeness to the Lord, never identity|Identity with the Lord|A body in Indra's heaven|"Paramaṃ sāmyam", likeness in bliss.
 In one line|Essence|The Muṇḍaka in one line|The Muṇḍaka in one line?|Know the Lord who watches from the same tree, and grief ends; truth alone wins.|
 In one line|Deeper|Go deeper|Go deeper|Eknath Easwaran's The Upanishads on Kindle has the whole Muṇḍaka.|
 @Māṇḍūkya
 Om is all|Map|Twelve verses on Om|What is the Māṇḍūkya Upaniṣad?|The shortest of the principal Upaniṣads, twelve verses of the Atharvaveda (अथर्ववेद), all on Om (ॐ) and the four states.|
+?What is the Māṇḍūkya about?|Om and the four states|The story of Naciketas|The five sheaths of the self|Twelve verses of the Atharvaveda.
 Om is all|Idea|All is Om|What is Om, says verse 1?|All that was, is and will be is Om (ॐ), and whatever is beyond the three times is Om too.|Māṇḍūkya 1|ओमित्येतदक्षरमिदं सर्वम्|यह अक्षर ॐ ही यह सब है।
 Om is all|Line|This self is Brahman|अयमात्मा ब्रह्म\nWhat does it say?|यह आत्मा ब्रह्मन है। यह चार महावाक्यों में से एक है।|Māṇḍūkya 2
 Om is all|Dvaita|"This self" is the Lord|Who is "this ātmā" that is Brahman?|The Lord within, the antaryāmin (अन्तर्यामिन्), is Brahman. It speaks of him, not of the soul he dwells in.|
+?For Madhva, who is "this self" in "ayam ātmā brahma"?|The Lord within, the antaryāmin|The soul he dwells in|The body and mind together|It speaks of the Lord, not the soul.
 The four states|Walkthrough|Waking: Viśva|Who rules the waking state?|Viśva (विश्व), who knows outward things and enjoys the gross world.|Māṇḍūkya 3
 The four states|Walkthrough|Dream: Taijasa|Who rules the dream state?|Taijasa (तैजस), who knows inward things and enjoys the subtle world of dream.|Māṇḍūkya 4
 The four states|Walkthrough|Deep sleep: Prājña|Who rules deep sleep?|Prājña (प्राज्ञ), the mass of knowledge and bliss, in whom all rests.|Māṇḍūkya 5
+?Which state is Prājña?|Deep sleep|Dream|Waking|Prājña: the mass of knowledge and bliss.
 The four states|Walkthrough|The fourth: Turīya|What is Turīya?|The fourth, Turīya (तुरीय): peaceful, auspicious, without a second, beyond the three states.|Māṇḍūkya 7|शान्तं शिवमद्वैतं चतुर्थं मन्यन्ते|उसे शांत, शुभ, बिना दूसरे के, चौथा मानते हैं।
 The four states|Idea|A, U, M and silence|How do the sounds of Om match the states?|A is waking, U is dream, M is deep sleep, and the soundless part after them is the fourth.|Māṇḍūkya 8 to 12
+?What does the soundless part after A, U, M stand for?|The fourth, Turīya|Deep sleep|Death|A waking, U dream, M deep sleep.
 The four states|Dvaita|Four forms of the Lord|Who are Viśva, Taijasa, Prājña and Turīya, for Madhva?|Four forms of Viṣṇu (विष्णु) who govern the soul in waking, dream and sleep, and who stand beyond them.|
 The four states|Dvaita|Advaita means no equal|How does Madhva read "advaita" in verse 7?|Advaita (अद्वैत) here means the Lord has no second, no one equal to him. It does not deny the soul and the world.|
+?How does Madhva read "advaita" in the Māṇḍūkya?|The Lord has no second, no equal|The soul and Lord are one|The world does not exist|It does not deny the soul and the world.
 In one line|Essence|The Māṇḍūkya in one line|The Māṇḍūkya in one line?|Om names the Lord, who rules waking, dream and sleep, and stands beyond them with no equal.|
 In one line|Deeper|Go deeper|Go deeper|Eknath Easwaran's The Upanishads on Kindle has the whole Māṇḍūkya.|
 @Taittirīya
 Introduction|Map|Three vallīs|What is the Taittirīya Upaniṣad?|An Upaniṣad of the Kṛṣṇa Yajurveda (कृष्णयजुर्वेद) in three vallī (वल्ली): Śikṣā (शिक्षा), Brahmānanda (ब्रह्मानन्द) and Bhṛgu (भृगु).|
+?Which vallī of the Taittirīya tells of Bhṛgu?|The third, Bhṛgu vallī|The first, Śikṣā vallī|The second, Brahmānanda vallī|Three vallī: Śikṣā, Brahmānanda and Bhṛgu.
 Learning and living|Walkthrough|Śikṣā vallī (शिक्षावल्ली)|What does the first vallī teach?|Śikṣā, the right sounding of the Veda: letters, accent, length, effort, pause and joining. Then meditations and duties.|Taittirīya 1.2|वर्णः स्वरः मात्रा बलम् साम सन्तानः|अक्षर, स्वर, मात्रा, बल, लय और संधि।
 Learning and living|Line|The parting advice|सत्यं वद धर्मं चर\nWhat does it say?|सच बोलो, धर्म पर चलो, पढ़ाई मत छोड़ो। यह गुरु की सीख है, जब शिष्य घर लौटता है।|Taittirīya 1.11.1
 Learning and living|Idea|Treat them as gods|Whom does the teacher say to honour as gods?|Mātṛdevo bhava (मातृदेवो भव): treat your mother as a god; so too your father, your teacher and your guest.|Taittirīya 1.11.2|मातृदेवो भव पितृदेवो भव आचार्यदेवो भव अतिथिदेवो भव|माँ को देवता मानो, पिता को देवता मानो, गुरु को देवता मानो, मेहमान को देवता मानो।
+?What does mātṛdevo bhava teach?|Treat your mother as a god|Your mother is the only god|Worship the goddess as mother|So too father, teacher and guest.
 What Brahman is|Line|What Brahman is|सत्यं ज्ञानमनन्तं ब्रह्म\nWhat does it say?|ब्रह्मन सच है, ज्ञान है, अनंत है।|Taittirīya 2.1
 What Brahman is|Idea|Five layers|What are the five kośa?|Anna (अन्न, food), prāṇa (प्राण, breath), manas (मनस्, mind), vijñāna (विज्ञान, understanding) and ānanda (आनन्द, bliss), each inside the one before.|Taittirīya 2.1 to 5
+?What is the innermost of the five layers?|Ānanda, bliss|Vijñāna, understanding|Prāṇa, breath|Food, breath, mind, understanding, bliss.
 What Brahman is|Idea|Where words turn back|What is the bliss of Brahman like?|Words turn back from it, with the mind, unable to reach it. One who knows that bliss fears nothing.|Taittirīya 2.4|यतो वाचो निवर्तन्ते अप्राप्य मनसा सह|जहाँ से वाणी मन के साथ, उसे पाए बिना लौट आती है।
 The ladder of bliss|Idea|Measuring bliss|What is the ānanda mīmāṃsā?|A ladder of bliss: from the best human life up through gandharva, pitṛ, deva and higher beings, each step a hundred times the last, up to Brahman.|Taittirīya 2.8
 The ladder of bliss|Dvaita|Bliss differs by soul|What does the ladder of bliss show in Dvaita?|Tāratamya (तारतम्य): souls differ in their bliss, even when freed. Each enjoys the full bliss of its own nature, and the Lord's bliss is beyond all.|
+?What does the ladder of bliss show, for Madhva?|Souls differ in bliss, even when freed|All freed souls have equal bliss|Bliss is only for the devas|Tāratamya: each enjoys the full bliss of its own nature.
 The ladder of bliss|Dvaita|The one made of bliss|Who is the ānandamaya?|The Lord himself, full of bliss, not the soul. The Brahma Sūtra (ब्रह्मसूत्र) says so from the bliss repeated of him.|Brahma Sūtra 1.1.12
+?Who is the one made of bliss, for Madhva?|The Lord himself, not the soul|The freed soul|The highest deva|The Brahma Sūtra says so from the bliss repeated of him.
 Bhṛgu's search|Walkthrough|Bhṛgu asks his father|How does Bhṛgu learn Brahman?|Bhṛgu (भृगु) asks his father Varuṇa (वरुण). Varuṇa says: that from which beings are born, live and return, seek it by tapas (तपस्).|Taittirīya 3.1|यतो वा इमानि भूतानि जायन्ते|जिससे ये सब जीव पैदा होते हैं।
 Bhṛgu's search|Walkthrough|Step by step to bliss|What does Bhṛgu find at each step?|He takes food as Brahman, then breath, then mind, then understanding. At the last he knows: ānanda (आनन्द), bliss, is Brahman.|Taittirīya 3.2 to 6|आनन्दो ब्रह्मेति व्यजानात्|उसने जाना की आनंद ही ब्रह्मन है।
+?What did Bhṛgu finally know as Brahman?|Ānanda, bliss|Food|Understanding|Step by step: food, breath, mind, understanding, bliss.
 In one line|Essence|The Taittirīya in one line|The Taittirīya in one line?|Live by truth and dharma, honour those who raise you, and seek the Lord, whose bliss is beyond all words.|
 In one line|Deeper|Go deeper|Go deeper|Eknath Easwaran's The Upanishads on Kindle has the Taittirīya.|
 @Aitareya
 Creation|Map|The Aitareya|What is the Aitareya Upaniṣad?|The one Upaniṣad of the ten from the Ṛgveda (ऋग्वेद), set in the Aitareya Āraṇyaka (आरण्यक). It tells of creation.|
+?What sets the Aitareya apart among the ten?|It is the one from the Ṛgveda|It is the shortest of all|It has no story in it|Set in the Aitareya Āraṇyaka, telling of creation.
 Creation|Walkthrough|The ātmā alone|What was there in the beginning, says Aitareya?|In the beginning the ātmā (आत्मा) alone was. He thought, "let me create worlds", and made them.|Aitareya 1.1.1|आत्मा वा इदमेक एवाग्र आसीत्|शुरू में यहाँ सिर्फ़ एक आत्मा ही था।
 Creation|Walkthrough|The devas enter the body|How did the devas take their places in the body?|Agni (अग्नि) became speech and entered the mouth; Vāyu (वायु), breath, the nose; Sūrya (सूर्य), sight, the eyes. Each took its seat.|Aitareya 1.2.4
 Creation|Walkthrough|He enters last|How did the ātmā enter the body?|He split open the top of the head and entered by that door, the vidṛti (विदृति).|Aitareya 1.3.12
+?How does the Lord enter the body, in the Aitareya?|Through the top of the head, the vidṛti|Through the mouth, as breath|Through the eyes, as light|He entered last, as master of the devas.
 Creation|Dvaita|The devas serve within|What does the Aitareya show about the body?|Each sense is run by a deva (देव), and all of them by the Lord, who entered last as their master.|
+?What does the devas' entering the body show?|Each sense is run by a deva, all by the Lord|The senses work on their own|The devas live only in heaven|Agni as speech, Vāyu as breath, Sūrya as sight.
 Knowing him|Walkthrough|Vāmadeva in the womb|What did the sage Vāmadeva know?|Still in his mother's womb, Vāmadeva (वामदेव) knew the births of all the devas, and broke free of his bonds.|Aitareya 2.5
+?What did Vāmadeva know in the womb?|The births of all the devas|His own past lives as a king|The whole Veda by heart|And he broke free of his bonds.
 Knowing him|Line|Brahman is knowledge|प्रज्ञानं ब्रह्म\nWhat does it say?|पूरा ज्ञान ही ब्रह्मन है। यह चार महावाक्यों में से एक है।|Aitareya 3.3
 Knowing him|Dvaita|Full knowledge|How does Madhva read "prajñānaṃ brahma"?|Brahman is knowledge itself, full and without flaw. The soul has knowledge too, but small and given by him.|
+?How does Madhva read "prajñānaṃ brahma"?|Brahman is full knowledge; the soul's is small and given|The soul is Brahman because it knows|Knowledge is the only thing real|The soul has knowledge too, given by him.
 In one line|Essence|The Aitareya in one line|The Aitareya in one line?|The Lord made the worlds, set the devas in the body, entered it himself, and is full knowledge.|
 In one line|Deeper|Go deeper|Go deeper|Eknath Easwaran's The Upanishads on Kindle has the Aitareya.|
 @Chāndogya
 Introduction|Map|The Chāndogya|What is the Chāndogya Upaniṣad?|A long Upaniṣad of the Sāmaveda (सामवेद) in eight chapters, full of stories and meditations.|
 Introduction|Idea|Om as udgītha (उद्गीथ)|How does the Chāndogya begin?|With Om (ॐ) as the udgītha, the chant at the heart of the sāman (सामन्): the essence of all essences.|Chāndogya 1.1.1 to 3|ओमित्येतदक्षरमुद्गीथमुपासीत|ॐ अक्षर को उद्गीथ मानकर उसका ध्यान करो।
 Satyakāma|Walkthrough|Satyakāma's truth|Why did Gautama accept Satyakāma as a student?|Satyakāma (सत्यकाम) said plainly he did not know his father. Gautama said only a true Brāhmaṇa would speak such truth.|Chāndogya 4.4
+?Why did Gautama accept Satyakāma?|He spoke the truth about not knowing his father|He could already recite the Veda by heart|He brought a thousand cows as his fee|Only a true Brāhmaṇa would speak such truth.
 Tat tvam asi|Walkthrough|Śvetaketu comes home|Why does Uddālaka question his son?|Śvetaketu (श्वेतकेतु) came home proud after twelve years of study. His father asked: do you know that by which the unheard is heard?|Chāndogya 6.1
 Tat tvam asi|Idea|One lump of clay|What is the clay example?|By knowing one lump of clay, all things of clay are known. So by knowing Brahman, all is known.|Chāndogya 6.1.4|यथा सोम्यैकेन मृत्पिण्डेन सर्वं मृन्मयं विज्ञातं स्यात्|बेटा, जैसे मिट्टी के एक ढेले को जानने से मिट्टी की सब चीज़ें जानी जाती हैं।
+?What does the lump of clay show?|Knowing Brahman, all is known|All things are made of clay|Clay is the root of matter|By knowing one lump, all clay things are known.
 Tat tvam asi|Line|You are that|स य एषोऽणिमैतदात्म्यमिदं सर्वं तत्सत्यं स आत्मा तत्त्वमसि श्वेतकेतो\nWhat does it say?|यह सारा संसार उसी सूक्ष्म पर टिका है, वही इसकी आत्मा है। वही सच है, वही आत्मा है। तत् त्वम् असि, श्वेतकेतु।|Chāndogya 6.8.7
 Tat tvam asi|Walkthrough|Nine examples|How many examples does Uddālaka give?|Nine, each closing with the same words: honey from many flowers, rivers in the sea, the banyan seed, salt in water, the man led home, and more.|Chāndogya 6.9 to 16
 Tat tvam asi|Idea|Salt in water|What does the salt example teach?|Salt dissolved in water cannot be seen, yet every sip tastes of it. So the subtle one is everywhere, though unseen.|Chāndogya 6.13
+?What does salt dissolved in water show?|The subtle one is everywhere, though unseen|The soul dissolves into Brahman|Taste is the highest sense|Every sip tastes of it, yet it cannot be seen.
 Tat tvam asi|Dvaita|"Atat tvam asi"|How does Madhva read "tat tvam asi"?|Joined with what comes before, "sa ātmā atat tvam asi": you are not that. You are not the Lord, the true self of all.|
+?How does Madhva read "tat tvam asi"?|"Atat tvam asi": you are not the Lord|You are that, the Lord himself|You are the world and all in it|Joined with what comes before: "sa ātmā atat tvam asi".
 Tat tvam asi|Dvaita|The examples show difference|What do the nine examples show, in Dvaita?|Bees and honey, rivers and sea, salt and water: each pair stays two. They teach that the Lord is in all, yet distinct from all.|
+?What do the nine examples show, for Madhva?|The Lord in all, yet distinct from all|All things merge into one|The world is only a name|Bees and honey, rivers and sea: each pair stays two.
 The bhūmā|Walkthrough|Nārada and Sanatkumāra|What did Nārada confess to Sanatkumāra?|Nārada (नारद) knew all the Vedas and sciences, yet was full of sorrow: "I know the words, not the self."|Chāndogya 7.1
+?Why was Nārada full of sorrow?|He knew the words, not the self|He had not studied the Vedas|He had lost his teacher|"I know the words, not the self."
 The bhūmā|Idea|The bhūmā (भूमा)|What is the bhūmā?|The great, the full: where one sees nothing else, hears nothing else. Only the full is happiness; in the small there is none.|Chāndogya 7.23 to 24|यो वै भूमा तत्सुखं नाल्पे सुखमस्ति|जो भूमा है, जो पूर्ण है, वही सुख है। छोटे में सुख नहीं।
+?Where is happiness, in the bhūmā teaching?|Only in the full|In the small things of daily life|In heaven after death|In the small there is none.
 The bhūmā|Dvaita|Bhūmā is Viṣṇu|Who is the bhūmā?|Viṣṇu (विष्णु), full in every quality. The Brahma Sūtra (ब्रह्मसूत्र) takes the bhūmā as the Lord.|Brahma Sūtra 1.3.8
 The heart|Idea|The small space in the heart|What is the dahara (दहर)?|A small lotus in the heart, with a small space inside, as vast as all space outside. Seek the one who dwells there.|Chāndogya 8.1|अथ यदिदमस्मिन्ब्रह्मपुरे दहरं पुण्डरीकं वेश्म|इस ब्रह्मन के नगर, यानी शरीर, में एक छोटा कमल जैसा घर है।
 The heart|Walkthrough|Indra and Virocana|What did Indra and Virocana learn from Prajāpati?|Both came to learn the self. Virocana (विरोचन) left thinking the body is the self. Indra (इन्द्र) stayed 101 years and learned the truth.|Chāndogya 8.7 to 12
+?Why did Virocana leave too early?|He took the body to be the self|Indra drove him away|He feared the long study|Indra stayed 101 years and learned the truth.
 In one line|Essence|The Chāndogya in one line|The Chāndogya in one line?|Know the one who dwells in all, subtle as salt in water, full beyond all; only the full is joy.|
 In one line|Deeper|Go deeper|Go deeper|Eknath Easwaran's The Upanishads on Kindle has selections from the Chāndogya.|
 @Bṛhadāraṇyaka
 About it|Map|The great forest text|What is the Bṛhadāraṇyaka?|The longest Upaniṣad, "the great forest teaching", of the Śukla Yajurveda (शुक्लयजुर्वेद). Its great teacher is Yājñavalkya (याज्ञवल्क्य).|
+?Who is the great teacher of the Bṛhadāraṇyaka?|Yājñavalkya|Pippalāda|Aṅgiras|"The great forest teaching" of the Śukla Yajurveda.
 About it|Line|From the unreal to the real|असतो मा सद्गमय\nWhat does it say?|मुझे झूठ से सच की ओर ले चलो, अँधेरे से उजाले की ओर, मौत से अमर होने की ओर।|Bṛhadāraṇyaka 1.3.28
 I am Brahman|Line|I am Brahman|अहं ब्रह्मास्मि\nWhat does it say?|मैं ब्रह्मन हूँ। यह चार महावाक्यों में से एक है।|Bṛhadāraṇyaka 1.4.10
 I am Brahman|Dvaita|"Ahaṃ brahmāsmi"|How does the tradition read "I am Brahman"?|The soul is like Brahman in being conscious, as a reflection is like its source, and wholly dependent on him. Never identical.|
+?How does Madhva read "ahaṃ brahmāsmi"?|The soul is like Brahman, as a reflection, never identical|The soul is the very same as Brahman itself|The soul turns into Brahman once it knows|Conscious like him, wholly dependent on him.
 Maitreyī|Walkthrough|Yājñavalkya and Maitreyī|What did Maitreyī ask Yājñavalkya?|As he left for the forest, he offered to divide his wealth. Maitreyī (मैत्रेयी) asked: would wealth make me deathless? He said no, and taught her the self.|Bṛhadāraṇyaka 2.4
+?What did Maitreyī ask Yājñavalkya?|Would wealth make me deathless?|Who will look after the house?|Which Veda is the oldest?|He said no, and taught her the self.
 Maitreyī|Idea|Dear for the self's sake|Why is a husband or wife dear, says Yājñavalkya?|Not for their own sake is anyone dear, but for the sake of the ātmā (आत्मा).|Bṛhadāraṇyaka 2.4.5|आत्मनस्तु कामाय सर्वं प्रियं भवति|आत्मा के लिए ही सब कुछ प्यारा होता है।
 Maitreyī|Idea|Hear, reflect, meditate|What are the three steps to see the self?|Śravaṇa (श्रवण, hearing the teaching), manana (मनन, reflecting on it) and nididhyāsana (निदिध्यासन, meditating on it).|Bṛhadāraṇyaka 2.4.5|आत्मा वा अरे द्रष्टव्यः श्रोतव्यो मन्तव्यो निदिध्यासितव्यः|आत्मा को देखना चाहिए, सुनना चाहिए, सोचना चाहिए, और उस पर ध्यान करना चाहिए।
+?What three steps does Yājñavalkya teach for the self?|Hearing, reflecting and meditating|Fasting, chanting and giving|Study, debate and service|Śravaṇa, manana and nididhyāsana.
 Not this, not this|Idea|Neti neti (नेति नेति)|What does "neti neti" mean?|Not this, not this. Brahman is not any thing we can point to.|Bṛhadāraṇyaka 2.3.6|अथात आदेशो नेति नेति|अब यह उपदेश है: यह नहीं, यह नहीं।
 Not this, not this|Dvaita|Neti neti, rightly read|What does "not this, not this" deny, for Madhva?|It denies that the Lord is limited to anything we name. It never denies his qualities, which are endless.|
+?What does "neti neti" deny, for Madhva?|That the Lord is limited to anything named|That the Lord has any qualities|That the world exists at all|His qualities are endless.
 At Janaka's court|Walkthrough|Janaka's debate|What happened at King Janaka's court?|Janaka (जनक) offered a thousand cows to the wisest. Yājñavalkya took them, and answered every challenger, Gārgī (गार्गी) among them.|Bṛhadāraṇyaka 3.1
+?What did Janaka offer at his debate?|A thousand cows to the wisest|Half his kingdom to the winner|His daughter's hand in marriage|Yājñavalkya took them and answered every challenger.
 At Janaka's court|Idea|The inner ruler|What is the antaryāmin?|He dwells in the earth, yet the earth does not know him; the earth is his body; he rules it from within. So in all things and souls.|Bṛhadāraṇyaka 3.7|यः पृथिव्यां तिष्ठन्पृथिव्या अन्तरो यं पृथिवी न वेद|जो धरती में रहता है, धरती से अलग है, और जिसे धरती नहीं जानती।
 At Janaka's court|Dvaita|The inner ruler is the Lord|What does the antaryāmin passage prove?|The ruler and the ruled are two. The earth, the soul and all things are his body, ruled by him, never him.|
+?For Madhva, what does the inner ruler teaching show?|The ruler and the ruled are two|The earth and the Lord are one|Only the soul rules the body|All things are his body, never him.
 At Janaka's court|Idea|The light of man|What is a person's light, Janaka asks?|The sun, then the moon, then fire, then speech. When all are gone, the ātmā (आत्मा) is his light.|Bṛhadāraṇyaka 4.3.2 to 6|आत्मैवास्य ज्योतिर्भवति|आत्मा ही उसकी रोशनी होती है।
 At Janaka's court|Idea|As you act, so you become|What does Bṛhadāraṇyaka 4.4.5 say of karma?|As one acts, so one becomes. As one desires, so one wills; as one wills, so one acts.|Bṛhadāraṇyaka 4.4.5|यथाकारी यथाचारी तथा भवति|जैसा कर्म करता है, जैसा आचरण करता है, वैसा ही बन जाता है।
+?What does the Bṛhadāraṇyaka say shapes what one becomes?|One's acts and desires|One's birth and family|One's teacher alone|As one acts, so one becomes.
 In one line|Essence|The Bṛhadāraṇyaka in one line|The Bṛhadāraṇyaka in one line?|Hear, reflect and meditate on the inner ruler, who dwells in all and is ruled by none.|
 In one line|Deeper|Go deeper|Go deeper|Eknath Easwaran's The Upanishads on Kindle has selections from the Bṛhadāraṇyaka.|
 %Other principal
 @Śvetāśvatara
 About it|Map|The Śvetāśvatara|What is the Śvetāśvatara Upaniṣad?|An Upaniṣad of the Kṛṣṇa Yajurveda (कृष्णयजुर्वेद) in six chapters, taught by the sage Śvetāśvatara (श्वेताश्वतर). Madhva quotes it often.|
 About it|Idea|What is the cause?|How does the Śvetāśvatara open?|Seekers ask: what is the cause of all? Time, nature, chance, the elements? None of these. The cause is the Lord's own power.|Śvetāśvatara 1.1 to 3|किं कारणं ब्रह्म कुतः स्म जाता|क्या ब्रह्मन कारण है? हम कहाँ से पैदा हुए?
+?What does the Śvetāśvatara give as the cause of all?|The Lord's own power|Time and nature together|Chance and the elements|Seekers weigh time, nature, chance; none of these is the cause.
 Three that are real|Idea|Three that are real|What three things must one know, says 1.12?|Bhoktā (भोक्ता), the soul who enjoys; bhogya (भोग्य), the world enjoyed; and preritā (प्रेरिता), the Lord who moves both.|Śvetāśvatara 1.12|भोक्ता भोग्यं प्रेरितारं च मत्वा|भोगने वाला, भोगने की चीज़, और चलाने वाला, इन तीनों को जानकर।
+?Who is the preritā among the three that are real?|The Lord who moves soul and world|The soul who enjoys|The world that is enjoyed|Bhoktā, bhogya and preritā.
 Three that are real|Line|Two unborn|ज्ञाज्ञौ द्वावजावीशनीशौ\nWhat does it say?|दो अजन्मा हैं: एक सब कुछ जानने वाला, एक थोड़ा जानने वाला। एक राज करने वाला, एक जिस पर राज होता है।|Śvetāśvatara 1.9
 Three that are real|Dvaita|Proof of difference|Why does Dvaita prize 1.9 and 1.12?|They name the Lord, the soul and the world as three, and the soul as ruled and of little knowledge. That is difference, stated plainly.|
+?Why does Madhva cite "jñājñau dvāvajau"?|It names Lord and soul as two, one ruled|It shows the soul is all-knowing|It proves the world has a beginning|Difference, stated plainly.
 Nature and its Lord|Idea|The unborn she-goat|What is the ajā of 4.5?|One unborn she-goat, red, white and black, bears many young: prakṛti (प्रकृति) with its three guṇa (गुण), from which the world comes.|Śvetāśvatara 4.5|अजामेकां लोहितशुक्लकृष्णाम्|एक अजन्मा बकरी, लाल, सफ़ेद और काली।
 Nature and its Lord|Idea|Māyā and its master|What does 4.10 say about prakṛti?|Know prakṛti (प्रकृति), nature, as māyā (माया), and the great Lord as its master, who wields it.|Śvetāśvatara 4.10|मायां तु प्रकृतिं विद्यान्मायिनं तु महेश्वरम्|प्रकृति को माया जानो, और महेश्वर को उस माया का मालिक।
+?In the Śvetāśvatara, who is the master of māyā?|The great Lord, Maheśvara|The soul who enjoys it|Prakṛti herself|Know prakṛti as māyā and the Lord as its master.
 Nature and its Lord|Idea|The two birds again|Which image from the Muṇḍaka returns here?|The two birds on one tree: one eats the fruit, the other watches. The soul grieves until it sees the Lord.|Śvetāśvatara 4.6 to 7|द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते|दो पक्षी, साथ रहने वाले दोस्त, एक ही पेड़ को पकड़े हुए हैं।
 The one Lord|Line|Beyond darkness|वेदाहमेतं पुरुषं महान्तमादित्यवर्णं तमसः परस्तात्\nWhat does it say?|मैं उस महान पुरुष को जानता हूँ, जो सूरज जैसा चमकता है, अँधेरे से पार। उसे जानकर ही मौत को पार किया जाता है, कोई दूसरा रास्ता नहीं।|Śvetāśvatara 3.8
 The one Lord|Idea|No one equal|What does 6.8 say of the Lord?|He has nothing he must do and no organ he needs. No one is equal to him, no one higher. His power is many-sided and natural to him.|Śvetāśvatara 6.8|न तत्समश्चाभ्यधिकश्च दृश्यते|न कोई उसके बराबर दिखता है, न उससे बड़ा।
+?What does "no one equal to him, no one higher" say of the Lord?|He is unequalled and unsurpassed|He is equal to the highest devas|He is higher only than the soul|His power is many-sided and natural to him.
 The one Lord|Idea|One God hidden in all|What does 6.11 say?|One God, hidden in all beings, all-pervading, the inner self of all, the witness of every act.|Śvetāśvatara 6.11|एको देवः सर्वभूतेषु गूढः सर्वव्यापी सर्वभूतान्तरात्मा|एक ही भगवान सब जीवों में छिपे हैं, सब जगह हैं, सब जीवों के अंदर की आत्मा हैं।
 The one Lord|Dvaita|Names of the one Lord|Who is the Rudra or Śiva of this Upaniṣad, for Madhva?|Words like Rudra (रुद्र), Śiva (शिव) and Hara here are names of Viṣṇu (विष्णु) by their meaning: the one who ends sorrow, the auspicious one.|
+?How does the tradition read Rudra and Śiva in the Śvetāśvatara?|As names of Viṣṇu by their meaning|As a second, equal God|As the soul's own names|The one who ends sorrow, the auspicious one.
 Devotion|Line|Devotion to God and guru|यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ\nWhat does it say?|जिसे भगवान में सबसे ऊँची भक्ति है, और वैसी ही गुरु में, उसी के मन में ये बातें चमकती हैं।|Śvetāśvatara 6.23
 In one line|Essence|The Śvetāśvatara in one line|The Śvetāśvatara in one line?|One Lord, unequalled, rules the soul and the world; know him with devotion to God and guru and cross death.|
 @Kauṣītakī
 After death|Map|The Kauṣītakī|What is the Kauṣītakī Upaniṣad?|An Upaniṣad of the Ṛgveda (ऋग्वेद), part of the Kauṣītaki Brāhmaṇa (ब्राह्मण), in four chapters.|
 After death|Walkthrough|The path after death|What does chapter 1 describe?|The path of the soul after death: past the moon, across the river Vijarā (विजरा), "ageless", to the world of Brahmā (ब्रह्मा).|Kauṣītakī 1.2 to 4
+?What river does the soul cross after death in the Kauṣītakī?|Vijarā, "ageless"|Vaitaraṇī, the river of hell|Sarasvatī, the river of speech|Past the moon, across Vijarā, to Brahmā's world.
 After death|Walkthrough|Before Brahmā's couch|What is asked at Brahmā's couch?|The soul is asked "who are you?" It answers that it has come from the light and is the Lord's own.|Kauṣītakī 1.5 to 6
-Prāṇa|Idea|Prāṇa is Brahman|What does chapter 2 teach about prāṇa?|Prāṇa (प्राण), the life breath, is Brahman: it does not beg, yet all bring it gifts.|Kauṣītakī 2.1|प्राणो ब्रह्मेति ह स्माह कौषीतकिः|Kaushitaki kehte the: praan hi Brahman hai.
+Prāṇa|Idea|Prāṇa is Brahman|What does chapter 2 teach about prāṇa?|Prāṇa (प्राण), the life breath, is Brahman: it does not beg, yet all bring it gifts.|Kauṣītakī 2.1|प्राणो ब्रह्मेति ह स्माह कौषीतकिः|कौशीतकि कहते थे: प्राण ही ब्रह्मन है।
 Prāṇa|Walkthrough|Indra and Pratardana|What did Indra tell King Pratardana?|Pratardana (प्रतर्दन) won a boon. Indra (इन्द्र) said: I am prāṇa, the conscious self; worship me as life and immortality.|Kauṣītakī 3.1 to 2|प्राणोऽस्मि प्रज्ञात्मा|मैं प्राण हूँ, ज्ञान से भरी आत्मा।
 Prāṇa|Dvaita|Who speaks as prāṇa?|Who is the prāṇa Indra tells Pratardana to worship?|The Lord who dwells in Indra. The Brahma Sūtra (ब्रह्मसूत्र) shows the prāṇa there must be Brahman, since it gives immortality.|Brahma Sūtra 1.1.28 to 31
+?For Madhva, who speaks as prāṇa to Pratardana?|The Lord who dwells in Indra|Indra himself, as a deva|The breath of every being|It gives immortality, so it must be Brahman.
 The true maker|Walkthrough|Bālāki and Ajātaśatru|What happens in chapter 4?|The learned Bālāki (बालाकि) offers to teach King Ajātaśatru (अजातशत्रु) Brahman, but fails. The king then teaches him who truly is the maker of all.|Kauṣītakī 4
+?What does King Ajātaśatru teach Bālāki?|Who truly is the maker of all|How to win a war|The fire rite to heaven|The learned Bālāki failed to teach him Brahman.
 In one line|Essence|The Kauṣītakī in one line|The Kauṣītakī in one line?|The Lord within is the life of all; the soul that knows him goes by the path of light to him.|
 @Maitrī
 The king's question|Map|The Maitrī|What is the Maitrī Upaniṣad?|An Upaniṣad of the Kṛṣṇa Yajurveda (कृष्णयजुर्वेद), also called Maitrāyaṇīya (मैत्रायणीय), in seven chapters. The Muktikā lists it under the Sāmaveda.|
 The king's question|Walkthrough|A king in the forest|How does the Maitrī begin?|King Bṛhadratha (बृहद्रथ) gives his kingdom to his son and goes to the forest. After long tapas (तपस्) he asks the sage Śākāyanya (शाकायन्य) to teach him.|Maitrī 1.1 to 2
+?Why does King Bṛhadratha go to the forest?|To seek teaching after giving up his kingdom|He lost his throne in a war with his son|He was sent away from the city by the sages|He asks the sage Śākāyanya after long tapas.
 The king's question|Idea|The body cannot satisfy|What does the king say about the body?|What joy is there in a body of bone, flesh and waste, struck by desire, anger, greed, age and death?|Maitrī 1.3
 The self|Idea|Two selves|What two selves does the Maitrī name?|The bhūtātmā (भूतात्मा), the self caught in the body and its acts, and the pure one within, untouched by them.|Maitrī 3.2
+?What are the two selves in the Maitrī?|The self caught in the body, and the pure one within|The waking self and the dreaming self|The deva self and the human self|The bhūtātmā and the one untouched by acts.
 The self|Idea|Time and the timeless|What two forms of Brahman does 6.15 name?|Time and the timeless. What comes before the sun is timeless; what is measured by the sun is time.|Maitrī 6.15|द्वे वाव ब्रह्मणो रूपे कालश्चाकालश्च|ब्रह्मन के दो रूप हैं: समय, और जो समय से परे है।
 Yoga and the mind|Idea|Six limbs of yoga|What is the sixfold yoga of the Maitrī?|Prāṇāyāma (प्राणायाम), pratyāhāra (प्रत्याहार), dhyāna (ध्यान), dhāraṇā (धारणा), tarka (तर्क, reflection) and samādhi (समाधि).|Maitrī 6.18|प्राणायामः प्रत्याहारो ध्यानं धारणा तर्कः समाधिः|प्राणायाम, प्रत्याहार, ध्यान, धारणा, तर्क और समाधि।
+?Which is one of the Maitrī's six limbs of yoga?|Tarka, reflection|Āsana, posture|Yama, restraint|Prāṇāyāma, pratyāhāra, dhyāna, dhāraṇā, tarka, samādhi.
 Yoga and the mind|Line|The mind binds and frees|मन एव मनुष्याणां कारणं बन्धमोक्षयोः\nWhat does it say?|मन ही इंसान के बंधन और मुक्ति का कारण है।|Maitrī 6.34
 In one line|Essence|The Maitrī in one line|The Maitrī in one line?|Turn from the body to the Lord within; the mind, held by yoga, is the door to freedom.|
 %The rest of the 108
 @The 108
 The list|Map|The Muktikā list|Where does the count of 108 come from?|From the Muktikā Upaniṣad (मुक्तिकोपनिषद्), where Rāma (राम) teaches Hanumān (हनुमान्) the names of 108 Upaniṣads.|Muktikā 1.30 to 39
+?Who teaches the 108 Upaniṣads in the Muktikā?|Rāma, to Hanumān|Kṛṣṇa, to Arjuna|Vyāsa, to Śuka|The Muktikā gives the list of 108.
 The list|Map|108 by Veda|How are the 108 spread over the Vedas?|Ṛgveda 10, Śukla Yajurveda 19, Kṛṣṇa Yajurveda 32, Sāmaveda 16 and Atharvaveda 31.|Muktikā
 The list|Idea|Old and later|Are all 108 equally old?|No. The ten Madhva explained and the three before this are the oldest. Most of the rest are short and later, each on one theme.|
+?Which Upaniṣads are the oldest?|The ten Madhva explained, and three more|All 108 are of the same age|The Yoga and Saṃnyāsa groups|Most of the rest are short and later.
 The list|Map|Six groups|How are the rest usually grouped?|Besides the principal ones, six groups: Sāmānya Vedānta (सामान्यवेदान्त, general teaching), Saṃnyāsa (संन्यास, renunciation), Yoga (योग), and those for Viṣṇu, Śiva and Devī (देवी). The next six stations follow them.|
 Madhva's view|Dvaita|How Madhva treats them|How does Madhva treat the later Upaniṣads?|Every true śruti (श्रुति) is apauruṣeya (अपौरुषेय) and speaks of Viṣṇu (विष्णु). Names of other gods in them point, by their deeper meaning, to him as the inner Lord.|
+?How does Madhva treat other gods' names in the later Upaniṣads?|They point, by deeper meaning, to Viṣṇu within|They are equal gods in their own right|They are later additions to ignore|Every true śruti speaks of Viṣṇu.
 Madhva's view|Dvaita|Why the ten come first|Why did Madhva explain only the ten?|They are the principal Upaniṣads that the Brahma Sūtra (ब्रह्मसूत्र) draws on. With the ten rightly read, the rest fall into place.|
+?Why do the ten come first?|The Brahma Sūtra draws on them|They are the longest of the 108|They were taught by Madhva himself|With the ten rightly read, the rest fall into place.
 In one line|Essence|The 108 in one line|The 108 in one line?|Many Upaniṣads, many themes, one subject: the Lord, known through the oldest ten and honoured in all.|
 @General
 About|Map|Sāmānya Vedānta (सामान्यवेदान्त)|What are the general Vedānta Upaniṣads?|About two dozen short Upaniṣads on the self, Brahman and liberation, often as questions and answers between a teacher and a student.|
 Ātmabodha|Map|Ātmabodha (आत्मबोध)|What is the Ātmabodha Upaniṣad?|A short Ṛgveda (ऋग्वेद) Upaniṣad that opens with praise of Nārāyaṇa (नारायण) and the mantra Om namo Nārāyaṇāya, then tells of the one who knows the self.|
 Mudgala|Map|Mudgala (मुद्गल)|What does the Mudgala Upaniṣad explain?|The Puruṣa Sūkta (पुरुषसूक्त) of the Ṛgveda, verse by verse, as the hymn of Viṣṇu (विष्णु), the cosmic Puruṣa.|
 Mudgala|Dvaita|Dear to the tradition|Why is the Mudgala dear to Vaiṣṇavas?|It reads the Puruṣa Sūkta as Śruti (श्रुति) itself explaining that the Puruṣa of the hymn is Viṣṇu.|
+?How does the Mudgala read the Puruṣa Sūkta?|The Puruṣa of the hymn is Viṣṇu|The Puruṣa is the first human being|The Puruṣa is the soul in each body|Śruti itself explaining the hymn.
 Mahā|Map|Mahā Upaniṣad (महोपनिषद्)|What is the Mahā Upaniṣad?|A long Sāmaveda (सामवेद) Upaniṣad. Much of it is the sage Ṛbhu (ऋभु) teaching his student Nidāgha (निदाघ).|
-Mahā|Line|Nārāyaṇa alone|एको ह वै नारायण आसीन्न ब्रह्मा नेशानः\nWhat does it say?|Shuru mein sirf Naaraayan the. Na Brahma the, na Shiv.|Mahā 1.1
+?Who teaches Nidāgha in the Mahā Upaniṣad?|The sage Ṛbhu|The sage Pippalāda|Yājñavalkya|Much of this long Sāmaveda text is Ṛbhu teaching.
+Mahā|Line|Nārāyaṇa alone|एको ह वै नारायण आसीन्न ब्रह्मा नेशानः\nWhat does it say?|शुरू में सिर्फ़ नारायण थे। न ब्रह्मा थे, न शिव।|Mahā 1.1
 Mahā|Line|The world is one family|वसुधैव कुटुम्बकम्\nWhat does it say?|बड़े दिल वालों के लिए पूरी धरती एक परिवार है।|Mahā 6.71 to 72
 Vajrasūcī|Idea|Vajrasūcī (वज्रसूची)|Who is a true brāhmaṇa, says the Vajrasūcī?|Not one made so by birth, body, learning or rites alone, but one who knows Brahman (ब्रह्मन्) and lives by it.|
 Sāvitrī|Map|Sāvitrī (सावित्री)|What does the Sāvitrī Upaniṣad teach?|Savitṛ (सवितृ), the sun god, and Sāvitrī as pairs found in all things, and the Gāyatrī (गायत्री) as their mantra.|
@@ -236,12 +329,14 @@ Mantrika|Map|Mantrika (मन्त्रिक)|What does the Mantrika Upaniṣ
 Muktikā|Story|Muktikā (मुक्तिका)|What does the Muktikā teach besides the list?|Rāma (राम) tells Hanumān (हनुमान्) that his devotee is freed by the Lord's grace, and that study of the Upaniṣads leads there.|
 Subāla|Map|Subāla (सुबाल)|What is the Subāla Upaniṣad?|Brahmā (ब्रह्मा) teaches the sage Subāla how the world comes from the Lord and returns to him.|
 Subāla|Line|The one inner Lord|एष सर्वभूतान्तरात्मा अपहतपाप्मा दिव्यो देव एको नारायणः\nWhat does it say?|वह सब जीवों के अंदर की आत्मा है, हर पाप से दूर, दिव्य भगवान, एक नारायण।|Subāla 7
+?What does the Subāla say of the one inner Lord?|He is Nārāyaṇa, free of all sin|He is the soul of each being|He is Brahmā, the creator|"Eko nārāyaṇaḥ": the inner self of all beings.
 Ātmā|Map|Ātmā (आत्मा)|What does the Ātmā Upaniṣad teach?|Aṅgiras (अङ्गिरस्) names three selves: the outer self, the body; the inner self, the soul; and the supreme self, the Lord.|
 Sūrya|Map|Sūrya (सूर्य)|What is the Sūrya Upaniṣad?|An Atharvaveda (अथर्ववेद) hymn to Sūrya (सूर्य), the sun, as the source of all beings and the eye of the world.|
 Mahāvākya|Map|Mahāvākya (महावाक्य)|What is the Mahāvākya Upaniṣad?|Brahmā teaches the devas to see the Lord as light beyond darkness, "the one in the sun".|
 @Renunciation
 About|Map|Saṃnyāsa (संन्यास) Upaniṣads|What do the renunciation Upaniṣads teach?|When and how to take saṃnyāsa, the renouncer's life: his staff, food by begging, silence and steady thought on the Lord.|
 About|Idea|Four kinds of renouncer|What four kinds of renouncer are named?|Kuṭīcaka (कुटीचक), who stays in a hut; bahūdaka (बहूदक), who wanders; haṃsa (हंस); and paramahaṃsa (परमहंस), the highest.|Bhikṣuka
+?Which renouncer is the highest?|Paramahaṃsa|Kuṭīcaka|Bahūdaka|Kuṭīcaka stays in a hut, bahūdaka wanders, then haṃsa and paramahaṃsa.
 Jābāla|Idea|Jābāla (जाबाल)|What is the Jābāla Upaniṣad known for?|For saying one may renounce from any stage of life, the very day detachment arises.|Jābāla 4|यदहरेव विरजेत्तदहरेव प्रव्रजेत्|जिस दिन वैराग्य आए, उसी दिन संन्यास ले लो।
 Nirvāṇa|Map|Nirvāṇa (निर्वाण)|What is the Nirvāṇa Upaniṣad?|A Ṛgveda (ऋग्वेद) text of short sayings on the paramahaṃsa (परमहंस): his vow, his freedom and his peace.|
 Āruṇeya|Story|Āruṇeya (आरुणेय)|What does the Āruṇeya teach?|Āruṇi (आरुणि) asks Prajāpati (प्रजापति) how to give up all rites. He is told to renounce, keep only what is needed, and chant the Upaniṣads.|
@@ -284,9 +379,11 @@ Pāśupata|Map|Pāśupata Brahma (पाशुपतब्रह्म)|What is 
 About|Map|Vaiṣṇava (वैष्णव) Upaniṣads|What do the Vaiṣṇava Upaniṣads teach?|Viṣṇu (विष्णु), as Nārāyaṇa, Rāma, Kṛṣṇa, Nṛsiṃha and his other forms, is the supreme Brahman. Each gives his mantra and its meaning.|
 Nārāyaṇa|Map|Nārāyaṇa (नारायण)|What does the Nārāyaṇa Upaniṣad teach?|All beings come from Nārāyaṇa and return to him. It gives the eight-syllable mantra, Om namo Nārāyaṇāya.|
 Nārāyaṇa|Line|Nārāyaṇa is supreme|नारायणः परं ब्रह्म\nWhat does it say?|नारायण ही सबसे ऊँचा ब्रह्मन है, सबसे ऊँचा सच, सबसे ऊँची ज्योति।|Mahānārāyaṇa
+?What does "nārāyaṇaḥ paraṃ brahma" say?|Nārāyaṇa is the highest Brahman|Brahman lies beyond Nārāyaṇa|Nārāyaṇa is one of many Brahmans|Also the highest truth and the highest light.
 Avyakta|Map|Avyakta (अव्यक्त)|What is the Avyakta Upaniṣad?|How the world came from the unmanifest (avyakta), and the praise and mantra of Nṛsiṃha (नृसिंह).|
 Vāsudeva|Story|Vāsudeva (वासुदेव)|What does the Vāsudeva Upaniṣad teach?|Vāsudeva (वासुदेव) teaches Nārada (नारद) the use of gopīcandana (गोपीचन्दन) to mark the ūrdhva puṇḍra (ऊर्ध्वपुण्ड्र), the upright mark of Viṣṇu.|
 Vāsudeva|Dvaita|The marks Mādhvas wear|Why does the Vāsudeva matter to Mādhvas?|It is Śruti (श्रुति) for the gopīcandana marks a Mādhva wears daily, the sign that the body belongs to Viṣṇu (विष्णु).|
+?Why does the Vāsudeva Upaniṣad matter to Mādhvas?|It is Śruti for the gopīcandana marks|It gives the rules of Udupi worship|It tells Madhva's birth story|The mark shows the body belongs to Viṣṇu.
 Kali Santaraṇa|Idea|Kali Santaraṇa (कलिसन्तरण)|What does the Kali Santaraṇa teach?|In the age of Kali the Lord's name carries one across. It gives the mantra of sixteen names, Hare Rāma Hare Kṛṣṇa.|
 Tārasāra|Map|Tārasāra (तारसार)|What does the Tārasāra teach?|The tāraka (तारक) mantra that carries one across, and the meaning of each letter of Om namo Nārāyaṇāya.|
 Kṛṣṇa|Story|Kṛṣṇa (कृष्ण)|What does the Kṛṣṇa Upaniṣad tell?|When the Lord came as Kṛṣṇa (कृष्ण), the devas and sages were born as the gopa (गोप) and gopī (गोपी) of Vraja to serve him.|
@@ -294,19 +391,24 @@ Garuḍa|Map|Garuḍa (गरुड)|What is the Garuḍa Upaniṣad?|A mantra t
 Gopālatāpanī|Story|Gopālatāpanī (गोपालतापनी)|What does the Gopālatāpanī teach?|Brahmā (ब्रह्मा) tells the sages that Kṛṣṇa (कृष्ण) as Gopāla (गोपाल) is the supreme God, and gives his mantra of eighteen syllables.|
 Tripādvibhūti|Map|Tripādvibhūti Mahānārāyaṇa (त्रिपाद्विभूतिमहानारायण)|What does this Upaniṣad describe?|Nārāyaṇa (नारायण) shows Brahmā his "three quarters", the eternal world beyond this one, as the Puruṣa Sūkta says.|
 Tripādvibhūti|Dvaita|The eternal world|Why do Vaiṣṇavas prize the Tripādvibhūti?|It describes Vaikuṇṭha (वैकुण्ठ), the Lord's own world beyond saṃsāra (संसार), where the freed serve him.|
+?What does the Tripādvibhūti describe?|Vaikuṇṭha, the Lord's world beyond saṃsāra|The three worlds of heaven, earth and hell|The three steps of Vāmana|The freed serve him there.
 Dattātreya|Map|Dattātreya (दत्तात्रेय)|What is the Dattātreya Upaniṣad?|The mantras of Dattātreya (दत्तात्रेय), a form of Viṣṇu, and their power to free.|
 Nṛsiṃhatāpanī|Map|Nṛsiṃhatāpanī (नृसिंहतापनी)|What is the Nṛsiṃhatāpanī?|An Upaniṣad in two parts on the mantra of Nṛsiṃha (नृसिंह), the man-lion form of Viṣṇu, and its meaning.|
 Rāmatāpanī|Map|Rāmatāpanī (रामतापनी)|What does the Rāmatāpanī teach?|Rāma (राम) is the supreme Brahman. It gives his mantra and the meaning of his name.|
 Rāmarahasya|Story|Rāmarahasya (रामरहस्य)|What is the Rāmarahasya?|Hanumān (हनुमान्) teaches the sages the mantras of Rāma (राम) and how to worship him.|
 Hayagrīva|Map|Hayagrīva (हयग्रीव)|What is the Hayagrīva Upaniṣad?|The mantras of Hayagrīva (हयग्रीव), the horse-headed form of Viṣṇu who restored the Veda, giver of learning.|
 Hayagrīva|Dvaita|Hayagrīva in the tradition|Why is Hayagrīva close to the Mādhva tradition?|He is worshipped as the giver of knowledge. Vādirāja (वादिराज) of the Sode maṭha was a great devotee of Hayagrīva.|
+?Why is Hayagrīva worshipped?|As the giver of knowledge|As the protector of cattle|As the god of rain|He restored the Veda; Vādirāja was his devotee.
 Sītā|Story|Sītā (सीता)|What does the Sītā Upaniṣad teach?|Sītā (सीता) is the Lord's own power, the source of the world, inseparable from Rāma (राम).|
 Sītā|Dvaita|Sītā is Lakṣmī|Who is Sītā, for the tradition?|Lakṣmī (लक्ष्मी), the eternal consort of Viṣṇu (विष्णु), highest after him and wholly dependent on him.|
+?Who is Sītā for the tradition?|Lakṣmī, eternal consort, dependent on Viṣṇu|A soul equal to Rāma in every way|An avatāra of Bhūdevī, the earth, alone|Highest after him, wholly dependent on him.
 @Śiva
 About|Map|Śaiva (शैव) Upaniṣads|What do the Śaiva Upaniṣads teach?|Śiva (शिव) or Rudra as the highest, and the marks of his worship: holy ash, the rudrākṣa (रुद्राक्ष) and his mantras.|
 About|Dvaita|How the tradition reads them|How does Madhva read Śaiva Upaniṣads?|Rudra (रुद्र) is a great deva, first among devotees of Viṣṇu. Where these texts call Rudra supreme, the names point to Viṣṇu within him.|
+?How does the tradition read Śaiva Upaniṣads calling Rudra supreme?|The names point to Viṣṇu within Rudra|Rudra and Viṣṇu are the same god|Those passages are not śruti|Rudra is a great deva, first among Viṣṇu's devotees.
 Kaivalya|Story|Kaivalya (कैवल्य)|What does the Kaivalya Upaniṣad teach?|Āśvalāyana (आश्वलायन) asks Brahmā (ब्रह्मा) for the highest knowledge. He is told: know it by faith, devotion and meditation.|
 Kaivalya|Line|Not by rites or wealth|न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः\nWhat does it say?|न कर्म से, न संतान से, न धन से। सिर्फ़ त्याग से ही कुछ लोगों ने अमृत पाया।|Kaivalya 3
+?By what alone did some reach immortality, in the Kaivalya?|Tyāga, giving up|Rites and offerings|Sons and wealth|"Na karmaṇā na prajayā dhanena."
 Akṣamālikā|Map|Akṣamālikā (अक्षमालिका)|What is the Akṣamālikā Upaniṣad?|Prajāpati (प्रजापति) asks Guha (गुह) about the rosary, akṣamālā (अक्षमाला): its beads stand for the letters of the alphabet.|
 Rudrākṣa Jābāla|Map|Rudrākṣa Jābāla (रुद्राक्षजाबाल)|What does the Rudrākṣa Jābāla teach?|Kālāgnirudra (कालाग्निरुद्र) tells the origin of the rudrākṣa (रुद्राक्ष) beads and how to wear them.|
 Jābāli|Map|Jābāli (जाबालि)|What does the Jābāli Upaniṣad teach?|Jābāli (जाबालि) teaches Paippalādi (पैप्पलादि) about Paśupati (पशुपति) and the holy ash marked in three lines.|
@@ -323,6 +425,7 @@ Gaṇapati|Map|Gaṇapati (गणपति)|What is the Gaṇapati Upaniṣad?|A
 @Devī
 About|Map|Śākta (शाक्त) Upaniṣads|What do the Śākta Upaniṣads teach?|Devī (देवी), the Goddess, as the power behind all, with her mantras and the Śrī cakra (श्रीचक्र).|
 About|Dvaita|How the tradition reads them|How does the tradition read the Goddess texts?|The supreme power is Lakṣmī (लक्ष्मी), Viṣṇu's (विष्णु) consort, always dependent on him. Other goddesses serve under her.|
+?Who is the supreme power for the tradition, in the Śākta texts?|Lakṣmī, dependent on Viṣṇu|Devī, above all the gods|Each goddess equally|Other goddesses serve under her.
 Tripurā|Map|Tripurā (त्रिपुरा)|What is the Tripurā Upaniṣad?|A Ṛgveda (ऋग्वेद) text on Tripurasundarī (त्रिपुरसुन्दरी) and the Śrī Vidyā (श्रीविद्या) worship.|
 Bahvṛca|Map|Bahvṛca (बह्वृच)|What does the Bahvṛca Upaniṣad teach?|Devī (देवी) alone was in the beginning, and from her came all, including the three gods.|
 Saubhāgyalakṣmī|Map|Saubhāgyalakṣmī (सौभाग्यलक्ष्मी)|What is the Saubhāgyalakṣmī Upaniṣad?|Worship of Lakṣmī (लक्ष्मी) with the Śrī Sūkta (श्रीसूक्त), and meditation on her in yoga.|
@@ -335,40 +438,55 @@ Bhāvanā|Map|Bhāvanā (भावना)|What is the Bhāvanā Upaniṣad?|Inne
 @Mahāvākyas
 The four|Term|Mahāvākya (महावाक्य)|What is a mahāvākya?|A "great saying": four short lines, one from each Veda, that later teachers took as the heart of the Upaniṣads.|
 The four|Map|The four|What are the four mahāvākyas?|Prajñānaṃ brahma (Ṛgveda, Aitareya); Ahaṃ brahmāsmi (Yajurveda, Bṛhadāraṇyaka); Tat tvam asi (Sāmaveda, Chāndogya); Ayam ātmā brahma (Atharvaveda, Māṇḍūkya).|
+?Which Upaniṣad holds "tat tvam asi"?|The Chāndogya|The Bṛhadāraṇyaka|The Aitareya|One mahāvākya from each Veda; tat tvam asi is the Sāmaveda's.
 Three readings|Idea|Advaita's reading|How does Advaita read the mahāvākyas?|Śaṅkara (शङ्कर) reads them as teaching identity: the soul is Brahman itself, and the difference is only seeming.|
 Three readings|Idea|Rāmānuja's reading|How does Rāmānuja read "tat tvam asi"?|Brahman with the soul as his body: one whole, the Lord, with the soul a real but dependent part of it.|
+?How does Rāmānuja read the mahāvākyas?|Brahman with the soul as his body|The soul is Brahman itself|The soul and Brahman are wholly apart|One whole, the soul a real but dependent part.
 Three readings|Dvaita|Madhva's reading|How does Madhva read the mahāvākyas?|They teach that the soul depends on Brahman and resembles him, never that it is him. The Upaniṣads elsewhere say plainly that the two differ.|
 Three readings|Dvaita|"Tasya tvam asi"|What is the second Dvaita reading of "tat tvam asi"?|Read "tat" as "his": you are his. You belong to the Lord, as a servant to his master.|
+?What does "tasya tvam asi" mean?|You are his|You are that|You are not|Read "tat" as "his": you belong to the Lord.
 Three readings|Dvaita|One voice again|Why must the mahāvākyas agree with the two birds?|Śruti (श्रुति) cannot contradict itself. Since the two birds and the inner ruler teach difference, the great sayings must too.|
+?Why must the great sayings teach difference, for Madhva?|Śruti cannot contradict itself|The sayings come from later texts|The sayings were mistranslated|The two birds and the inner ruler teach difference.
 In one line|Essence|The Upaniṣads in one line|The Upaniṣads in one line?|The Lord dwells in all and rules all; the soul is his, distinct and dependent, and reaches him by knowledge, devotion and his grace.|
 %Madhva's ten
 @In depth
 Īśa|Idea|Knowledge and ignorance|How does Madhva read Īśa 9 to 11 on vidyā and avidyā?|Avidyā is wrong knowledge of the Lord, and those who hold it fall into darkness; right knowledge of him, with duty, crosses death.|Īśa 9 to 11
+?What is avidyā in the Īśa, for Madhva?|Wrong knowledge of the Lord|Not knowing the rites|Living as a householder|Right knowledge of him, with duty, crosses death.
 Īśa|Idea|The seer is the Lord|Who is the seer in Īśa 8, "sa paryagāt"?|The Lord, bright, bodiless and pure, who has set all things right for all time.|Īśa 8
 Kena|Idea|The yakṣa story|What happens in the Kena's story?|Brahman appears as a yakṣa. Agni cannot burn a straw and Vāyu cannot move it; then Umā Haimavatī tells Indra it was Brahman.|Kena 3 to 4
 Kena|Line|Known by those who know they do not|यस्यामतं तस्य मतं मतं यस्य न वेद सः\nWhat does it say?|जो मानता है कि उसने नहीं जाना, उसने जाना। जो मानता है कि जान लिया, वह नहीं जानता।|Kena 2.3
 Kena|Dvaita|Why the gods failed|What does Madhva draw from the yakṣa?|That even the gods' powers are lent by Hari; their pride is set right so they know him as the source.|
+?Why did the gods fail before the yakṣa?|Their powers were lent by Hari|They were not strong enough that day|The yakṣa was a demon in disguise|Their pride is set right so they know him as the source.
 Kaṭha|Idea|Three boons|What boons does Naciketas ask of Yama?|His father's peace, the fire rite to heaven, and the truth of what lies beyond death.|Kaṭha 1.1
 Kaṭha|Line|Smaller than the small|अणोरणीयान्महतो महीयान्\nWhat does it say?|वह छोटे से भी छोटा और बड़े से भी बड़ा है।|Kaṭha 1.2.20
 Kaṭha|Line|Senses turned outward|पराञ्चि खानि व्यतृणत्स्वयम्भूः\nWhat does it say?|भगवान ने इंद्रियों को बाहर की तरफ़ बनाया है।|Kaṭha 2.1.1
 Kaṭha|Dvaita|Chosen by him|How does Madhva read "yam evaiṣa vṛṇute"?|The Lord is won by the one he chooses: grace, not mere learning, gives his vision.|Kaṭha 1.2.23
+?What gives the vision of the Lord, in the Kaṭha?|His grace, to the one he chooses|Learning all the Upaniṣads|Sitting still for many years|Grace, not mere learning.
 Praśna|Idea|Six questions|What is the Praśna Upaniṣad?|Six seekers put six questions to Pippalāda: on the source of beings, the powers in the body, breath, sleep, Oṃ and the person of sixteen parts.|
 Praśna|Idea|Oṃ as both|What does Praśna 5 teach on Oṃ?|Meditation on Oṃ leads to the higher or the lower Brahman by its measure.|Praśna 5.2
+?Where does meditation on Oṃ lead, in the Praśna?|To the higher or lower Brahman by its measure|Only to the world of the moon|To nothing beyond this life|The measure of the meditation decides.
 Muṇḍaka|Idea|Śaunaka's question|What does Śaunaka ask Aṅgiras?|"Knowing what is everything known?" The answer is Brahman, the source of all.|Muṇḍaka 1.1.3
 Muṇḍaka|Line|The knot is cut|भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः\nWhat does it say?|दिल की गाँठ खुल जाती है और सारे शक मिट जाते हैं।|Muṇḍaka 2.2.8
+?What happens when the Lord is seen, in the Muṇḍaka?|The knot of the heart is cut, doubts end|The soul merges into him at once|The whole world disappears from sight|"Bhidyate hṛdayagranthiḥ."
 Muṇḍaka|Dvaita|Likeness, not sameness|How does Madhva read "paramaṃ sāmyam upaiti"?|The freed soul attains the highest likeness to the Lord, in bliss and freedom from flaws, never identity.|Muṇḍaka 3.1.3
 Māṇḍūkya|Map|Four forms|How does Madhva read the four states?|As four forms of Viṣṇu who rule them: Viśva in waking, Taijasa in dream, Prājña in deep sleep, and Turīya beyond.|Māṇḍūkya 3 to 7
 Māṇḍūkya|Dvaita|"All this is Brahman"|How does Madhva read "sarvaṃ hy etad brahma"?|"Brahman" names the Lord who rules and fills all, not a sameness of all things with him.|Māṇḍūkya 2
+?How does Madhva read "all this is Brahman"?|Brahman rules and fills all|All things are the same as Brahman|Brahman is only a name for the world|Not a sameness of all things with him.
 Taittirīya|Dvaita|Five sheaths as his forms|How does Madhva read the five kośas?|As five forms of the Lord dwelling in the five layers, the innermost ānandamaya being the Lord himself.|Taittirīya 2
+?How does Madhva read the five sheaths?|As forms of the Lord in each layer|As five layers of the soul alone|As five bodies the soul must shed|The innermost ānandamaya is the Lord himself.
 Taittirīya|Idea|Bhṛgu's search|What does Bhṛgu learn from Varuṇa?|Step by step, through food, breath, mind and understanding, he comes to bliss as Brahman.|Taittirīya 3
 Aitareya|Idea|Creation of the person|What does the Aitareya tell?|The Lord creates the worlds, then the person, and enters through the crown of the head.|Aitareya 1
 Aitareya|Dvaita|Mahidāsa|Who taught the Aitareya, for Madhva?|Mahidāsa Aitareya, held by Madhva to be a form of Viṣṇu himself.|
+?Who is Mahidāsa Aitareya for Madhva?|A form of Viṣṇu himself|A disciple of Yājñavalkya|The father of Vāmadeva|The seer of the Aitareya.
 Chāndogya|Idea|Nine teachings|How does Uddālaka teach Śvetaketu?|With nine examples, salt in water, the banyan seed, the bees' honey and others, each ending "tat tvam asi".|Chāndogya 6
 Chāndogya|Line|All this is Brahman|सर्वं खल्विदं ब्रह्म\nWhat does it say?|यह सब सच में ब्रह्मन ही है।|Chāndogya 3.14.1
 Chāndogya|Dvaita|Read as his rule|How does Madhva read "sarvaṃ khalv idam brahma"?|All this is ruled and filled by Brahman and depends on him; "Brahman" names the one who is full.|Chāndogya 3.14.1
+?How does Madhva read "sarvaṃ khalvidaṃ brahma"?|All is ruled and filled by Brahman|All things are Brahman itself|Brahman is the sum of all things|"Brahman" names the one who is full.
 Chāndogya|Idea|Satyakāma|What does Satyakāma Jābāla's story teach?|The boy told his teacher the plain truth of his birth, and was accepted for his truthfulness.|Chāndogya 4.4
 Bṛhadāraṇyaka|Idea|Yājñavalkya and Maitreyī|What did Maitreyī ask?|Whether wealth could make her immortal. Yājñavalkya taught her the Self for whose sake all is dear.|Bṛhadāraṇyaka 2.4
 Bṛhadāraṇyaka|Idea|Gārgī's questions|What did Gārgī ask at Janaka's court?|On what all is woven, until Yājñavalkya named the akṣara, the imperishable, that holds sun and moon apart.|Bṛhadāraṇyaka 3.8
+?What answer ends Gārgī's questions?|The akṣara, the imperishable|The sky, which holds all|The waters, on which all rests|It holds sun and moon apart.
 Bṛhadāraṇyaka|Line|No plurality here|नेह नानास्ति किञ्चन\nWhat does it say?|यहाँ कुछ भी अलग अलग नहीं है।|Bṛhadāraṇyaka 4.4.19
 Bṛhadāraṇyaka|Dvaita|No plurality in him|How does Madhva read "neha nānāsti"?|There is no difference within the Lord: his forms and qualities are not many separate things.|Bṛhadāraṇyaka 4.4.19
+?How does Madhva read "neha nānāsti kiñcana"?|No difference within the Lord himself|No difference anywhere in the world|No souls besides the Lord|His forms and qualities are not separate things.
 Bṛhadāraṇyaka|Dvaita|"Not this, not this"|How does Madhva read "neti neti"?|The Lord is not limited to anything named; he is more than all of it, not empty of qualities.|Bṛhadāraṇyaka 2.3.6
