@@ -3,89 +3,157 @@
 %Śaṅkara
 @His life
 Early years|Idea|Born in Kālaṭi|Where was Śaṅkara born?|Ādi Śaṅkara (आदि शङ्कर) was born in Kālaṭi (कालटि) in Kerala, to Śivaguru and Āryāmbā, in the 8th century by the usual reckoning. The maṭhas give earlier dates.|
+?Where was Śaṅkara born?|Kālaṭi, in Kerala|Kāñcī, in Tamil Nadu|Śṛṅgeri, in Karnataka|To Śivaguru and Āryāmbā.
 Early years|Idea|The crocodile|How did he become a renunciant?|As a boy he was seized by a crocodile in the Pūrṇā river. His mother let him take saṃnyāsa (संन्यास), renunciation, and the crocodile let go. He promised to come back for her last rites.|
+?How did Śaṅkara get leave to take saṃnyāsa?|A crocodile seized him in the river|His guru came to his house|His father died and left him free|His mother let him; the crocodile let go.
 Early years|Idea|His guru|Who was his teacher?|Govinda Bhagavatpāda (गोविन्द भगवत्पाद) on the Narmadā, himself a pupil of Gauḍapāda (गौडपाद).|
+?Who was Śaṅkara's guru?|Govinda Bhagavatpāda|Gauḍapāda himself|Maṇḍana Miśra|On the Narmadā; a pupil of Gauḍapāda.
 Journeys|Idea|Conquest of the quarters|What did he do on his travels?|He walked the length of India debating every school, a digvijaya (दिग्विजय), and by tradition finished his commentaries by sixteen.|
 Journeys|Idea|Maṇḍana Miśra|Whom did he debate at Māhiṣmatī?|Maṇḍana Miśra (मण्डन मिश्र), a great Mīmāṃsaka, with Maṇḍana's wife Ubhaya Bhāratī as judge. Maṇḍana lost and became his pupil Sureśvara.|
+?Who judged the debate with Maṇḍana Miśra?|Ubhaya Bhāratī, Maṇḍana's wife|Govinda, Śaṅkara's guru|The king of the land|Maṇḍana lost and became Sureśvara.
 Journeys|Idea|Four maṭhas|What did he found?|Four maṭha (मठ): Śṛṅgeri in the south, Dvārakā in the west, Purī in the east and Jyotirmaṭh in the north, each tied to one Veda.|
+?Which is one of Śaṅkara's four maṭhas?|Śṛṅgeri, in the south|Udupi, on the coast|Melkoṭe, in Karnataka|Śṛṅgeri, Dvārakā, Purī, Jyotirmaṭh.
 Journeys|Idea|Gone at thirty two|How did his life end?|He passed at thirty two, by tradition at Kedārnāth. The Kāñcī maṭha holds that it was at Kāñcī.|
+?At what age did Śaṅkara pass, by tradition?|Thirty two|Sixty, in old age|Eighty, at Kāśī|At Kedārnāth; Kāñcī holds Kāñcī.
 @His works
 Commentaries|Map|The three starting points|What did he comment on?|He wrote bhāṣya (भाष्य), commentaries, on the prasthāna traya (प्रस्थानत्रय): the Brahma Sūtra, the ten principal Upaniṣads and the Bhagavad Gītā.|
 Commentaries|Idea|Brahma Sūtra Bhāṣya|Which is his chief work?|The Brahma Sūtra Bhāṣya, also called the Śārīraka Bhāṣya (शारीरकभाष्य). Its preface on adhyāsa (अध्यास) is the doorway to Advaita.|
+?What is the doorway to Advaita?|The preface on adhyāsa|The Nirvāṇa Ṣaṭkam|The Bhaja Govindam|In the Brahma Sūtra Bhāṣya.
 Short works|Idea|Upadeśa Sāhasrī|Which independent work is surely his?|The Upadeśa Sāhasrī (उपदेशसाहस्री), "a thousand teachings", in a prose part and a verse part.|
+?What is the Upadeśa Sāhasrī?|A thousand teachings in prose and verse|A thousand names of Śiva|A thousand debates he won|Śaṅkara's own work.
 Short works|Idea|Primers|What short primers carry his name?|Prakaraṇa grantha (प्रकरणग्रन्थ), primers, such as the Vivekacūḍāmaṇi (विवेकचूडामणि), Ātmabodha (आत्मबोध) and Tattvabodha. Some may be by later heads of his maṭhas.|
+?Which is a primer, prakaraṇa grantha?|Vivekacūḍāmaṇi|Brahma Sūtra Bhāṣya|Saundaryalaharī|Some may be by later heads.
 Short works|Idea|Hymns|What hymns carry his name?|Stotra (स्तोत्र) to Śiva, Viṣṇu and Devī, such as Bhaja Govindam (भज गोविन्दम्) and the Saundaryalaharī (सौन्दर्यलहरी).|
 @Verses
 Nirvāṇa Ṣaṭkam|Idea|Six verses of the Self|What is the Nirvāṇa Ṣaṭkam?|Six verses, also called the Ātma Ṣaṭkam (आत्मषट्कम्), by tradition young Śaṅkara's answer to his guru's "who are you?": not mind, body or senses, but awareness and bliss.|
+?What question do the six verses answer?|"Who are you?"|"What is the world?"|"Who is God?"|Not mind, body or senses.
 Nirvāṇa Ṣaṭkam|Line|Śiva am I|चिदानन्दरूपः शिवोऽहं शिवोऽहम्\nWhat does it say?|मैं चेतना और आनंद का रूप हूँ। मैं शिव हूँ, मैं शिव हूँ।|Nirvāṇa Ṣaṭkam 1
+?What does "śivo'ham" say?|I am Śiva, awareness and bliss|I worship Śiva every day|Śiva is above all gods|The Nirvāṇa Ṣaṭkam's refrain.
 Bhaja Govindam|Line|Sing of Govinda|भज गोविन्दं भज गोविन्दं गोविन्दं भज मूढमते\nWhat does it say?|हे नासमझ मन, गोविंद का भजन करो, गोविंद का भजन करो।|Bhaja Govindam 1
+?Whom does Bhaja Govindam call foolish?|The one who does not sing of Govinda|The one who studies grammar|The one who leaves home|"Bhaja mūḍhamate."
 Bhaja Govindam|Idea|Grammar will not save you|What is its warning?|When death comes, rules of grammar will not save you. By tradition it was spoken to an old scholar learning grammar by rote in Kāśī.|
+?What will not save you at death?|Rules of grammar|The name of Govinda|A guru's grace|Said to a scholar learning by rote.
 Vivekacūḍāmaṇi|Idea|Crest jewel of discernment|What does the Vivekacūḍāmaṇi teach?|In about 580 verses of teacher and pupil: the qualifications, the five sheaths, the error, and the life of the free.|
+?What is the Vivekacūḍāmaṇi?|About 580 verses of teacher and pupil|A commentary on the Gītā|A hymn to the Goddess|Crest jewel of discernment.
 Vivekacūḍāmaṇi|Line|A human birth is rare|जन्तूनां नरजन्म दुर्लभम्\nWhat does it say?|सब जीवों में इंसान का जन्म मिलना बहुत मुश्किल है।|Vivekacūḍāmaṇi 2
+?What is rare, says the Vivekacūḍāmaṇi?|A human birth|A good guru|A long life|"Jantūnāṃ narajanma durlabham."
 Gauḍapāda|Idea|The Māṇḍūkya Kārikā|What is Gauḍapāda's work?|The Kārikā (कारिका) on the Māṇḍūkya Upaniṣad, in four chapters: the earliest full statement of Advaita.|
+?What is Gauḍapāda's Kārikā on?|The Māṇḍūkya Upaniṣad|The Bhagavad Gītā|The Brahma Sūtra|The earliest full statement of Advaita.
 Gauḍapāda|Line|Nothing is born|न निरोधो न चोत्पत्तिर्न बद्धो न च साधकः\nWhat does it say?|न कुछ मिटता है, न कुछ पैदा होता है। न कोई बँधा है, न कोई साधक।|Māṇḍūkya Kārikā 2.32
 Gauḍapāda|Term|Ajātivāda (अजातिवाद)|What is ajātivāda?|The teaching that nothing was ever truly born. The world's coming into being is only seeming.|
+?What is ajātivāda?|Nothing was ever truly born|All beings are born again|The soul is born with the body|Coming into being is only seeming.
 %The teaching
 @Brahman
 Only one|Term|Advaita (अद्वैत)|What does Advaita mean?|"Not two". Brahman alone is real. The world and the separate self are not a second reality beside it.|
+?What does Advaita mean?|Not two|Two in one|Qualified oneness|Brahman alone is real.
 Only one|Line|The teaching in half a verse|ब्रह्म सत्यं जगन्मिथ्या जीवो ब्रह्मैव नापरः\nWhat does it say?|ब्रह्मन ही सच है, दुनिया मिथ्या है। जीव ब्रह्मन ही है, कोई और नहीं।|Brahmajñānāvalīmālā 20
+?What does "brahma satyaṃ jagan mithyā" say?|Brahman real, world false|Brahman and world both real|World real, Brahman unknown|The soul is Brahman, no other.
 Only one|Term|Saccidānanda (सच्चिदानन्द)|How is Brahman pointed to?|As sat (सत्), being, cit (चित्), awareness, and ānanda (आनन्द), bliss. These are not qualities it has but what it is.|
+?For Advaita, what are sat, cit, ānanda?|What Brahman is, not qualities|Three qualities Brahman has|Three gods within Brahman|Being, awareness, bliss.
 Two views|Term|Nirguṇa (निर्गुण)|What is nirguṇa Brahman?|Brahman without qualities, form or parts: the final truth, beyond words. The Upaniṣad says neti neti (नेति नेति), "not this, not this".|Bṛhadāraṇyaka 2.3.6
+?What is nirguṇa Brahman?|Brahman without qualities: the final truth|The Lord with qualities, worshipped|The soul before it is freed|Neti neti.
 Two views|Term|Saguṇa (सगुण)|What is saguṇa Brahman?|The same Brahman seen through māyā (माया) as Īśvara (ईश्वर), the Lord with qualities, who creates and is worshipped. Fully real at the level of the world.|
+?What is saguṇa Brahman, for Advaita?|Brahman seen through māyā as Īśvara|A second Brahman below the first|A soul that has won freedom|Real at the level of the world.
 Two views|Idea|Higher and lower knowledge|What are parā and aparā vidyā here?|Aparā vidyā (अपरा विद्या), lower knowledge, worships the Lord with qualities. Parā vidyā (परा विद्या), higher knowledge, knows Brahman beyond them.|
+?What does parā vidyā know?|Brahman beyond qualities|The Lord with qualities|The rites of the Veda|Aparā vidyā worships the Lord.
 @Māyā
 The error|Term|Adhyāsa (अध्यास)|What is adhyāsa?|Superimposition: seeing one thing as another. We lay the body, mind and doer onto the Self, and the Self's awareness onto them.|
+?What is adhyāsa?|Seeing one thing as another|Studying the Upaniṣads|Giving up all action|We lay the body onto the Self.
 The error|Idea|The rope and the snake|What is the classic example?|In dim light a rope is seen as a snake. The snake never was, and the rope never changed. So the world appears on Brahman.|
+?What does the rope and snake show?|The world appears on Brahman|The world is made from Brahman|Brahman is afraid of the world|The snake never was; the rope never changed.
 The error|Term|Avidyā (अविद्या)|What causes the error?|Avidyā, ignorance without beginning. It veils the truth, āvaraṇa (आवरण), and projects the world, vikṣepa (विक्षेप).|
+?What two things does avidyā do?|Veils and projects|Creates and destroys|Binds and frees|Āvaraṇa and vikṣepa.
 The error|Term|Māyā (माया)|What is māyā?|The power that shows the many. It is anirvacanīya (अनिर्वचनीय): not real, since knowledge ends it, and not unreal, since it appears.|
+?Why is māyā anirvacanīya?|Not real, not unreal|Both real and unreal|Fully real but unseen|Knowledge ends it; yet it appears.
 The world|Term|Vivarta (विवर्त)|How does the world come from Brahman?|By vivarta, seeming change: Brahman seems to become the world as the rope seems to become the snake. Not pariṇāma (परिणाम), real change, as milk becomes curd.|
+?What is vivarta?|Seeming change, like rope to snake|Real change, like milk to curd|No change at all, ever|Not pariṇāma.
 The world|Map|Three levels of reality|What three levels does Advaita name?|Pāramārthika (पारमार्थिक), the final truth, Brahman. Vyāvahārika (व्यावहारिक), the working world of daily life. Prātibhāsika (प्रातिभासिक), mere appearance, like dreams.|
+?Which level is dream?|Prātibhāsika|Vyāvahārika|Pāramārthika|Mere appearance.
 The world|Idea|The world in practice|Does Advaita say to ignore the world?|No. In the working world, duty, worship and scripture hold fully. Only from the final view is the many seen as appearance.|
+?Do duty and worship hold, for Advaita?|Yes, fully, in the working world|No, they are false from the start|Only for renunciants|Only the final view sees appearance.
 @The Self
 Self and Brahman|Term|Ātman (आत्मन्)|What is the Self?|Pure awareness, the witness, sākṣin (साक्षिन्), of body, mind and their states. It never changes, and it is Brahman.|
+?What is the ātman, for Advaita?|Pure awareness, the witness; Brahman|The doer of all actions|The body and its senses|Sākṣin, never changing.
 Self and Brahman|Term|Jīva (जीव)|What is the jīva?|The Self seen through a body and mind, as a limited doer and enjoyer. Its separateness belongs to the adjunct, upādhi (उपाधि), not to the Self.|
+?Where does the jīva's separateness belong?|To the adjunct, upādhi|To the Self itself|To the Lord's will|A limited doer and enjoyer.
 Self and Brahman|Idea|Space in a pot|What does the pot show?|Space in a pot seems small and apart. Break the pot and it is one with all space. So with the jīva and Brahman.|
+?What happens when the pot breaks?|Its space is one with all space|The space inside is lost|The pot's space moves elsewhere|So with jīva and Brahman.
 Self and Brahman|Idea|Sun in water|What does the reflection show?|One sun shines in many pots of water. The reflections shake and differ; the sun does not. This is pratibimba (प्रतिबिम्ब), the reflection view.|
+?What is the pratibimba view?|The jīva as the sun's reflection|The jīva as space in a pot|The jīva as a spark of fire|Reflections shake; the sun does not.
 Sheaths and states|Map|Five sheaths|What are the pañca kośa (पञ्चकोश)?|The sheaths of food, breath, mind, intellect and bliss: annamaya, prāṇamaya, manomaya, vijñānamaya and ānandamaya. The Self is none of them.|Taittirīya 2
+?Which sheath is innermost?|Ānandamaya, of bliss|Annamaya, of food|Manomaya, of mind|The Self is none of them.
 Sheaths and states|Map|Three states and the fourth|What are the states of experience?|Waking, dream and deep sleep: jāgrat (जाग्रत्), svapna (स्वप्न) and suṣupti (सुषुप्ति). Turīya (तुरीय), the fourth, is the awareness present through all three.|Māṇḍūkya 7
+?What is turīya?|Awareness through all three states|A fourth, deeper kind of sleep|The state the soul enters at death|Waking, dream, deep sleep.
 @Liberation
 What it is|Term|Mokṣa (मोक्ष)|What is liberation in Advaita?|Not going anywhere or gaining anything, but knowing what one always was: Brahman. Ignorance ends; nothing new is made.|
+?What is mokṣa, for Advaita?|Knowing one always was Brahman|Going to Vaikuṇṭha|Gaining a new bliss|Ignorance ends; nothing new is made.
 What it is|Idea|Knowledge alone frees|Why can action not free?|Action makes, gets, cleans or changes, and the Self needs none of these. Only jñāna (ज्ञान), knowledge, removes ignorance, as light removes darkness.|
+?Why does knowledge alone free?|Only it removes ignorance|It earns the most merit|It pleases the gods most|As light removes darkness.
 What it is|Term|Jīvanmukti (जीवन्मुक्ति)|Can one be free while living?|Yes. The knower lives on until past karma, prārabdha (प्रारब्ध), runs out, like a potter's wheel still turning. At death comes videhamukti (विदेहमुक्ति).|
+?What is jīvanmukti?|Freedom while still alive|Freedom after many births|Freedom given at death only|Like a potter's wheel still turning.
 The path|Map|Four qualifications|What does the seeker need?|Sādhana catuṣṭaya (साधनचतुष्टय): viveka (विवेक), telling the lasting from the passing; vairāgya (वैराग्य), dispassion; six virtues starting with calm; and mumukṣutva (मुमुक्षुत्व), longing for freedom.|
+?Which is one of the four qualifications?|Viveka, telling lasting from passing|Wealth, for doing rites|Fame, for teaching others|Viveka, vairāgya, six virtues, mumukṣutva.
 The path|Map|Hear, reflect, dwell|What are the three steps of study?|Śravaṇa (श्रवण), hearing the Upaniṣad from a teacher; manana (मनन), reflecting until doubt is gone; nididhyāsana (निदिध्यासन), dwelling on the truth until it is lived.|
+?What is manana?|Reflecting until doubt is gone|Hearing from a teacher|Dwelling on the truth|Śravaṇa, manana, nididhyāsana.
 The path|Idea|Work and devotion|What do work and devotion do?|They clean the mind, citta śuddhi (चित्तशुद्धि), and make it ready for knowledge. They prepare; knowledge frees.|
+?What do work and devotion do, for Advaita?|Clean the mind for knowledge|Free the soul by themselves|Block the path of knowledge|Citta śuddhi; knowledge frees.
 Great sayings|Idea|"You are that"|How does Advaita read tat tvam asi?|By bhāga tyāga lakṣaṇā (भागत्यागलक्षणा): drop the limits of "you", the jīva, and of "that", the Lord. The pure awareness left in both is one.|Chāndogya 6.8.7
+?How does Advaita read "tat tvam asi"?|Drop the limits; pure awareness is one|"You belong to that, as its own"|"You are not that, but different"|Bhāga tyāga lakṣaṇā.
 Great sayings|Line|I am Brahman|अहं ब्रह्मास्मि\nWhat does it say?|मैं ब्रह्मन हूँ।|Bṛhadāraṇyaka 1.4.10
 %After Śaṅkara
 @Teachers
 First pupils|Idea|Four pupils|Who were his four chief pupils?|Padmapāda (पद्मपाद), Sureśvara (सुरेश्वर), Hastāmalaka (हस्तामलक) and Toṭaka (तोटक), the first heads of his maṭhas.|
+?Which was one of Śaṅkara's four pupils?|Toṭaka|Rāmānuja|Gauḍapāda|Padmapāda, Sureśvara, Hastāmalaka, Toṭaka.
 First pupils|Idea|Sureśvara|What did Sureśvara write?|The Naiṣkarmya Siddhi (नैष्कर्म्यसिद्धि) and long vārttika (वार्तिक), verse glosses, on Śaṅkara's Upaniṣad commentaries.|
+?What did Sureśvara write?|The Naiṣkarmya Siddhi|The Advaita Siddhi|The Pañcadaśī|And vārttikas on Śaṅkara's commentaries.
 Two schools|Idea|Bhāmatī (भामती)|What does the Bhāmatī school hold?|From Vācaspati Miśra's gloss: ignorance rests in the jīva, and the jīva is Brahman as if fenced off, avaccheda (अवच्छेद).|
+?Where does ignorance rest, for the Bhāmatī?|In the jīva|In Brahman|In the world|Vācaspati Miśra; avaccheda.
 Two schools|Idea|Vivaraṇa (विवरण)|What does the Vivaraṇa school hold?|From Padmapāda and Prakāśātman: ignorance rests in Brahman itself, and the jīva is Brahman's reflection in the mind.|
+?For the Vivaraṇa, what is the jīva?|Brahman's reflection in the mind|Brahman fenced off|A separate eternal soul|Ignorance rests in Brahman.
 Later teachers|Idea|Vidyāraṇya (विद्यारण्य)|Who was Vidyāraṇya?|A 14th century head of Śṛṅgeri, linked with the founding of Vijayanagara, author of the Pañcadaśī (पञ्चदशी) and Jīvanmukti Viveka.|
+?Who wrote the Pañcadaśī?|Vidyāraṇya|Madhusūdana Sarasvatī|Appayya Dīkṣita|14th century Śṛṅgeri; Vijayanagara.
 Later teachers|Idea|Madhusūdana Sarasvatī|Who was Madhusūdana?|A 16th century renunciant, devoted to Kṛṣṇa, author of the Advaita Siddhi (अद्वैतसिद्धि), his reply to Vyāsatīrtha's Nyāyāmṛta.|
+?What did the Advaita Siddhi reply to?|Vyāsatīrtha's Nyāyāmṛta|Rāmānuja's Śrī Bhāṣya|Madhva's Anuvyākhyāna|By Madhusūdana Sarasvatī.
 Later teachers|Idea|Appayya Dīkṣita|Who was Appayya Dīkṣita?|A 16th century scholar of Advaita and Śiva bhakti. His Siddhānta Leśa Saṅgraha surveys the inner views of Advaita.|
 Modern times|Idea|Vivekānanda and Ramaṇa|Who carried Advaita into modern times?|Svāmī Vivekānanda (विवेकानन्द) took Vedānta to the world. Ramaṇa Maharṣi (रमण महर्षि) taught the enquiry "who am I?".|
+?What enquiry did Ramaṇa Maharṣi teach?|"Who am I?"|"What is dharma?"|"Where is God?"|Vivekānanda took Vedānta to the world.
 @Madhva's reply
 The debate|Madhva|Why Madhva answered it|What did Madhva see in Advaita?|A view that makes the world and souls unreal and the Lord without qualities, against scripture, perception and reason. He called it māyāvāda (मायावाद).|
+?Why did Madhva answer Advaita?|It makes world and souls unreal, against scripture|It worshipped Śiva over Viṣṇu|It rejected the Vedas entirely|Against perception and reason too.
 The debate|Madhva|Difference is real|What is Madhva's first answer?|Perception shows difference, and perception is a valid means. Scripture cannot overturn the perception it itself relies on. So bheda (भेद) is real.|
+?Why is difference real, for Madhva?|Perception shows it, and is valid|The Lord wills it each moment|Ignorance creates it|Scripture relies on perception.
 The debate|Madhva|The world is not false|How does he answer "mithyā"?|"Neither real nor unreal" is no third thing. What appears and is known by valid means is real, satya (सत्य), though it depends on the Lord.|
+?Is "neither real nor unreal" a third thing, for Madhva?|No; what is known validly is real|Yes, it is how the world is|Yes, but only for the soul|Real, though dependent on the Lord.
 The debate|Madhva|Whose ignorance?|What does Madhva ask about avidyā?|Brahman is pure knowledge, so ignorance cannot rest there. The jīva is itself made by ignorance, so not there either. It has no seat, āśraya (आश्रय).|
+?Why has ignorance no seat, for Madhva?|Not in Brahman, nor in the jīva|It rests in the world itself|It rests in the Lord's will|Brahman is pure knowledge.
 The debate|Madhva|"You are not that"|How does Madhva read tat tvam asi?|He reads "sa ātmā atat tvam asi": you are not that. Or, keeping "tat", as likeness and dependence, never sameness.|Chāndogya 6.8.7
+?How does Madhva split "sa ātmā tat tvam asi"?|"Atat tvam asi": you are not that|"Tat tvam asi": you are that|"Tvam tat asi": that is you|Or likeness and dependence.
 The debate|Madhva|Full of qualities|How does he answer nirguṇa?|"Without qualities" means without the three guṇa (गुण) of prakṛti and without flaws. The Lord is full of every good quality, guṇapūrṇa (गुणपूर्ण).|
+?What does "without qualities" mean, for Madhva?|Without prakṛti's guṇas and flaws|Without any quality at all|Without a form or a name|Guṇapūrṇa, full of good.
 The debate|Madhva|Freedom stays two|What is freedom for Madhva?|Not merging, but each soul's own bliss in the Lord's presence, forever distinct and dependent.|
+?What is freedom, for Madhva?|Each soul's own bliss, forever distinct|Merging into Brahman for good|An end to all experience|In the Lord's presence, dependent.
 Later rounds|Madhva|His works against it|Which of Madhva's works answer Advaita?|The Māyāvāda Khaṇḍana (मायावादखण्डन), Upādhi Khaṇḍana, Mithyātvānumāna Khaṇḍana and the Tattvoddyota (तत्त्वोद्द्योत).|
+?Which is Madhva's work against Advaita?|Māyāvāda Khaṇḍana|Advaita Siddhi|Naiṣkarmya Siddhi|Also Upādhi and Mithyātvānumāna Khaṇḍana.
 Later rounds|Madhva|The great later debate|How did the debate go on?|Vyāsatīrtha's (व्यासतीर्थ) Nyāyāmṛta (न्यायामृत) attacked Advaita, Madhusūdana answered in the Advaita Siddhi, and Rāmācārya's Taraṅgiṇī replied for Dvaita.|
+?Who replied to the Advaita Siddhi?|Rāmācārya, in the Taraṅgiṇī|Vidyāraṇya, in the Pañcadaśī|Appayya, in the Siddhānta Leśa|After Vyāsatīrtha's Nyāyāmṛta.
 %The teaching
 @Arguments
 Adhyāsa|Idea|The preface on adhyāsa|How does Śaṅkara open his Brahma Sūtra Bhāṣya?|By showing that the self and not-self are opposite as light and dark, yet we mix them in every act; this mixing, adhyāsa, is avidyā.|
+?How does the adhyāsa preface start?|Self and not-self opposite, yet mixed|With a hymn of praise to Śiva|With the four qualifications|As light and dark.
 Mithyā|Idea|Five definitions of false|How does Advaita define mithyā?|The Advaita Siddhi defends five definitions, the first being "not the object of real or unreal": what is neither sat nor asat.|
+?What is the first definition of false?|Neither sat nor asat|Never seen by anyone|Made by the mind alone|In the Advaita Siddhi.
 Mithyā|Idea|The world is negated|Why call the world false?|Because knowledge of Brahman sublates it, as waking sublates a dream; what is sublated is not ultimately real.|
+?Why is the world sublated, for Advaita?|Knowledge of Brahman ends it|It grows old and dies|The Lord withdraws it|As waking sublates a dream.
 Avidyā|Idea|Proving ignorance|How does Advaita show that avidyā exists?|By experience such as "I do not know", and by its effects; it is positive, bhāva rūpa, though not real.|
+?How is avidyā shown to exist?|By experience like "I do not know"|By the Lord's direct word only|It cannot be shown at all|Positive, bhāva rūpa, though not real.
 Avidyā|Idea|Two powers|What are avidyā's two powers?|Āvaraṇa, veiling the truth, and vikṣepa, projecting the world.|
 Schools|Idea|Dṛṣṭi-sṛṣṭi vāda|What is dṛṣṭi-sṛṣṭi vāda?|A later Advaita view that the world exists only as it is seen, like a dream.|
+?What is dṛṣṭi-sṛṣṭi vāda?|The world exists only as seen|The world exists before it is seen|Only the seer is created|Like a dream.
 Schools|Idea|Eka-jīva vāda|What is eka-jīva vāda?|The view, held by some, that there is only one jīva whose ignorance projects all else.|
+?What is eka-jīva vāda?|Only one jīva projects all|Many jīvas share one body|One jīva for each world|Held by some.
 Freedom|Idea|Jīvanmukti debated|Do all Advaitins accept freedom while living?|Most do, citing the Gītā's sthitaprajña; some say a trace of ignorance remains till death.|
+?Who is the sthitaprajña cited for?|Jīvanmukti, freedom while living|Rebirth after death|The order of souls|Most accept it.
 Madhva|Madhva|Sublation is no proof|How does Madhva answer the dream argument?|Dreams are sublated by waking because waking perception is stronger; nothing stronger sublates the waking world, so it stands real.|
+?Why can't the waking world be sublated, for Madhva?|Nothing stronger sublates it|It is the Lord's own body|It never changes|Waking perception sublates dreams.
 Madhva|Madhva|"I do not know" shows a knower|How does Madhva answer the proof of avidyā?|"I do not know" is known by the sākṣin as lack of knowledge of some object, not as a positive cosmic ignorance.|
+?What does "I do not know" show, for Madhva?|Lack of knowledge of an object, known by the sākṣin|A positive ignorance spread over the cosmos|That the self is ignorant by its very nature|Not a cosmic avidyā.

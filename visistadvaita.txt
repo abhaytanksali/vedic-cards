@@ -3,54 +3,93 @@
 %Rāmānuja
 @Before him
 Āḻvārs|Term|Āḻvār (आऴ्वार्)|Who are the Āḻvārs?|Twelve Tamil saint poets, "those immersed" in Viṣṇu, whose 4,000 hymns form the Nālāyira Divya Prabandham.|
+?What is the Nālāyira Divya Prabandham?|4,000 hymns of the Āḻvārs|Rāmānuja's commentary|A Sanskrit Purāṇa|Twelve Tamil saint poets.
 Āḻvārs|Idea|Nammāḻvār|Who is the greatest Āḻvār?|Nammāḻvār (नम्माऴ्वार्), whose Tiruvāymoḻi is called the Tamil Veda, sung beside the Sanskrit one.|
+?What is called the Tamil Veda?|Nammāḻvār's Tiruvāymoḻi|Yāmuna's Siddhitraya|Rāmānuja's Gadya|Sung beside the Sanskrit one.
 Teachers|Idea|Nāthamuni|What did Nāthamuni do?|In the 10th century he gathered the lost hymns of the Āḻvārs and set them to music for temple worship.|
+?What did Nāthamuni do?|Gathered the Āḻvārs' lost hymns|Wrote the Śrī Bhāṣya|Built Śrīraṅgam's temple|Set them to music for worship.
 Teachers|Idea|Yāmuna|Who was Yāmunācārya?|Nāthamuni's grandson, also called Āḷavandār, whose Siddhitraya and Āgama Prāmāṇya laid the ground of the school.|
+?Who is Āḷavandār?|Yāmuna, Nāthamuni's grandson|Rāmānuja's first teacher|Vedānta Deśika, the poet|Siddhitraya, Āgama Prāmāṇya.
 @His life
 Early years|Idea|Born at Śrīperumbudūr|When and where was Rāmānuja born?|At Śrīperumbudūr near Kāñcī, by tradition in 1017, living some 120 years.|
+?Where was Rāmānuja born?|Śrīperumbudūr|Śrīraṅgam, by the river|Melkoṭe, in Karnataka|By tradition 1017.
 Early years|Idea|First teacher|Why did he leave his first teacher?|Yādavaprakāśa taught a form of Advaita and read Upaniṣad verses in ways Rāmānuja could not accept, such as calling the Lord's eyes like a monkey's rear.|
+?Why did Rāmānuja part from Yādavaprakāśa?|His Advaita reading of the Upaniṣads|His teacher refused to teach him|His teacher moved away to Kāśī|Like the Lord's eyes compared crudely.
 Early years|Idea|Yāmuna's three fingers|What did Yāmuna's body show him?|Yāmuna died before they met; three fingers stayed bent, for three wishes. Rāmānuja vowed to fulfil them, and the fingers opened.|
+?What did Yāmuna's three bent fingers mean?|Three wishes for Rāmānuja|Three debts unpaid|Three pupils to come|The fingers opened at his vow.
 Śrīraṅgam|Idea|Head at Śrīraṅgam|Where did he lead from?|Śrīraṅgam (श्रीरङ्गम्), the great Raṅganātha temple, where he became a renunciant and ordered the temple's worship.|
 Śrīraṅgam|Idea|The secret mantra|What did he do with the mantra from Tirukkoṭṭiyūr?|His teacher told him to keep it secret. He shouted it from the temple tower so all could be saved, ready to suffer for it himself.|
+?What did Rāmānuja do with the secret mantra?|Shouted it from the temple tower|Kept it to his death|Wrote it on palm leaves|So all could be saved.
 Śrīraṅgam|Idea|Exile in Melkote|Why did he go to Melkote?|A Cōḻa king who favoured Śiva persecuted him. He stayed years at Melkoṭe in Karnataka and won the Hoysaḷa king Viṣṇuvardhana.|
+?Which king did Rāmānuja win at Melkoṭe?|Hoysaḷa Viṣṇuvardhana|A Cōḻa king of Tamil land|A king of Vijayanagara|Exiled by a Cōḻa king.
 @His works
 Commentaries|Idea|Śrī Bhāṣya|What is his chief work?|The Śrī Bhāṣya (श्रीभाष्य) on the Brahma Sūtra, the school's main text.|
+?What is the Śrī Bhāṣya?|His Brahma Sūtra commentary|His Gītā commentary|His prose hymns|The school's main text.
 Commentaries|Idea|Gītā Bhāṣya|What did he write on the Gītā?|The Gītā Bhāṣya, showing the Gītā as teaching bhakti and surrender to Nārāyaṇa.|
 Other works|Idea|Vedārtha Saṅgraha|What is the Vedārtha Saṅgraha?|His summary of the Upaniṣads' meaning, and the best first text to read.|
+?Which is the best first text to read?|Vedārtha Saṅgraha|Śrī Bhāṣya|Vaikuṇṭha Gadya|His summary of the Upaniṣads.
 Other works|Idea|Three prose hymns|What are the Gadyatraya?|Three prose works of surrender: Śaraṇāgati, Śrīraṅga and Vaikuṇṭha Gadya.|
+?What are the three Gadyas about?|Surrender|Grammar|Debate|Śaraṇāgati, Śrīraṅga, Vaikuṇṭha.
 %The teaching
 @Three realities
 Tattvatraya|Map|Three reals|What three realities does it teach?|Cit (चित्), conscious souls; acit (अचित्), matter; and Īśvara (ईश्वर), the Lord. All three are real and eternal.|
+?What are the three reals?|Cit, acit and Īśvara|Brahman, māyā, jīva|Body, mind, soul|All real and eternal.
 Tattvatraya|Term|Viśiṣṭādvaita (विशिष्टाद्वैत)|What does the name mean?|"Oneness of the qualified": Brahman is one, but qualified by souls and matter, as their inner self.|
+?What does Viśiṣṭādvaita mean?|Oneness of the qualified|Not two at all|Difference in all things|Brahman qualified by souls and matter.
 Body and soul|Term|Śarīra śarīrī (शरीरशरीरी)|What is the body and soul bond?|The world and souls are the Lord's body; he is their soul. A body exists only for, is held by and serves its soul.|
+?What is the Lord to the world, for Rāmānuja?|Its soul; the world is his body|Its maker, wholly apart|Its stuff, like clay|Śarīra śarīrī.
 Body and soul|Line|He whose body is the soul|यस्यात्मा शरीरम्\nWhat does it say?|जिसका शरीर आत्मा है।|Bṛhadāraṇyaka 3.7.22
 Body and soul|Term|Apṛthak siddhi (अपृथक्सिद्धि)|What is apṛthak siddhi?|Inseparability: souls and matter can never exist apart from the Lord, as a quality cannot from what it qualifies.|
+?What is apṛthak siddhi?|Souls and matter never exist apart from him|Souls exist wholly apart from him|Matter is only an appearance|Inseparability, like a quality.
 Body and soul|Idea|Tat tvam asi read their way|How does Rāmānuja read "you are that"?|"That" is the Lord as cause; "you" is the Lord as the soul's inner self. The sentence names one Lord with two modes.|Chāndogya 6.8.7
+?How does Rāmānuja read "tat tvam asi"?|One Lord in two modes|You are not that|Pure awareness is one|Cause, and inner self of the soul.
 The Lord|Idea|Nārāyaṇa with Śrī|Who is the Lord?|Nārāyaṇa with Śrī, Lakṣmī, full of auspicious qualities, free of every flaw, the cause of all.|
+?Who is the Lord, for Rāmānuja?|Nārāyaṇa with Śrī|Śiva with Pārvatī|Brahman without qualities|Full of auspicious qualities.
 The Lord|Map|Five forms|In what forms does the Lord appear?|Para, the highest in Vaikuṇṭha; vyūha, four forms; vibhava, avatāras; antaryāmin, the one within; arcā (अर्चा), the temple image.|
+?Which form is the temple image?|Arcā|Vibhava|Vyūha|Para, vyūha, vibhava, antaryāmin, arcā.
 The Lord|Idea|Real change|How does Brahman become the world?|By real change, pariṇāma (परिणाम), of his body, from subtle to gross. He himself stays untouched by its flaws.|
+?How does the world arise, for Rāmānuja?|Real change of the Lord's body|Seeming change, like rope and snake|Prakṛti alone, apart from him|He stays untouched by flaws.
 @The path
 Means|Term|Bhakti (भक्ति)|What is bhakti for Rāmānuja?|Loving meditation, unbroken like oil poured, upāsanā (उपासना), grown from knowledge and work.|
+?What is bhakti, for Rāmānuja?|Unbroken loving meditation|Singing in the temple|Giving gifts to priests|Like oil poured, upāsanā.
 Means|Term|Prapatti (प्रपत्ति)|What is prapatti?|Surrender, śaraṇāgati (शरणागति): taking the Lord alone as the means, for those who cannot do bhakti yoga.|
+?What is prapatti?|Surrender, the Lord alone as means|A kind of Vedic fire rite|A long fast kept each year|For those who cannot do bhakti yoga.
 Means|Line|The last verse|सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज\nWhat does it say?|सारे धर्मों को छोड़कर सिर्फ़ मेरी शरण में आ जाओ।|Gītā 18.66
+?Which verse is the charter of surrender?|Sarvadharmān parityajya|Yadā yadā hi dharmasya|Karmaṇy evādhikāras te|The Gītā's last teaching.
 Freedom|Idea|Mokṣa|What is freedom here?|The soul goes to Vaikuṇṭha and enjoys the Lord, like him in bliss, yet ever his servant, never one with him.|
+?What is freedom, for Rāmānuja?|Serving the Lord in Vaikuṇṭha, never one with him|Merging into Brahman, losing the self|Rest for a while in Brahmā's world|Like him in bliss.
 @Madhva's reply
 Agreement|Madhva|Where they agree|What do Madhva and Rāmānuja share?|The world and souls are real, Nārāyaṇa is highest and full of qualities, freedom is serving him, and Advaita is wrong.|
+?Where do Madhva and Rāmānuja agree?|World real, Nārāyaṇa highest|The world is the Lord's body|Freed souls are all equal|And Advaita is wrong.
 Difference|Madhva|Not one with a body|Where does Madhva part from Rāmānuja?|Calling souls and matter the Lord's body makes them part of Brahman, so Brahman would share their change and sorrow. They are wholly other.|
+?Why does Madhva reject the body idea?|Brahman would share its change and sorrow|It makes souls too powerful|The Veda never mentions bodies|They are wholly other.
 Difference|Madhva|No change in the Lord|How does Madhva answer real change?|The Lord does not change into the world, even through a body. Prakṛti, a separate reality, changes under his will.|
+?What changes into the world, for Madhva?|Prakṛti, under the Lord's will|The Lord's own body|Nothing; the world is unreal|The Lord does not change.
 Difference|Madhva|Grades in freedom|What else does Madhva add?|Freed souls differ forever in bliss, tāratamya (तारतम्य), and some souls are never freed. Rāmānuja holds all freed souls equal.|
+?What does Madhva hold of freed souls?|They differ forever in bliss|They are all equal|They lose all bliss|Tāratamya; Rāmānuja holds them equal.
 %After him
 @Two schools
 Split|Idea|Two schools|How did his followers divide?|Into Vaḍakalai, northern, and Teṅkalai, southern, in the 14th century.|
+?When did the school split?|The 14th century|The 11th century|The 18th century|Vaḍakalai and Teṅkalai.
 Split|Idea|Monkey and cat|What is the famous image?|Vaḍakalai: the soul holds the Lord as a baby monkey holds its mother. Teṅkalai: the Lord carries the soul as a cat carries its kitten.|
+?What image does the Teṅkalai use?|A cat carrying its kitten|A monkey's baby holding on|A bird feeding its young|The Lord carries the soul.
 Teachers|Idea|Vedānta Deśika|Who led the Vaḍakalai?|Vedānta Deśika (वेदान्तदेशिक), poet and philosopher, author of the Rahasyatrayasāra and the Śatadūṣaṇī against Advaita.|
+?Who wrote the Śatadūṣaṇī?|Vedānta Deśika|Piḷḷai Lokācārya|Maṇavāḷa Māmuni|Against Advaita.
 Teachers|Idea|Piḷḷai Lokācārya|Who shaped the Teṅkalai?|Piḷḷai Lokācārya, whose Śrīvacana Bhūṣaṇa stresses grace, and later Maṇavāḷa Māmuni.|
+?What does the Śrīvacana Bhūṣaṇa stress?|Grace|Rites|Logic|Piḷḷai Lokācārya.
 Today|Idea|Melkote and Śrīraṅgam|Where does the tradition live today?|In Śrīraṅgam, Tirupati, Kāñcī and Melkoṭe, in the Śrīvaiṣṇava families and in the Ahobila and other maṭhas.|
+?Where does the tradition live today?|Śrīraṅgam, Tirupati, Kāñcī, Melkoṭe|Udupi, Mantrālaya, Hampi|Kāśī, Mathurā, Ayodhyā|And the Ahobila maṭha.
 %The teaching
 @Arguments
 Against avidyā|Idea|Seven objections|What are Rāmānuja's seven objections to avidyā?|The saptavidha anupapatti: avidyā has no seat, cannot hide pure light, has no nature, cannot be indescribable, has no proof, cannot be removed by bare knowledge, and has no remover.|Śrī Bhāṣya 1.1.1
+?What is the saptavidha anupapatti?|Seven objections to avidyā|Seven stages of devotion|Seven forms of the Lord|Avidyā has no seat, and more.
 Against avidyā|Idea|All knowledge is of the real|What is satkhyāti?|Rāmānuja's view that every knowing grasps something real; even error picks out real parts wrongly.|
+?What does all knowledge grasp, for Rāmānuja?|Something real|Only appearance|Only the self|Even error picks real parts wrongly.
 Against avidyā|Idea|Words name the qualified|Why can Brahman not be without qualities?|Every word and pramāṇa shows something with qualities; a quality-less Brahman cannot be known or named.|
+?Why can't a quality-less Brahman be known?|Every word shows something with qualities|It lives too far away to reach|Only the Āḻvārs could ever know it|Nor named.
 Teachers|Idea|Tattvamuktākalāpa|What is Vedānta Deśika's Tattvamuktākalāpa?|A poem with commentary setting out the whole system: matter, souls, God and their relations.|
+?What is the Tattvamuktākalāpa?|A poem setting out the whole system|A long hymn in praise of Lakṣmī|A list of the holy temples|By Vedānta Deśika.
 Teachers|Idea|Śaraṇāgati theology|How do the schools differ on surrender?|Vaḍakalai: surrender is a means the soul performs. Teṅkalai: the Lord alone is the means; surrender is recognising this.|
+?For the Vaḍakalai, what is surrender?|A means the soul performs|Recognising the Lord alone acts|Not needed at all|Teṅkalai: the Lord is the means.
 Madhva|Madhva|Seven objections, shared|How do Madhva's arguments relate to Rāmānuja's?|Many points against avidyā are shared; Madhva also denies that the world is the Lord's body or that he changes.|
+?What else does Madhva deny?|That the world is his body or he changes|That avidyā has no seat to rest in|That the world around us is real|Many objections shared.
